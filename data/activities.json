@@ -4939,5 +4939,29 @@
   "startTimeLocal": "2026-11-26 14:50:29",
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "treadmill_running"
+ },
+ {
+  "activityId": 25229682463,
+  "activityName": "Rye Brook Running",
+  "activityTrainingLoad": 127.14056396484375,
+  "aerobicTrainingEffect": 3.700000047683716,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 156.0,
+  "averageRunningCadenceInStepsPerMinute": 168.09375,
+  "averageSpeed": 2.7880001068115234,
+  "avgStrideLength": 99.25999755859375,
+  "calories": 947.0,
+  "distance": 12880.91015625,
+  "duration": 4620.6201171875,
+  "elapsedDuration": 4620.6201171875,
+  "elevationGain": 129.32261276245117,
+  "lapCount": 9,
+  "maxHR": 177.0,
+  "maxSpeed": 3.8350000381469727,
+  "movingDuration": 4618.872009277344,
+  "parentType": 17,
+  "startTimeLocal": "2026-11-28 15:43:55",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "running"
  }
 ]

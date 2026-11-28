@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:45-05:00",
+ "generated_at": "2026-11-28T17:58-05:00",
  "today": "2026-11-28",
  "goal": {
   "race": "Miami Marathon",
@@ -60,12 +60,14 @@
   "lift": null,
   "note": "Moved from Friday (sick). Take it easy \u2014 back off if you still feel run-down.",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
+   "run_miles": 8.0,
+   "runs": [
+    25229682463
+   ],
    "lift": false,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-11-29",
@@ -122,9 +124,9 @@
   "start": "2026-11-23",
   "end": "2026-11-29",
   "planned_miles": 23.0,
-  "actual_miles": 12.7,
+  "actual_miles": 20.7,
   "long_planned": 8,
-  "long_actual": 5.6,
+  "long_actual": 8.0,
   "lifts": 3,
   "is_current": true,
   "is_past": false,
@@ -355,12 +357,14 @@
     "lift": null,
     "note": "Moved from Friday (sick). Take it easy \u2014 back off if you still feel run-down.",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
+     "run_miles": 8.0,
+     "runs": [
+      25229682463
+     ],
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-11-29",
@@ -434,9 +438,9 @@
    "start": "2026-11-23",
    "end": "2026-11-29",
    "planned_miles": 23.0,
-   "actual_miles": 12.7,
+   "actual_miles": 20.7,
    "long_planned": 8,
-   "long_actual": 5.6,
+   "long_actual": 8.0,
    "lifts": 3,
    "is_current": true,
    "is_past": false
@@ -997,12 +1001,14 @@
    "lift": null,
    "note": "Moved from Friday (sick). Take it easy \u2014 back off if you still feel run-down.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 8.0,
+    "runs": [
+     25229682463
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-11-29",
@@ -3536,19 +3542,19 @@
   "miles_done": 28.8
  },
  "totals": {
-  "block_miles": 28.8,
-  "block_runs": 7,
-  "longest": 6.1
+  "block_miles": 36.9,
+  "block_runs": 8,
+  "longest": 8.0
  },
  "prediction": {
   "current": {
-   "seconds": 12901,
+   "seconds": 12925,
    "method": "July half, adjusted by Garmin VO2max trend (56 \u2192 56)",
-   "fitness_seconds": 12766,
+   "fitness_seconds": 12790,
    "endurance_penalty": 135,
-   "time": "3:35:01",
-   "pace": "8:12",
-   "gap": -599
+   "time": "3:35:25",
+   "pace": "8:13",
+   "gap": -575
   },
   "history": [
    {
@@ -3961,9 +3967,9 @@
    },
    {
     "date": "2026-11-28",
-    "seconds": 12901,
-    "fitness_seconds": 12766,
-    "source": "Today"
+    "seconds": 12950,
+    "source": "VO2max trend",
+    "fitness_seconds": 12815
    }
   ],
   "goal_seconds": 13500
@@ -4353,6 +4359,13 @@
    "pace": "8:43",
    "hr": 152.0,
    "ef_avg": 1.193
+  },
+  {
+   "date": "2026-11-28",
+   "ef": 1.072,
+   "pace": "9:37",
+   "hr": 156.0,
+   "ef_avg": 1.183
   }
  ],
  "recovery": {
@@ -4847,6 +4860,22 @@
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25229682463,
+   "date": "2026-11-28",
+   "name": "Rye Brook Running",
+   "type": "running",
+   "miles": 8.0,
+   "time": "1:17:01",
+   "pace": "9:37",
+   "pace_s": 577,
+   "hr": 156.0,
+   "max_hr": 177.0,
+   "elev_ft": 424,
+   "cadence": 168.09375,
+   "te": 3.700000047683716,
+   "label": "AEROBIC_BASE"
+  },
   {
    "id": 25209985081,
    "date": "2026-11-26",
@@ -5470,27 +5499,11 @@
    "cadence": 165.609375,
    "te": 2.0,
    "label": "RECOVERY"
-  },
-  {
-   "id": 24408278053,
-   "date": "2026-09-18",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 6.0,
-   "time": "54:15",
-   "pace": "9:02",
-   "pace_s": 542,
-   "hr": 160.0,
-   "max_hr": 183.0,
-   "elev_ft": 105,
-   "cadence": 169.5625,
-   "te": 3.9000000953674316,
-   "label": "LACTATE_THRESHOLD"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 6,
+ "streak": 7,
  "prs": [
   {
    "label": "Longest run",
@@ -5619,12 +5632,14 @@
    "lift": null,
    "note": "Moved from Friday (sick). Take it easy \u2014 back off if you still feel run-down.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 8.0,
+    "runs": [
+     25229682463
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-11-29",
@@ -5870,23 +5885,23 @@
   }
  ],
  "road": {
-  "miles": 28.8,
+  "miles": 36.9,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25209985081,
-  "date": "2026-11-26",
-  "name": "Treadmill Running",
-  "type": "treadmill_running",
-  "miles": 4.02,
-  "time": "35:02",
-  "pace": "8:43",
-  "pace_s": 523,
-  "hr": 152.0,
-  "max_hr": 170.0,
-  "elev_ft": 0,
-  "cadence": 164.421875,
-  "te": 3.299999952316284,
+  "id": 25229682463,
+  "date": "2026-11-28",
+  "name": "Rye Brook Running",
+  "type": "running",
+  "miles": 8.0,
+  "time": "1:17:01",
+  "pace": "9:37",
+  "pace_s": 577,
+  "hr": 156.0,
+  "max_hr": 177.0,
+  "elev_ft": 424,
+  "cadence": 168.09375,
+  "te": 3.700000047683716,
   "label": "AEROBIC_BASE"
  },
  "sync_warnings": [],
