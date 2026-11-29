@@ -4963,5 +4963,23 @@
   "startTimeLocal": "2026-11-28 15:43:55",
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "running"
+ },
+ {
+  "activityId": 25237308237,
+  "activityName": "Strength",
+  "activityTrainingLoad": 2.3204193115234375,
+  "aerobicTrainingEffect": 0.20000000298023224,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 80.0,
+  "calories": 74.0,
+  "duration": 1464.1920166015625,
+  "elapsedDuration": 1464.1920166015625,
+  "lapCount": 1,
+  "maxHR": 118.0,
+  "movingDuration": 1464.1920166015625,
+  "parentType": 29,
+  "startTimeLocal": "2026-11-29 10:24:10",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]
