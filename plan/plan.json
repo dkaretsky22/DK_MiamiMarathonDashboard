@@ -143,6 +143,7 @@
         "focus": "Chest & Back",
         "details": "~70% volume, 2\u20133 reps in reserve"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -160,6 +161,7 @@
         "focus": "Legs",
         "details": "Light \u2014 ~70% volume"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -192,6 +194,7 @@
         "focus": "Shoulders & Arms",
         "details": "~70% volume"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -209,6 +212,7 @@
         "focus": "Back & Bis",
         "details": "~70% volume"
       },
+      "core": null,
       "note": "Full rest instead if you feel run-down."
     },
     {
@@ -238,6 +242,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": ""
     },
     {
@@ -247,6 +252,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "\ud83d\udc0a Gameday tailgate \u2014 full rest day. Hydrate well; yesterday was your long run."
     },
     {
@@ -256,6 +262,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Travel to NY \u2014 full rest."
     },
     {
@@ -297,6 +304,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -348,6 +356,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -374,6 +383,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -403,6 +413,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Thanksgiving \u2014 Turkey Trot is fine at steady effort, not a race."
     },
     {
@@ -412,6 +423,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Sick \u2014 rest. Long run moved to Saturday."
     },
     {
@@ -441,6 +453,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Moved from Friday (sick). Take it easy \u2014 back off if you still feel run-down."
     },
     {
@@ -482,6 +495,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": "Optional run (moved from Sat) + lift only if feeling OK. Travel back to Gainesville."
     },
     {
@@ -513,6 +527,19 @@
       "lift": {
         "focus": "Chest & Back",
         "details": ""
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
+          "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
+          "Side plank \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -563,6 +590,7 @@
         "focus": "Legs",
         "details": ""
       },
+      "core": null,
       "note": "Run AM, lift PM."
     },
     {
@@ -579,6 +607,19 @@
       "lift": {
         "focus": "Shoulders & Arms",
         "details": ""
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Hanging knee raises \u2014 3 \u00d7 10",
+          "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
+          "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
+          "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -612,10 +653,21 @@
         "focus": "Back & Bis",
         "details": ""
       },
+      "core": null,
       "note": ""
     },
     {
       "date": "2026-12-04",
+      "week": 3,
+      "location": "Gainesville",
+      "run": null,
+      "cross": null,
+      "lift": null,
+      "core": null,
+      "note": "Rest \u2014 rehydrate after Thursday night. Long run moved to Saturday."
+    },
+    {
+      "date": "2026-12-05",
       "week": 3,
       "location": "Gainesville",
       "run": {
@@ -641,10 +693,11 @@
       },
       "cross": null,
       "lift": null,
-      "note": ""
+      "core": null,
+      "note": "Moved from Friday."
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "week": 3,
       "location": "Gainesville",
       "run": {
@@ -673,16 +726,20 @@
         "focus": "Chest, Tris & Shoulders",
         "details": ""
       },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
+          "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
+          "Side plank \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
-    },
-    {
-      "date": "2026-12-06",
-      "week": 3,
-      "location": "Gainesville",
-      "run": null,
-      "cross": null,
-      "lift": null,
-      "note": "Full rest."
     },
     {
       "date": "2026-12-07",
@@ -713,6 +770,19 @@
       "lift": {
         "focus": "Chest & Back",
         "details": ""
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
+          "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
+          "Side plank \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -763,6 +833,7 @@
         "focus": "Legs",
         "details": ""
       },
+      "core": null,
       "note": "Run AM, lift PM."
     },
     {
@@ -779,6 +850,19 @@
       "lift": {
         "focus": "Shoulders & Arms",
         "details": ""
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Hanging knee raises \u2014 3 \u00d7 10",
+          "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
+          "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
+          "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -812,6 +896,7 @@
         "focus": "Back & Bis",
         "details": ""
       },
+      "core": null,
       "note": ""
     },
     {
@@ -848,6 +933,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "First marathon-pace miles."
     },
     {
@@ -880,6 +966,19 @@
         "focus": "Chest, Tris & Shoulders",
         "details": ""
       },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
+          "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
+          "Side plank \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
     },
     {
@@ -889,6 +988,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Full rest."
     },
     {
@@ -935,6 +1035,7 @@
         "focus": "Legs",
         "details": ""
       },
+      "core": null,
       "note": "Before travel."
     },
     {
@@ -944,6 +1045,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Travel to NY (approx.) \u2014 rest."
     },
     {
@@ -984,6 +1086,19 @@
           "Plank \u2014 3 \u00d7 45 sec"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1027,6 +1142,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1053,6 +1169,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1082,6 +1199,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Cutback week."
     },
     {
@@ -1123,6 +1241,19 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Lying reverse crunches \u2014 3 \u00d7 12",
+          "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+          "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+          "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
     },
     {
@@ -1163,6 +1294,19 @@
           "Plank \u2014 3 \u00d7 45 sec"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1220,6 +1364,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": "If icy, run midday or swap with Thursday's easy run."
     },
     {
@@ -1245,6 +1390,19 @@
           "Diamond push-ups \u2014 3 \u00d7 10\u201312"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Lying reverse crunches \u2014 3 \u00d7 12",
+          "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+          "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+          "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1288,6 +1446,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1297,6 +1456,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Christmas \u2014 rest (optional easy bike)."
     },
     {
@@ -1326,6 +1486,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": ""
     },
     {
@@ -1367,6 +1528,19 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
     },
     {
@@ -1407,6 +1581,19 @@
           "Plank \u2014 3 \u00d7 45 sec"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1467,6 +1654,7 @@
         ],
         "details": "At home \u00b7 Last heavy leg day \u2014 maintenance from here \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1492,6 +1680,19 @@
           "Diamond push-ups \u2014 3 \u00d7 10\u201312"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Lying reverse crunches \u2014 3 \u00d7 12",
+          "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+          "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+          "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1535,6 +1736,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1544,6 +1746,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "New Year's Day \u2014 rest before the long run."
     },
     {
@@ -1580,6 +1783,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Biggest run of the block."
     },
     {
@@ -1621,6 +1825,19 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
     },
     {
@@ -1661,6 +1878,19 @@
           "Plank \u2014 3 \u00d7 45 sec"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1721,6 +1951,7 @@
         ],
         "details": "At home \u00b7 Maintenance: lighter, fewer sets \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1761,6 +1992,19 @@
           "Diamond push-ups \u2014 3 \u00d7 10\u201312"
         ],
         "details": "At home \u00b7 ~40 min"
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Lying reverse crunches \u2014 3 \u00d7 12",
+          "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+          "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+          "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1804,6 +2048,7 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1813,6 +2058,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Travel back to Gainesville \u2014 rest."
     },
     {
@@ -1849,6 +2095,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Dress rehearsal for race pace."
     },
     {
@@ -1860,6 +2107,19 @@
       "lift": {
         "focus": "Chest, Tris & Shoulders",
         "details": ""
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": false,
+        "exercises": [
+          "Dead bugs holding a light plate overhead \u2014 3 \u00d7 10/side",
+          "Half-kneeling Pallof press \u2014 3 \u00d7 12/side, 2-sec hold",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": "Rest from running."
     },
@@ -1892,6 +2152,19 @@
       "lift": {
         "focus": "Chest & Back",
         "details": ""
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 8,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 2 \u00d7 8/side",
+          "Pallof press \u2014 2 \u00d7 10/side",
+          "Side plank \u2014 2 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side"
+        ],
+        "details": "Taper: 2 sets, same exercises, nothing new. Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1939,6 +2212,7 @@
         "focus": "Legs",
         "details": "Light maintenance"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -1955,6 +2229,19 @@
       "lift": {
         "focus": "Shoulders & Arms",
         "details": ""
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 8,
+        "home": false,
+        "exercises": [
+          "Hanging knee raises \u2014 2 \u00d7 10",
+          "Copenhagen plank, short lever \u2014 2 \u00d7 15 sec/side",
+          "Front plank \u2014 2 \u00d7 30 sec",
+          "Suitcase carry \u2014 2 \u00d7 30 m/side"
+        ],
+        "details": "Taper: 2 sets, same exercises, nothing new. Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -1988,6 +2275,7 @@
         "focus": "Back & Bis",
         "details": ""
       },
+      "core": null,
       "note": ""
     },
     {
@@ -2026,6 +2314,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": ""
     },
     {
@@ -2069,6 +2358,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Race-day rehearsal: breakfast, gels, shoes."
     },
     {
@@ -2081,6 +2371,7 @@
         "focus": "Chest, Tris & Shoulders",
         "details": "Light"
       },
+      "core": null,
       "note": "Rest from running."
     },
     {
@@ -2112,6 +2403,19 @@
       "lift": {
         "focus": "Chest & Back",
         "details": "Light"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 8,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 2 \u00d7 8/side",
+          "Pallof press \u2014 2 \u00d7 10/side",
+          "Side plank \u2014 2 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side"
+        ],
+        "details": "Taper: 2 sets, same exercises, nothing new. Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -2162,6 +2466,7 @@
         "focus": "Legs",
         "details": "Light \u2014 last leg session"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -2178,6 +2483,19 @@
       "lift": {
         "focus": "Shoulders & Arms",
         "details": "Light"
+      },
+      "core": {
+        "routine": "B",
+        "title": "Core B \u00b7 hips & lower abs",
+        "minutes": 8,
+        "home": false,
+        "exercises": [
+          "Hanging knee raises \u2014 2 \u00d7 10",
+          "Copenhagen plank, short lever \u2014 2 \u00d7 15 sec/side",
+          "Front plank \u2014 2 \u00d7 30 sec",
+          "Suitcase carry \u2014 2 \u00d7 30 m/side"
+        ],
+        "details": "Taper: 2 sets, same exercises, nothing new. Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
       },
       "note": ""
     },
@@ -2211,6 +2529,7 @@
         "focus": "Back & Bis",
         "details": "Light"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -2240,6 +2559,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": ""
     },
     {
@@ -2272,6 +2592,7 @@
         "focus": "Chest, Tris & Shoulders",
         "details": "Light"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -2281,6 +2602,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Full rest."
     },
     {
@@ -2312,6 +2634,19 @@
       "lift": {
         "focus": "Chest & Back",
         "details": "Very light, upper only"
+      },
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 8,
+        "home": false,
+        "exercises": [
+          "Dead bugs \u2014 2 \u00d7 8/side",
+          "Pallof press \u2014 2 \u00d7 10/side",
+          "Side plank \u2014 2 \u00d7 30 sec/side",
+          "Bird dogs \u2014 2 \u00d7 8/side"
+        ],
+        "details": "Very light \u2014 stop 3+ reps short of tired. Last core session before Miami."
       },
       "note": ""
     },
@@ -2356,6 +2691,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "No leg lifting this week."
     },
     {
@@ -2388,6 +2724,7 @@
         "focus": "Shoulders & Arms",
         "details": "Very light"
       },
+      "core": null,
       "note": ""
     },
     {
@@ -2426,6 +2763,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Start carb-loading Friday."
     },
     {
@@ -2435,6 +2773,7 @@
       "run": null,
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Rest. Travel to Miami; pick up bib."
     },
     {
@@ -2473,6 +2812,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Lay out gear tonight."
     },
     {
@@ -2516,6 +2856,7 @@
       },
       "cross": null,
       "lift": null,
+      "core": null,
       "note": "Race day."
     }
   ]

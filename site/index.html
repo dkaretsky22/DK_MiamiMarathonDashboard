@@ -282,6 +282,9 @@ function items(d){
     <div class="guide"><h3>At-home workout · ~40 min</h3><ol style="margin:6px 0 0;padding-left:20px">${d.lift.exercises.map(e=>`<li style="margin:5px 0">${esc(e)}</li>`).join('')}</ol>
     <p class="sub" style="margin:10px 0 0">Rest 60–90 sec between sets. Use a backpack loaded with books for extra weight; a resistance band helps for rows, curls and raises.</p></div></details>`);
   else if(d.lift)o.push(`<div class="item"><div class="ic">🏋️</div><div><b>Lift · ${esc(d.lift.focus)}${d.actual.lift?'<span class="pill done">✓ Logged</span>':''}</b>${d.lift.details?`<span>${esc(d.lift.details)}</span>`:''}</div></div>`);
+  if(d.core)o.push(`<details class="pg"><summary><div class="item"><div class="ic">🧱</div><div><b>${esc(d.core.title)} · ${d.core.minutes} min</b><span>Right after your lift${d.core.home?' · at home':''}</span><br><span class="hint"><span class="arr">▸</span> Exercises</span></div></div></summary>
+    <div class="guide"><h3>${esc(d.core.title)}</h3><ol style="margin:6px 0 0;padding-left:20px">${d.core.exercises.map(e=>`<li style="margin:5px 0">${esc(e)}</li>`).join('')}</ol>
+    <p class="sub" style="margin:10px 0 0">${esc(d.core.details)} Rest ~30 sec between sets.</p></div></details>`);
   if(!o.length)o.push(`<div class="item"><div class="ic">${/tailgate/i.test(d.note||'')?'🐊':'😴'}</div><div><b>${/tailgate/i.test(d.note||'')?'Gameday — rest day':'Rest day'}</b><span>Recover — sleep, hydrate, eat well.</span></div></div>`);
   if(d.note)o.push(`<div class="item"><div class="ic">📝</div><div><span>${esc(d.note)}</span></div></div>`);
   return o.join('');
@@ -426,9 +429,9 @@ function home(){
 }
 function weekAhead(){
   const days=[];for(let i=0;i<7;i++){const d=new Date(D(O.today));d.setDate(d.getDate()+i);const iso=d.toLocaleDateString('en-CA');days.push(O.days.find(x=>x.date===iso)||{date:iso,run:null,cross:null,lift:null,note:'',actual:{},status:''})}
-  const plannedMi=days.reduce((a,d)=>a+(d.run?d.run.miles:0),0),lifts=days.filter(d=>d.lift).length;
+  const plannedMi=days.reduce((a,d)=>a+(d.run?d.run.miles:0),0),lifts=days.filter(d=>d.lift).length,cores=days.filter(d=>d.core).length;
   return`<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
-      <div><h2 style="margin:0">The next 7 days</h2><div class="sub">${plannedMi} mi of running · ${lifts} lifts</div></div>
+      <div><h2 style="margin:0">The next 7 days</h2><div class="sub">${plannedMi} mi of running · ${lifts} lifts · ${cores} core</div></div>
       <label class="sub">Your weight (lb) for exact fuel grams: <input type="number" id="wt" min="80" max="350" value="${esc(store.get('wt_lb')||'')}" placeholder="e.g. 165"></label></div>
     <div class="wa mt">${days.map((d,i)=>`<div class="card day ${d.date===O.today?'today':''}">
       <div class="date"><span>${i===0?'Today':i===1?'Tomorrow':dn(d.date)}</span><b>${md(d.date)}</b><span>${esc(d.location||'')}</span></div>
@@ -474,7 +477,7 @@ function runs(){
 }
 function plan(){
   return shoeCard()+O.weeks.map(w=>`<details class="card ${w.is_current?'':''}" style="margin-bottom:10px" ${w.is_current?'open':''}><summary><span class="disp" style="font-size:16px">Week ${w.week} · ${esc(w.label)}</span> <span class="sub">${md(w.start)}–${md(w.end)} · ${esc(w.location)} · ${w.planned_miles} mi${w.is_past||w.is_current?` · actual ${w.actual_miles}`:''}</span>${w.is_current?' <span class="pill o">This week</span>':''}</summary>
-    <div class="scroll"><table><tbody>${O.days.filter(d=>d.week===w.week).map(d=>`<tr class="${d.date===O.today?'cur':''}"><td style="white-space:nowrap">${dn(d.date)} ${md(d.date)}</td><td>${d.run?`${ICON[d.run.type]||''} ${esc(d.run.title)}${d.date<=O.today?pill(d.status):''}${d.run.shoe?` <span class="muted" style="font-size:12px">· 👟 ${esc(d.run.shoe.short)}</span>`:''}`:'<span class="muted">Rest from running</span>'}</td><td class="muted">${d.cross?esc(d.cross.title):''}</td><td class="muted">${d.lift?'🏋️ '+esc(d.lift.focus):''}</td></tr>`).join('')}</tbody></table></div></details>`).join('')
+    <div class="scroll"><table><tbody>${O.days.filter(d=>d.week===w.week).map(d=>`<tr class="${d.date===O.today?'cur':''}"><td style="white-space:nowrap">${dn(d.date)} ${md(d.date)}</td><td>${d.run?`${ICON[d.run.type]||''} ${esc(d.run.title)}${d.date<=O.today?pill(d.status):''}${d.run.shoe?` <span class="muted" style="font-size:12px">· 👟 ${esc(d.run.shoe.short)}</span>`:''}`:'<span class="muted">Rest from running</span>'}</td><td class="muted">${d.cross?esc(d.cross.title):''}</td><td class="muted">${d.lift?'🏋️ '+esc(d.lift.focus):''}${d.core?` · 🧱 Core ${esc(d.core.routine)}`:''}</td></tr>`).join('')}</tbody></table></div></details>`).join('')
   +`<p class="sub">Paces — easy ${O.paces.easy}, long ${O.paces.long||O.paces.easy}, marathon ${O.paces.mp}, tempo ${O.paces.tempo} per mile.</p>`;
 }
 

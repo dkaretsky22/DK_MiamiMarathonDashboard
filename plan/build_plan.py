@@ -92,9 +92,9 @@ WEEKS = [
         1: (wo(6, "Tempo: 3 × 1 mi", f"1.5 mi warm-up · 3 × 1 mi @ {PACES['tempo']} w/ 90 sec jog · 1.5 mi cool-down"), None, lift(LEGS), "Run AM, lift PM."),
         2: (None, bike(40), lift(SA), ""),
         3: (easy(4), None, lift(BB), ""),
-        4: (long_(10), None, None, ""),
-        5: (rec(3), None, lift(CTS), ""),
-        6: (None, None, None, "Full rest."),
+        4: (None, None, None, "Rest — rehydrate after Thursday night. Long run moved to Saturday."),
+        5: (long_(10), None, None, "Moved from Friday."),
+        6: (rec(3), None, lift(CTS), ""),
     }),
     ("Build 2", "Gainesville", {
         0: (easy(4), None, lift(CB), ""),
@@ -206,6 +206,61 @@ def homeify(day: date, cross, lift_):
         cross = {"type": "walk", "minutes": cross["minutes"], "title": f"Brisk walk {cross['minutes']} min",
                  "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."}
     return cross, lift_
+
+
+# ---------- core (abs) ----------
+# 2–3 short sessions a week, done right after an upper-body lift so they don't add a gym trip.
+# Never the day before a long run or race (core fatigue changes running form), never on leg days.
+# A = anti-extension / anti-rotation · B = hip-stability + flexion. Taper and race week drop to 2 sets.
+CORE_NOTE = ("Do it right after your lift. Slow, controlled reps; stop when form slips. "
+             "Breathe out fully on each rep and keep your lower back still.")
+CORE_ROUTINES = {
+    ("A", "build", "gym"): ["Dead bugs — 3 × 8/side (low back pressed down)", "Pallof press, cable or band — 3 × 10/side, 2-sec hold",
+                            "Side plank — 3 × 30 sec/side", "Bird dogs — 2 × 8/side, 3-sec hold"],
+    ("B", "build", "gym"): ["Hanging knee raises — 3 × 10", "Copenhagen plank, short lever (knee on bench) — 3 × 15 sec/side",
+                            "RKC plank (squeeze glutes + abs hard) — 3 × 20 sec", "Suitcase carry, heavy DB in one hand — 3 × 30 m/side"],
+    ("A", "progress", "gym"): ["Dead bugs holding a light plate overhead — 3 × 10/side", "Half-kneeling Pallof press — 3 × 12/side, 2-sec hold",
+                               "Side plank with top-leg raise — 3 × 30 sec/side", "Bird dogs — 3 × 8/side, 3-sec hold"],
+    ("B", "progress", "gym"): ["Hanging knee raises — 3 × 12", "Copenhagen plank, short lever — 3 × 20 sec/side",
+                               "RKC plank — 3 × 30 sec", "Suitcase carry — 3 × 40 m/side"],
+    ("A", "progress", "home"): ["Dead bugs (hold a backpack overhead to make it harder) — 3 × 10/side",
+                                "Band Pallof press — or plank with alternating arm reach if no band — 3 × 10/side",
+                                "Side plank with top-leg raise — 3 × 30 sec/side", "Bird dogs — 3 × 8/side, 3-sec hold"],
+    ("B", "progress", "home"): ["Lying reverse crunches — 3 × 12", "Copenhagen plank on the couch (knee on seat) — 3 × 20 sec/side",
+                                "Plank shoulder taps, hips still — 3 × 20 total", "Loaded-backpack suitcase carry (one hand) — 3 × 40 sec/side"],
+    ("A", "taper", "gym"): ["Dead bugs — 2 × 8/side", "Pallof press — 2 × 10/side", "Side plank — 2 × 30 sec/side", "Bird dogs — 2 × 8/side"],
+    ("B", "taper", "gym"): ["Hanging knee raises — 2 × 10", "Copenhagen plank, short lever — 2 × 15 sec/side",
+                            "Front plank — 2 × 30 sec", "Suitcase carry — 2 × 30 m/side"],
+}
+CORE_TITLES = {"A": "Core A · anti-rotation", "B": "Core B · hips & lower abs"}
+# week number → {weekday: routine}. Weeks 1–2 are already done.
+CORE_SCHEDULE = {
+    3: {0: "A", 2: "B", 6: "A"},
+    4: {0: "A", 2: "B", 5: "A"},
+    5: {2: "A", 6: "B"},           # cutback + travel week: 2 sessions
+    6: {0: "A", 2: "B", 6: "A"},
+    7: {0: "A", 2: "B", 6: "A"},
+    8: {0: "A", 2: "B", 6: "A"},
+    9: {0: "A", 2: "B"},           # tune-up race Saturday
+    10: {0: "A", 2: "B"},          # taper
+    11: {0: "A"},                  # race week: one very light session, 6 days out
+}
+
+
+def core_for(week: int, day: date):
+    kind = CORE_SCHEDULE.get(week, {}).get(day.weekday())
+    if not kind:
+        return None
+    phase = "build" if week <= 4 else "progress" if week <= 8 else "taper"
+    place = "home" if at_home(day) else "gym"
+    ex = CORE_ROUTINES.get((kind, phase, place)) or CORE_ROUTINES[(kind, phase, "gym")]
+    details = CORE_NOTE
+    if week == 11:
+        details = "Very light — stop 3+ reps short of tired. Last core session before Miami."
+    elif phase == "taper":
+        details = "Taper: 2 sets, same exercises, nothing new. " + CORE_NOTE
+    return {"routine": kind, "title": CORE_TITLES[kind], "minutes": 12 if phase != "taper" else 8,
+            "home": place == "home", "exercises": ex, "details": details}
 
 
 # ---------- pace guide: structured segments for every run ----------
@@ -329,6 +384,7 @@ def build():
                 "run": run_,
                 "cross": cross,
                 "lift": lift_,
+                "core": core_for(wi + 1, day),
                 "note": note,
             })
         weeks.append({
@@ -392,6 +448,11 @@ def build_ics(plan, from_week=1, path=None):
         if l:
             hhmm, mins = TIMES["lift_weekend" if weekend else "lift_weekday"]
             evs.append(_vevent(f"{d['date']}-lift", day, hhmm, mins, f"🏋️ Lift – {l['focus']}", l["details"] or ""))
+        k = d.get("core")
+        if k:
+            start = "12:15" if weekend else "17:45"
+            desc = "\n".join([k["details"], *("• " + e for e in k["exercises"])])
+            evs.append(_vevent(f"{d['date']}-core", day, start, k["minutes"] + 3, f"🧱 {k['title']} – {k['minutes']} min", desc))
     tz = "\r\n".join([
         "BEGIN:VTIMEZONE", "TZID:America/New_York",
         "BEGIN:STANDARD", "DTSTART:19701101T020000", "RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU",
