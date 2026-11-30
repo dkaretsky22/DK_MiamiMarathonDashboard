@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T14:12+00:00",
+ "updated": "2026-11-30T12:25+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "7-1",
@@ -1114,6 +1114,13 @@
  ],
  "news": [
   {
+   "headline": "No. 3 Florida hosts No. 16 Duke after Chinyelu's 25-point showing",
+   "description": "Duke Blue Devils (5-2) at Florida Gators (7-1)",
+   "published": "2026-11-30T09:43:46Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401906775",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906775.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "Rueben Chinyelu comes up big and No. 3 Florida escapes with a 76-67 win against Milwaukee",
    "description": "\u2014 Rueben Chinyelu posted his first double-double of the season and made the first 3-pointer of his college career as No. 3 Florida escaped with a 76-67 victory against Milwaukee on Tuesday night.",
    "published": "2026-11-25T10:14:05Z",
@@ -1189,13 +1196,6 @@
    "published": "2026-11-19T09:44:02Z",
    "url": "http://www.espn.com/ncb/preview?gameId=401920517",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920517.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Houston stuns Florida, but Kelvin Sampson keeps early-season win in perspective",
-   "description": "Houston coach Kelvin Sampson isn't overreacting to November basketball, not even after his No. 8 Cougars toppled top-ranked Florida 86-76 on Wednesday night.",
-   "published": "2026-11-19T13:35:46Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50525586/houston-stuns-florida-kelvin-sampson-keeps-win-perspective",
-   "image": "https://a.espncdn.com/photo/2026/1118/r1747857_1296x1296_1-1.jpg"
   }
  ],
  "boxscores": {
