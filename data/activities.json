@@ -5005,5 +5005,23 @@
   "startTimeLocal": "2026-11-29 23:20:02",
   "trainingEffectLabel": "RECOVERY",
   "type": "running"
+ },
+ {
+  "activityId": 25249937908,
+  "activityName": "Strength",
+  "activityTrainingLoad": 5.932891845703125,
+  "aerobicTrainingEffect": 0.5,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 100.0,
+  "calories": 139.0,
+  "duration": 1613.3260498046875,
+  "elapsedDuration": 1613.3260498046875,
+  "lapCount": 1,
+  "maxHR": 138.0,
+  "movingDuration": 1613.3260498046875,
+  "parentType": 29,
+  "startTimeLocal": "2026-11-30 15:56:39",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:25+00:00",
+ "updated": "2026-11-30T21:25+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "7-1",
@@ -198,7 +198,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 16,
+   "opp_rank": 13,
    "completed": false,
    "state": "pre",
    "detail": "12/1 - 9:30 PM EST",
@@ -330,7 +330,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 7,
+   "opp_rank": 5,
    "completed": false,
    "state": "pre",
    "detail": "1/2 - 6:00 PM EST",
@@ -374,7 +374,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 14,
+   "opp_rank": 12,
    "completed": false,
    "state": "pre",
    "detail": "1/9 - 11:00 AM EST",
@@ -418,7 +418,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 15,
+   "opp_rank": 24,
    "completed": false,
    "state": "pre",
    "detail": "1/16 - 2:00 PM EST",
@@ -484,7 +484,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 9,
+   "opp_rank": 11,
    "completed": false,
    "state": "pre",
    "detail": "TBD",
@@ -528,7 +528,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 7,
+   "opp_rank": 5,
    "completed": false,
    "state": "pre",
    "detail": "2/6 - 12:00 PM EST",
@@ -594,7 +594,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": 20,
+   "opp_rank": 17,
    "completed": false,
    "state": "pre",
    "detail": "2/17 - 8:00 PM EST",
@@ -638,7 +638,7 @@
    "fla_score": null,
    "opp_score": null,
    "fla_rank": 3,
-   "opp_rank": null,
+   "opp_rank": 23,
    "completed": false,
    "state": "pre",
    "detail": "2/24 - 9:00 PM EST",
@@ -728,7 +728,7 @@
   "fla_score": null,
   "opp_score": null,
   "fla_rank": 3,
-  "opp_rank": 16,
+  "opp_rank": 13,
   "completed": false,
   "state": "pre",
   "detail": "12/1 - 9:30 PM EST",
@@ -1114,6 +1114,27 @@
  ],
  "news": [
   {
+   "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
+   "description": "Houston stays No. 1, Texas joins top-5 and Louisville makes a big jump in the latest Top-25 AP men's basketball poll.",
+   "published": "2026-11-30T19:04:25Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753644_1296x729_16-9.jpg"
+  },
+  {
+   "headline": "Louisville vaults to No. 7 in AP men's basketball poll; Houston holds down No. 1",
+   "description": "Louisville jumped up into the No. 7 spot in the AP Top 25 men's college basketball poll, while Houston held the top spot for the second straight week.",
+   "published": "2026-11-30T18:57:33Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50646257/louisville-beats-4-teams-5-days-hits-no-7-ap-men-poll",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753674_1296x729_16-9.jpg"
+  },
+  {
+   "headline": "14 can't-miss December men's games that could impact the March Madness bracket",
+   "description": "December is full of potential Final Four previews (Kansas-UConn), rematches (Duke-Florida), rivalries (Xavier-Cincinnati) and more.",
+   "published": "2026-11-30T12:56:47Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50638527/december-games-watch-impact-bracket",
+   "image": "https://a.espncdn.com/photo/2026/1129/r1753297_1296x729_16-9.jpg"
+  },
+  {
    "headline": "No. 3 Florida hosts No. 16 Duke after Chinyelu's 25-point showing",
    "description": "Duke Blue Devils (5-2) at Florida Gators (7-1)",
    "published": "2026-11-30T09:43:46Z",
@@ -1174,27 +1195,6 @@
    "description": "\u2014 Thomas Haugh scored 22 points and No. 1 Florida defeated West Virginia 85-72 on Thursday in the third-place game of the Players Era 8 tournament.",
    "published": "2026-11-19T22:08:33Z",
    "url": "http://www.espn.com/ncb/recap?gameId=401920517",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920517.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Florida Gators vs. West Virgina: Game Highlights",
-   "description": "Florida Gators vs. West Virgina: Game Highlights",
-   "published": "2026-11-20T00:41:01Z",
-   "url": "https://www.espn.com/video/clip/_/id/50534339/game-highlights",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1119/60897d19-a824-4da0-9c26-db5ac28473d8/60897d19-a824-4da0-9c26-db5ac28473d8.jpg"
-  },
-  {
-   "headline": "Men's college basketball Power Rankings: Duke drops, Kansas is new No. 1",
-   "description": "Among many Top 25 teams that suffered losses this week, including Duke and Florida, Kansas survived to take No. 1.",
-   "published": "2026-11-19T16:25:00Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50523371/mens-college-basketball-power-rankings",
-   "image": "https://a.espncdn.com/photo/2026/1118/r1747850_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "No. 1 Florida Gators and the West Virginia Mountaineers meet in Las Vegas, Nevada",
-   "description": "West Virginia Mountaineers (4-1, 0-1 Big 12) vs. Florida Gators (5-1)",
-   "published": "2026-11-19T09:44:02Z",
-   "url": "http://www.espn.com/ncb/preview?gameId=401920517",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920517.png?templateId=espn.applewatch.awayhome.1"
   }
  ],
@@ -2693,8 +2693,13 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
        "type": "str",
        "name": "str",
+       "credit": "str",
+       "height": "int",
+       "width": "int",
        "url": "str"
       }
      ],
@@ -2702,19 +2707,13 @@
       {
        "id": "int",
        "type": "str",
-       "uid": "str",
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "leagueId": "int",
-       "league": {
-        "id": "...",
-        "description": "...",
-        "abbreviation": "...",
-        "links": "..."
-       }
+       "topicId": "int"
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
        "self": {
