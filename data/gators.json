@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:02+00:00",
+ "updated": "2026-12-01T20:44+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "7-1",
@@ -1114,6 +1114,20 @@
  ],
  "news": [
   {
+   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
+   "description": "Pat Kelsey's turnaround of the Cardinals (see: their dominant Las Vegas showing) bodes well for the storied program's Final Four hopes.",
+   "published": "2026-12-01T12:45:54Z",
+   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753642_1296x729_16-9.jpg"
+  },
+  {
+   "headline": "Teams with the most at stake in the men's SEC/ACC Challenge",
+   "description": "Who needs a quality win to save their season -- or their coach? Breaking down four teams, and two marquee matchups.",
+   "published": "2026-12-01T13:12:59Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50648002/mens-sec-acc-challenge",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753791_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
    "description": "Houston stays No. 1, Texas joins top-5 and Louisville makes a big jump in the latest Top-25 AP men's basketball poll.",
    "published": "2026-11-30T19:04:25Z",
@@ -1135,9 +1149,9 @@
    "image": "https://a.espncdn.com/photo/2026/1129/r1753297_1296x729_16-9.jpg"
   },
   {
-   "headline": "No. 3 Florida hosts No. 16 Duke after Chinyelu's 25-point showing",
+   "headline": "No. 3 Florida hosts No. 13 Duke following Blackwell's 25-point game",
    "description": "Duke Blue Devils (5-2) at Florida Gators (7-1)",
-   "published": "2026-11-30T09:43:46Z",
+   "published": "2026-12-01T09:43:54Z",
    "url": "http://www.espn.com/ncb/preview?gameId=401906775",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906775.png?templateId=espn.applewatch.awayhome.1"
   },
@@ -1170,13 +1184,6 @@
    "image": "https://a.espncdn.com/photo/2026/1124/r1750774_1296x729_16-9.jpg"
   },
   {
-   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-   "description": "Kelvin Sampson's legacy is secure, and if the Players Era 8 was any indication, the Cougars are serious about that elusive national title.",
-   "published": "2026-11-24T14:14:22Z",
-   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-   "image": "https://a.espncdn.com/photo/2026/1124/r1750571_1296x729_16-9.jpg"
-  },
-  {
    "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 3",
    "description": "Stats, records and upcoming games for the Top-25 teams in the AP men's basketball poll. Houston rises, Duke falls.",
    "published": "2026-11-23T19:00:23Z",
@@ -1189,13 +1196,6 @@
    "published": "2026-11-20T07:10:56Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50505898/players-era-8-matchups-analysis",
    "image": "https://a.espncdn.com/photo/2026/1120/r1748438_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Thomas Haugh scores 22 as No. 1 Florida bounces back from first loss, beating West Virginia 85-72",
-   "description": "\u2014 Thomas Haugh scored 22 points and No. 1 Florida defeated West Virginia 85-72 on Thursday in the third-place game of the Players Era 8 tournament.",
-   "published": "2026-11-19T22:08:33Z",
-   "url": "http://www.espn.com/ncb/recap?gameId=401920517",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920517.png?templateId=espn.applewatch.awayhome.1"
   }
  ],
  "boxscores": {
@@ -2707,10 +2707,17 @@
       {
        "id": "int",
        "type": "str",
+       "uid": "str",
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "topicId": "int"
+       "leagueId": "int",
+       "league": {
+        "id": "...",
+        "description": "...",
+        "abbreviation": "...",
+        "links": "..."
+       }
       }
      ],
      "byline": "str",
