@@ -506,10 +506,22 @@ function tick(){const ms=RACE-Date.now(),d=Math.max(0,Math.floor(ms/864e5)),h=Ma
   const c=$('#cd');if(c)c.innerHTML=`<div class="d"><b>${d}</b><span>days</span></div><div><b>${String(h).padStart(2,'0')}</b><span>hrs</span></div><div><b>${String(m).padStart(2,'0')}</b><span>min</span></div><div><b>${String(s).padStart(2,'0')}</b><span>sec</span></div>`;
   const tp=$('#tipoff');if(tp){const x=new Date(tp.dataset.t)-Date.now();if(x>0){const dd=Math.floor(x/864e5),hh=Math.floor(x%864e5/36e5),mm=Math.floor(x%36e5/6e4);tp.textContent=`⏱️ Tip-off in ${dd?dd+'d ':''}${hh}h ${mm}m`}}}
 
+/* If the last sync was on an earlier day, roll "today" forward in the browser (ET) so the page never shows a stale date */
+const etToday=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+function roll(o){const t=etToday();if(!o||!o.today||t<=o.today)return o;
+  const add=(iso,n)=>{const d=D(iso);d.setDate(d.getDate()+n);return d.toLocaleDateString('en-CA')},tm=add(t,1),dd=(a,b)=>Math.round((D(a)-D(b))/864e5);
+  o.days.forEach(d=>{if(d.date>=o.today&&d.date<t&&d.status==='today')d.status=(d.actual&&(d.actual.run_miles||d.actual.cross))?'done':(d.run?'skipped':'rest');if(d.date===t&&!d.status)d.status='today'});
+  o.today=t;o.today_plan=o.days.find(x=>x.date===t)||null;o.tomorrow_plan=o.days.find(x=>x.date===tm)||null;
+  o.week_ahead=o.days.filter(x=>x.date>=t&&x.date<=add(t,6));
+  o.weeks.forEach(w=>{w.is_current=w.start<=t&&t<=w.end;w.is_past=w.end<t});
+  const cw=o.weeks.find(w=>w.is_current);if(cw){o.current_week=cw;o.countdown.week=cw.week}
+  o.countdown.race_days=dd(o.goal.race_date,t);o.countdown.half_days=dd(o.goal.tuneup.date,t);
+  return o}
+
 async function main(){
   const [a,b]=await Promise.allSettled([fetch('dashboard.json',{cache:'no-store'}).then(r=>r.json()),fetch('gators.json',{cache:'no-store'}).then(r=>r.ok?r.json():null)]);
   if(a.status!=='fulfilled')throw new Error('dashboard data missing');
-  O=a.value;G=b.status==='fulfilled'?b.value:null;
+  O=roll(a.value);G=b.status==='fulfilled'?b.value:null;
   $('#tabs').innerHTML=TABS.map(([id,ic,lab])=>`<button class="tab" role="tab" data-id="${id}">${ic} ${lab}</button>`).join('');
   $$('.tab').forEach(t=>t.addEventListener('click',()=>{location.hash=t.dataset.id}));
   if(O.demo)$('#hdr-sub').innerHTML+='<span class="demo">DEMO</span>';
@@ -517,7 +529,9 @@ async function main(){
   window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
   show(location.hash.slice(1)||'home');setInterval(tick,1000);
   // refresh data every 5 minutes if the app stays open
-  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=n;show(location.hash.slice(1)||'home')}}catch(e){}},3e5);
+  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=roll(n);show(location.hash.slice(1)||'home')}}catch(e){}},3e5);
+  // roll over at midnight / when the app is reopened the next day
+  const rolled=()=>{const t=etToday();if(O&&t>O.today){roll(O);show(location.hash.slice(1)||'home')}};setInterval(rolled,6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)rolled()});
 }
 main().catch(e=>{$('#app').innerHTML=`<div class="card">Couldn't load dashboard data: ${esc(e.message)}</div>`});
 </script>
