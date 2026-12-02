@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T15:45-05:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-02T11:44-05:00",
+ "today": "2026-12-02",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,71 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 61,
-  "half_days": 46,
+  "race_days": 60,
+  "half_days": 45,
   "week": 3,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-01",
-  "week": 3,
-  "location": "Gainesville",
-  "run": {
-   "type": "workout",
-   "miles": 6,
-   "title": "Tempo: 3 \u00d7 1 mi",
-   "details": "1.5 mi warm-up \u00b7 3 \u00d7 1 mi @ 7:40\u20137:55 w/ 90 sec jog \u00b7 1.5 mi cool-down",
-   "steps": [
-    {
-     "label": "Warm-up",
-     "miles": 1.5,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    },
-    {
-     "label": "3 \u00d7 1 mi",
-     "reps": 3,
-     "rep_miles": 1,
-     "miles": 3,
-     "pace": "7:40\u20137:55",
-     "rest": "90 sec easy jog",
-     "kind": "tempo",
-     "feel": "Comfortably hard: 3\u20134 word answers, steady breathing. Even splits \u2014 don't start fast. RPE 7/10."
-    },
-    {
-     "label": "Cool-down",
-     "miles": 1.5,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    }
-   ],
-   "shoe": {
-    "key": "megablast",
-    "name": "ASICS Megablast",
-    "short": "Megablast",
-    "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
-   }
-  },
-  "cross": null,
-  "lift": {
-   "focus": "Legs",
-   "details": ""
-  },
-  "core": null,
-  "note": "Run AM, lift PM.",
-  "actual": {
-   "run_miles": 5.17,
-   "runs": [
-    25258888525
-   ],
-   "lift": false,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-02",
   "week": 3,
   "location": "Gainesville",
@@ -125,6 +66,46 @@
    "lift": false,
    "cross": false
   },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-03",
+  "week": 3,
+  "location": "Gainesville",
+  "run": {
+   "type": "easy",
+   "miles": 4,
+   "title": "Easy 4 mi",
+   "details": "Conversational, 9:00\u20139:45/mi.",
+   "steps": [
+    {
+     "label": "Easy run",
+     "miles": 4,
+     "pace": "9:00\u20139:45",
+     "kind": "easy",
+     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Back & Bis",
+   "details": ""
+  },
+  "core": null,
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
   "status": "planned"
  },
  "current_week": {
@@ -137,7 +118,7 @@
   "actual_miles": 9.2,
   "long_planned": 10,
   "long_actual": 5.2,
-  "lifts": 1,
+  "lifts": 2,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -250,7 +231,7 @@
      "runs": [
       25258888525
      ],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
     "status": "done"
@@ -290,7 +271,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-03",
@@ -479,7 +460,7 @@
    "actual_miles": 9.2,
    "long_planned": 10,
    "long_actual": 5.2,
-   "lifts": 1,
+   "lifts": 2,
    "is_current": true,
    "is_past": false
   },
@@ -1207,7 +1188,7 @@
     "runs": [
      25258888525
     ],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "done"
@@ -1247,7 +1228,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-03",
@@ -3907,11 +3888,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 9,
-  "runs_done": 9,
+  "runs_planned": 10,
+  "runs_done": 10,
   "pct": 100,
-  "miles_planned": 39,
-  "miles_done": 43.9
+  "miles_planned": 45,
+  "miles_done": 49.0
  },
  "totals": {
   "block_miles": 49.0,
@@ -4360,6 +4341,12 @@
     "seconds": 12974,
     "source": "VO2max trend",
     "fitness_seconds": 12839
+   },
+   {
+    "date": "2026-12-02",
+    "seconds": 12950,
+    "fitness_seconds": 12815,
+    "source": "Today"
    }
   ],
   "goal_seconds": 13500
@@ -4754,10 +4741,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-02",
-    "v": 52
-   },
-   {
     "date": "2026-11-03",
     "v": 52
    },
@@ -4875,10 +4858,6 @@
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-02",
-    "v": 52
-   },
    {
     "date": "2026-11-03",
     "v": 72
@@ -4998,10 +4977,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-02",
-    "v": 3.68
-   },
-   {
     "date": "2026-11-03",
     "v": 6.05
    },
@@ -5119,10 +5094,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-02",
-    "v": 37
-   },
    {
     "date": "2026-11-03",
     "v": 66
@@ -5987,65 +5958,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-01",
-   "week": 3,
-   "location": "Gainesville",
-   "run": {
-    "type": "workout",
-    "miles": 6,
-    "title": "Tempo: 3 \u00d7 1 mi",
-    "details": "1.5 mi warm-up \u00b7 3 \u00d7 1 mi @ 7:40\u20137:55 w/ 90 sec jog \u00b7 1.5 mi cool-down",
-    "steps": [
-     {
-      "label": "Warm-up",
-      "miles": 1.5,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     },
-     {
-      "label": "3 \u00d7 1 mi",
-      "reps": 3,
-      "rep_miles": 1,
-      "miles": 3,
-      "pace": "7:40\u20137:55",
-      "rest": "90 sec easy jog",
-      "kind": "tempo",
-      "feel": "Comfortably hard: 3\u20134 word answers, steady breathing. Even splits \u2014 don't start fast. RPE 7/10."
-     },
-     {
-      "label": "Cool-down",
-      "miles": 1.5,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     }
-    ],
-    "shoe": {
-     "key": "megablast",
-     "name": "ASICS Megablast",
-     "short": "Megablast",
-     "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
-    }
-   },
-   "cross": null,
-   "lift": {
-    "focus": "Legs",
-    "details": ""
-   },
-   "core": null,
-   "note": "Run AM, lift PM.",
-   "actual": {
-    "run_miles": 5.17,
-    "runs": [
-     25258888525
-    ],
-    "lift": false,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-02",
    "week": 3,
    "location": "Gainesville",
@@ -6080,7 +5992,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-03",
@@ -6272,6 +6184,63 @@
     "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
    },
    "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-08",
+   "week": 4,
+   "location": "Gainesville",
+   "run": {
+    "type": "workout",
+    "miles": 6,
+    "title": "Tempo: 2 \u00d7 2 mi",
+    "details": "1 mi warm-up \u00b7 2 \u00d7 2 mi @ 7:40\u20137:55 w/ 2 min jog \u00b7 1 mi cool-down",
+    "steps": [
+     {
+      "label": "Warm-up",
+      "miles": 1,
+      "pace": "9:00\u20139:45",
+      "kind": "easy",
+      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+     },
+     {
+      "label": "2 \u00d7 2 mi",
+      "reps": 2,
+      "rep_miles": 2,
+      "miles": 4,
+      "pace": "7:40\u20137:55",
+      "rest": "2 min easy jog",
+      "kind": "tempo",
+      "feel": "Comfortably hard: 3\u20134 word answers, steady breathing. Even splits \u2014 don't start fast. RPE 7/10."
+     },
+     {
+      "label": "Cool-down",
+      "miles": 1,
+      "pace": "9:00\u20139:45",
+      "kind": "easy",
+      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+     }
+    ],
+    "shoe": {
+     "key": "megablast",
+     "name": "ASICS Megablast",
+     "short": "Megablast",
+     "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
+    }
+   },
+   "cross": null,
+   "lift": {
+    "focus": "Legs",
+    "details": ""
+   },
+   "core": null,
+   "note": "Run AM, lift PM.",
    "actual": {
     "run_miles": 0,
     "runs": [],

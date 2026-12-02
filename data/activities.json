@@ -5094,5 +5094,23 @@
   "startTimeLocal": "2026-12-01 11:52:56",
   "trainingEffectLabel": "LACTATE_THRESHOLD",
   "type": "running"
+ },
+ {
+  "activityId": 25262190426,
+  "activityName": "Strength",
+  "activityTrainingLoad": 22.575592041015625,
+  "aerobicTrainingEffect": 1.399999976158142,
+  "anaerobicTrainingEffect": 0.5,
+  "averageHR": 128.0,
+  "calories": 119.0,
+  "duration": 756.625,
+  "elapsedDuration": 756.625,
+  "lapCount": 1,
+  "maxHR": 158.0,
+  "movingDuration": 756.625,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-01 17:36:12",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]
