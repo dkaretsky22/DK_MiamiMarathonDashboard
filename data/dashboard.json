@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T11:44-05:00",
- "today": "2026-12-02",
+ "generated_at": "2026-12-03T13:31-05:00",
+ "today": "2026-12-03",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,49 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 60,
-  "half_days": 45,
+  "race_days": 59,
+  "half_days": 44,
   "week": 3,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-02",
-  "week": 3,
-  "location": "Gainesville",
-  "run": null,
-  "cross": {
-   "type": "bike",
-   "minutes": 40,
-   "title": "Easy bike 40 min",
-   "details": "Conversational / nose-breathing effort."
-  },
-  "lift": {
-   "focus": "Shoulders & Arms",
-   "details": ""
-  },
-  "core": {
-   "routine": "B",
-   "title": "Core B \u00b7 hips & lower abs",
-   "minutes": 12,
-   "home": false,
-   "exercises": [
-    "Hanging knee raises \u2014 3 \u00d7 10",
-    "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
-    "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
-    "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
-   ],
-   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-  },
-  "note": "",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
-   "cross": false
-  },
-  "status": "today"
- },
- "tomorrow_plan": {
   "date": "2026-12-03",
   "week": 3,
   "location": "Gainesville",
@@ -103,6 +66,23 @@
   "actual": {
    "run_miles": 0,
    "runs": [],
+   "lift": true,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-04",
+  "week": 3,
+  "location": "Gainesville",
+  "run": null,
+  "cross": null,
+  "lift": null,
+  "core": null,
+  "note": "Rest \u2014 rehydrate after Thursday night. Long run moved to Saturday.",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
    "lift": false,
    "cross": false
   },
@@ -118,7 +98,7 @@
   "actual_miles": 9.2,
   "long_planned": 10,
   "long_actual": 5.2,
-  "lifts": 2,
+  "lifts": 4,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -268,10 +248,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
-    "status": "today"
+    "status": "skipped"
    },
    {
     "date": "2026-12-03",
@@ -308,10 +288,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-04",
@@ -460,7 +440,7 @@
    "actual_miles": 9.2,
    "long_planned": 10,
    "long_actual": 5.2,
-   "lifts": 2,
+   "lifts": 4,
    "is_current": true,
    "is_past": false
   },
@@ -1225,10 +1205,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "skipped"
   },
   {
    "date": "2026-12-03",
@@ -1265,10 +1245,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-04",
@@ -4343,7 +4323,7 @@
     "fitness_seconds": 12839
    },
    {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "seconds": 12950,
     "fitness_seconds": 12815,
     "source": "Today"
@@ -4741,10 +4721,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-03",
-    "v": 52
-   },
-   {
     "date": "2026-11-04",
     "v": 47
    },
@@ -4855,13 +4831,17 @@
    {
     "date": "2026-12-01",
     "v": 45
+   },
+   {
+    "date": "2026-12-02",
+    "v": 47
+   },
+   {
+    "date": "2026-12-03",
+    "v": 45
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-03",
-    "v": 72
-   },
    {
     "date": "2026-11-04",
     "v": 74
@@ -4973,13 +4953,17 @@
    {
     "date": "2026-12-01",
     "v": 67
+   },
+   {
+    "date": "2026-12-02",
+    "v": 63
+   },
+   {
+    "date": "2026-12-03",
+    "v": 57
    }
   ],
   "sleep_hours": [
-   {
-    "date": "2026-11-03",
-    "v": 6.05
-   },
    {
     "date": "2026-11-04",
     "v": 4.13
@@ -5091,13 +5075,17 @@
    {
     "date": "2026-12-01",
     "v": 8.88
+   },
+   {
+    "date": "2026-12-02",
+    "v": 8.15
+   },
+   {
+    "date": "2026-12-03",
+    "v": 6.53
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-03",
-    "v": 66
-   },
    {
     "date": "2026-11-04",
     "v": 47
@@ -5209,6 +5197,14 @@
    {
     "date": "2026-12-01",
     "v": 82
+   },
+   {
+    "date": "2026-12-02",
+    "v": 91
+   },
+   {
+    "date": "2026-12-03",
+    "v": 75
    }
   ],
   "flags": []
@@ -5958,43 +5954,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-02",
-   "week": 3,
-   "location": "Gainesville",
-   "run": null,
-   "cross": {
-    "type": "bike",
-    "minutes": 40,
-    "title": "Easy bike 40 min",
-    "details": "Conversational / nose-breathing effort."
-   },
-   "lift": {
-    "focus": "Shoulders & Arms",
-    "details": ""
-   },
-   "core": {
-    "routine": "B",
-    "title": "Core B \u00b7 hips & lower abs",
-    "minutes": 12,
-    "home": false,
-    "exercises": [
-     "Hanging knee raises \u2014 3 \u00d7 10",
-     "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
-     "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
-     "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
-    ],
-    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-   },
-   "note": "",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
-    "cross": false
-   },
-   "status": "today"
-  },
-  {
    "date": "2026-12-03",
    "week": 3,
    "location": "Gainesville",
@@ -6029,10 +5988,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-04",
@@ -6241,6 +6200,43 @@
    },
    "core": null,
    "note": "Run AM, lift PM.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-09",
+   "week": 4,
+   "location": "Gainesville",
+   "run": null,
+   "cross": {
+    "type": "incline_walk",
+    "minutes": 35,
+    "title": "Incline walk 35 min",
+    "details": "10\u201312% incline, 3.0\u20133.5 mph, no rails. Swap for bike if legs are sore."
+   },
+   "lift": {
+    "focus": "Shoulders & Arms",
+    "details": ""
+   },
+   "core": {
+    "routine": "B",
+    "title": "Core B \u00b7 hips & lower abs",
+    "minutes": 12,
+    "home": false,
+    "exercises": [
+     "Hanging knee raises \u2014 3 \u00d7 10",
+     "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
+     "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
+     "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
+    ],
+    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+   },
+   "note": "",
    "actual": {
     "run_miles": 0,
     "runs": [],
