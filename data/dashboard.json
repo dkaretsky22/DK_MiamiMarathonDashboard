@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:13-05:00",
+ "generated_at": "2026-12-05T13:10-05:00",
  "today": "2026-12-05",
  "goal": {
   "race": "Miami Marathon",
@@ -4887,7 +4887,7 @@
    },
    {
     "date": "2026-12-05",
-    "v": 50
+    "v": 41
    }
   ],
   "hrv": [
@@ -5006,6 +5006,10 @@
    {
     "date": "2026-12-04",
     "v": 49
+   },
+   {
+    "date": "2026-12-05",
+    "v": 67
    }
   ],
   "sleep_hours": [
@@ -5124,6 +5128,10 @@
    {
     "date": "2026-12-04",
     "v": 3.97
+   },
+   {
+    "date": "2026-12-05",
+    "v": 10.12
    }
   ],
   "sleep_score": [
@@ -5242,11 +5250,13 @@
    {
     "date": "2026-12-04",
     "v": 43
+   },
+   {
+    "date": "2026-12-05",
+    "v": 95
    }
   ],
-  "flags": [
-   "Resting HR is 5+ bpm above your baseline \u2014 keep today easy or take a rest day."
-  ]
+  "flags": []
  },
  "recent_runs": [
   {

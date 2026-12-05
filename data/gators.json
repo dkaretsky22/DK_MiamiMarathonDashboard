@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:48+00:00",
+ "updated": "2026-12-05T18:10+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "7-2",
@@ -1069,6 +1069,13 @@
  ],
  "news": [
   {
+   "headline": "Vermont faces No. 3 Florida, seeks to break 5-game slide",
+   "description": "Vermont Catamounts (3-8) at Florida Gators (7-2)",
+   "published": "2026-12-05T09:46:38Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401906776",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906776.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "Men's Power Rankings: Everything looks different after Feast Week shake-ups",
    "description": "Unbeaten Houston takes the top spot, Louisville leaps into the top 10 and every top-25 spot has a new team.",
    "published": "2026-12-03T15:56:24Z",
@@ -1144,13 +1151,6 @@
    "published": "2026-11-25T10:14:05Z",
    "url": "http://www.espn.com/ncb/recap?gameId=401906774",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906774.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Rueben Chinyelu reflects on Florida's unity, game expansion",
-   "description": "After hitting a career-high 25 points, Chinyelu credits his teammates for helping his flow as he discusses the interior battle and a brief expansion of his game beyond the arc.",
-   "published": "2026-11-25T04:30:31Z",
-   "url": "https://www.espn.com/video/clip/_/id/50589735/rueben-chinyelu-reflects-florida-unity-game-expansion",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1124/dm_261124_SEC_NCB_Interview_Chinyelu_Postgame_261124/dm_261124_SEC_NCB_Interview_Chinyelu_Postgame_261124.jpg"
   }
  ],
  "boxscores": {
@@ -2770,13 +2770,8 @@
      "published": "str",
      "images": [
       {
-       "dataSourceIdentifier": "str",
-       "id": "int",
        "type": "str",
        "name": "str",
-       "credit": "str",
-       "height": "int",
-       "width": "int",
        "url": "str"
       }
      ],
@@ -2797,7 +2792,6 @@
        }
       }
      ],
-     "byline": "str",
      "links": {
       "api": {
        "self": {
