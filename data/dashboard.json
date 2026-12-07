@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:58-05:00",
+ "generated_at": "2026-12-06T23:10-05:00",
  "today": "2026-12-06",
  "goal": {
   "race": "Miami Marathon",
@@ -78,7 +78,7 @@
   "actual": {
    "run_miles": 0,
    "runs": [],
-   "lift": false,
+   "lift": true,
    "cross": false
   },
   "status": "today"
@@ -145,7 +145,7 @@
   "actual_miles": 23.2,
   "long_planned": 10,
   "long_actual": 10.0,
-  "lifts": 4,
+  "lifts": 5,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -445,7 +445,7 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
     "status": "today"
@@ -491,7 +491,7 @@
    "actual_miles": 23.2,
    "long_planned": 10,
    "long_actual": 10.0,
-   "lifts": 4,
+   "lifts": 5,
    "is_current": true,
    "is_past": false
   },
@@ -1406,7 +1406,7 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "today"
@@ -6012,7 +6012,7 @@
    "icon": "\ud83c\udfcb\ufe0f",
    "name": "Iron Gator",
    "desc": "5 lifts in one week",
-   "earned": null
+   "earned": "2026-12-06"
   },
   {
    "icon": "\u26a1",
@@ -6081,7 +6081,7 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "today"
