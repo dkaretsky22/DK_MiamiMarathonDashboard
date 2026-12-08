@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:39+00:00",
+ "updated": "2026-12-08T16:00+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "8-2",
@@ -1099,6 +1099,13 @@
  ],
  "news": [
   {
+   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
+   "description": "Kansas is back on the 1-line after three seasons, solidifying its status as the bluest of blue bloods.",
+   "published": "2026-12-08T14:34:11Z",
+   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+   "image": "https://a.espncdn.com/photo/2026/1208/r1757232_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 5",
    "description": "Houston, Illinois, Texas, Michigan State and Kansas lead the latest AP Top 25 men's basketball poll.",
    "published": "2026-12-07T19:54:54Z",
@@ -1153,13 +1160,6 @@
    "published": "2026-12-02T05:08:32Z",
    "url": "http://www.espn.com/ncb/recap?gameId=401906775",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906775.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-   "description": "Pat Kelsey's turnaround of the Cardinals (see: their dominant Las Vegas showing) bodes well for the storied program's Final Four hopes.",
-   "published": "2026-12-01T12:45:54Z",
-   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753642_1296x729_16-9.jpg"
   },
   {
    "headline": "Teams with the most at stake in the men's SEC/ACC Challenge",
@@ -2956,7 +2956,6 @@
        "id": "int",
        "type": "str",
        "name": "str",
-       "caption": "str",
        "credit": "str",
        "height": "int",
        "width": "int",
@@ -2967,10 +2966,17 @@
       {
        "id": "int",
        "type": "str",
+       "uid": "str",
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "topicId": "int"
+       "leagueId": "int",
+       "league": {
+        "id": "...",
+        "description": "...",
+        "abbreviation": "...",
+        "links": "..."
+       }
       }
      ],
      "byline": "str",
