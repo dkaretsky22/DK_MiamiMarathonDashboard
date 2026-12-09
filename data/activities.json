@@ -5318,5 +5318,23 @@
   "trainingEffectLabel": "LACTATE_THRESHOLD",
   "type": "running",
   "vO2MaxValue": 56.0
+ },
+ {
+  "activityId": 25338125415,
+  "activityName": "Strength",
+  "activityTrainingLoad": 3.900970458984375,
+  "aerobicTrainingEffect": 0.30000001192092896,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 100.0,
+  "calories": 97.0,
+  "duration": 1143.116943359375,
+  "elapsedDuration": 1143.116943359375,
+  "lapCount": 1,
+  "maxHR": 140.0,
+  "movingDuration": 1143.116943359375,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-08 21:42:52",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]

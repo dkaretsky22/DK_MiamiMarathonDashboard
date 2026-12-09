@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T20:47-05:00",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09T08:44-05:00",
+ "today": "2026-12-09",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,71 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 54,
-  "half_days": 39,
+  "race_days": 53,
+  "half_days": 38,
   "week": 4,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-08",
-  "week": 4,
-  "location": "Gainesville",
-  "run": {
-   "type": "workout",
-   "miles": 6,
-   "title": "Tempo: 2 \u00d7 2 mi",
-   "details": "1 mi warm-up \u00b7 2 \u00d7 2 mi @ 7:40\u20137:55 w/ 2 min jog \u00b7 1 mi cool-down",
-   "steps": [
-    {
-     "label": "Warm-up",
-     "miles": 1,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    },
-    {
-     "label": "2 \u00d7 2 mi",
-     "reps": 2,
-     "rep_miles": 2,
-     "miles": 4,
-     "pace": "7:40\u20137:55",
-     "rest": "2 min easy jog",
-     "kind": "tempo",
-     "feel": "Comfortably hard: 3\u20134 word answers, steady breathing. Even splits \u2014 don't start fast. RPE 7/10."
-    },
-    {
-     "label": "Cool-down",
-     "miles": 1,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    }
-   ],
-   "shoe": {
-    "key": "megablast",
-    "name": "ASICS Megablast",
-    "short": "Megablast",
-    "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
-   }
-  },
-  "cross": null,
-  "lift": {
-   "focus": "Legs",
-   "details": ""
-  },
-  "core": null,
-  "note": "Run AM, lift PM.",
-  "actual": {
-   "run_miles": 6.0,
-   "runs": [
-    25336188671
-   ],
-   "lift": false,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-09",
   "week": 4,
   "location": "Gainesville",
@@ -125,6 +66,46 @@
    "lift": false,
    "cross": false
   },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-10",
+  "week": 4,
+  "location": "Gainesville",
+  "run": {
+   "type": "easy",
+   "miles": 5,
+   "title": "Easy 5 mi",
+   "details": "Conversational, 9:00\u20139:45/mi.",
+   "steps": [
+    {
+     "label": "Easy run",
+     "miles": 5,
+     "pace": "9:00\u20139:45",
+     "kind": "easy",
+     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Back & Bis",
+   "details": ""
+  },
+  "core": null,
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
   "status": "planned"
  },
  "current_week": {
@@ -137,7 +118,7 @@
   "actual_miles": 10.0,
   "long_planned": 13,
   "long_actual": 6.0,
-  "lifts": 1,
+  "lifts": 2,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -249,7 +230,7 @@
      "runs": [
       25336188671
      ],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
     "status": "done"
@@ -289,7 +270,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-10",
@@ -499,7 +480,7 @@
    "actual_miles": 10.0,
    "long_planned": 13,
    "long_actual": 6.0,
-   "lifts": 1,
+   "lifts": 2,
    "is_current": true,
    "is_past": false
   },
@@ -1515,7 +1496,7 @@
     "runs": [
      25336188671
     ],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "done"
@@ -1555,7 +1536,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-10",
@@ -3923,11 +3904,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 14,
-  "runs_done": 14,
+  "runs_planned": 15,
+  "runs_done": 15,
   "pct": 100,
-  "miles_planned": 66,
-  "miles_done": 70.0
+  "miles_planned": 72,
+  "miles_done": 76.0
  },
  "totals": {
   "block_miles": 76.1,
@@ -4406,45 +4387,44 @@
     "seconds": 13199,
     "source": "VO2max trend",
     "fitness_seconds": 12839
+   },
+   {
+    "date": "2026-12-09",
+    "seconds": 13199,
+    "fitness_seconds": 12839,
+    "source": "Today"
    }
   ],
   "goal_seconds": 13500
  },
  "efficiency": [
   {
-   "date": "2026-07-11",
-   "ef": 1.136,
-   "pace": "8:51",
-   "hr": 160.0,
-   "ef_avg": 1.136
-  },
-  {
    "date": "2026-07-16",
    "ef": 1.137,
    "pace": "8:51",
    "hr": 160.0,
-   "ef_avg": 1.136
+   "ef_avg": 1.137
   },
   {
    "date": "2026-07-18",
    "ef": 1.149,
    "pace": "8:49",
    "hr": 159.0,
-   "ef_avg": 1.141
+   "ef_avg": 1.143
   },
   {
    "date": "2026-07-20",
    "ef": 1.165,
    "pace": "9:09",
    "hr": 151.0,
-   "ef_avg": 1.147
+   "ef_avg": 1.15
   },
   {
    "date": "2026-07-29",
    "ef": 1.142,
    "pace": "9:43",
    "hr": 145.0,
-   "ef_avg": 1.146
+   "ef_avg": 1.148
   },
   {
    "date": "2026-07-31",
@@ -4821,10 +4801,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-09",
-    "v": 43
-   },
-   {
     "date": "2026-11-10",
     "v": 44
    },
@@ -4939,13 +4915,13 @@
    {
     "date": "2026-12-08",
     "v": 43
+   },
+   {
+    "date": "2026-12-09",
+    "v": 49
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-09",
-    "v": 61
-   },
    {
     "date": "2026-11-10",
     "v": 62
@@ -5065,10 +5041,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-09",
-    "v": 7.05
-   },
-   {
     "date": "2026-11-10",
     "v": 7.2
    },
@@ -5186,10 +5158,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-09",
-    "v": 77
-   },
    {
     "date": "2026-11-10",
     "v": 78
@@ -6054,65 +6022,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-08",
-   "week": 4,
-   "location": "Gainesville",
-   "run": {
-    "type": "workout",
-    "miles": 6,
-    "title": "Tempo: 2 \u00d7 2 mi",
-    "details": "1 mi warm-up \u00b7 2 \u00d7 2 mi @ 7:40\u20137:55 w/ 2 min jog \u00b7 1 mi cool-down",
-    "steps": [
-     {
-      "label": "Warm-up",
-      "miles": 1,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     },
-     {
-      "label": "2 \u00d7 2 mi",
-      "reps": 2,
-      "rep_miles": 2,
-      "miles": 4,
-      "pace": "7:40\u20137:55",
-      "rest": "2 min easy jog",
-      "kind": "tempo",
-      "feel": "Comfortably hard: 3\u20134 word answers, steady breathing. Even splits \u2014 don't start fast. RPE 7/10."
-     },
-     {
-      "label": "Cool-down",
-      "miles": 1,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     }
-    ],
-    "shoe": {
-     "key": "megablast",
-     "name": "ASICS Megablast",
-     "short": "Megablast",
-     "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
-    }
-   },
-   "cross": null,
-   "lift": {
-    "focus": "Legs",
-    "details": ""
-   },
-   "core": null,
-   "note": "Run AM, lift PM.",
-   "actual": {
-    "run_miles": 6.0,
-    "runs": [
-     25336188671
-    ],
-    "lift": false,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-09",
    "week": 4,
    "location": "Gainesville",
@@ -6147,7 +6056,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-10",
@@ -6348,6 +6257,23 @@
    },
    "core": null,
    "note": "Before travel.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-15",
+   "week": 5,
+   "location": "Gainesville \u2192 New York",
+   "run": null,
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "Travel to NY (approx.) \u2014 rest.",
    "actual": {
     "run_miles": 0,
     "runs": [],
