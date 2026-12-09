@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:00-05:00",
+ "generated_at": "2026-12-08T20:47-05:00",
  "today": "2026-12-08",
  "goal": {
   "race": "Miami Marathon",
@@ -81,12 +81,14 @@
   "core": null,
   "note": "Run AM, lift PM.",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
+   "run_miles": 6.0,
+   "runs": [
+    25336188671
+   ],
    "lift": false,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-09",
@@ -132,9 +134,9 @@
   "start": "2026-12-07",
   "end": "2026-12-13",
   "planned_miles": 31.0,
-  "actual_miles": 4.0,
+  "actual_miles": 10.0,
   "long_planned": 13,
-  "long_actual": 4.0,
+  "long_actual": 6.0,
   "lifts": 1,
   "is_current": true,
   "is_past": false,
@@ -243,12 +245,14 @@
     "core": null,
     "note": "Run AM, lift PM.",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
+     "run_miles": 6.0,
+     "runs": [
+      25336188671
+     ],
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-09",
@@ -492,9 +496,9 @@
    "start": "2026-12-07",
    "end": "2026-12-13",
    "planned_miles": 31.0,
-   "actual_miles": 4.0,
+   "actual_miles": 10.0,
    "long_planned": 13,
-   "long_actual": 4.0,
+   "long_actual": 6.0,
    "lifts": 1,
    "is_current": true,
    "is_past": false
@@ -1507,12 +1511,14 @@
    "core": null,
    "note": "Run AM, lift PM.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 6.0,
+    "runs": [
+     25336188671
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-09",
@@ -3924,8 +3930,8 @@
   "miles_done": 70.0
  },
  "totals": {
-  "block_miles": 70.1,
-  "block_runs": 16,
+  "block_miles": 76.1,
+  "block_runs": 17,
   "longest": 10.0
  },
  "prediction": {
@@ -4398,8 +4404,8 @@
    {
     "date": "2026-12-08",
     "seconds": 13199,
-    "fitness_seconds": 12839,
-    "source": "Today"
+    "source": "VO2max trend",
+    "fitness_seconds": 12839
    }
   ],
   "goal_seconds": 13500
@@ -4929,6 +4935,10 @@
    {
     "date": "2026-12-07",
     "v": 43
+   },
+   {
+    "date": "2026-12-08",
+    "v": 43
    }
   ],
   "hrv": [
@@ -5047,6 +5057,10 @@
    {
     "date": "2026-12-07",
     "v": 62
+   },
+   {
+    "date": "2026-12-08",
+    "v": 63
    }
   ],
   "sleep_hours": [
@@ -5165,6 +5179,10 @@
    {
     "date": "2026-12-07",
     "v": 7.65
+   },
+   {
+    "date": "2026-12-08",
+    "v": 9.22
    }
   ],
   "sleep_score": [
@@ -5283,11 +5301,31 @@
    {
     "date": "2026-12-07",
     "v": 67
+   },
+   {
+    "date": "2026-12-08",
+    "v": 87
    }
   ],
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25336188671,
+   "date": "2026-12-08",
+   "name": "Gainesville Running",
+   "type": "running",
+   "miles": 6.0,
+   "time": "49:10",
+   "pace": "8:11",
+   "pace_s": 491,
+   "hr": 164.0,
+   "max_hr": 180.0,
+   "elev_ft": 12,
+   "cadence": 168.765625,
+   "te": 4.0,
+   "label": "LACTATE_THRESHOLD"
+  },
   {
    "id": 25325487775,
    "date": "2026-12-07",
@@ -5911,27 +5949,11 @@
    "cadence": 165.53125,
    "te": 3.4000000953674316,
    "label": "TEMPO"
-  },
-  {
-   "id": 24567346930,
-   "date": "2026-10-01",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 3.03,
-   "time": "27:52",
-   "pace": "9:12",
-   "pace_s": 552,
-   "hr": 154.0,
-   "max_hr": 177.0,
-   "elev_ft": 72,
-   "cadence": 167.4375,
-   "te": 3.0,
-   "label": "AEROBIC_BASE"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 14,
+ "streak": 15,
  "prs": [
   {
    "label": "Longest run",
@@ -6015,7 +6037,7 @@
    "icon": "\u26a1",
    "name": "Race-Pace Ready",
    "desc": "6+ miles averaging 8:35 or faster",
-   "earned": null
+   "earned": "2026-12-08"
   },
   {
    "icon": "\ud83c\udfc1",
@@ -6081,12 +6103,14 @@
    "core": null,
    "note": "Run AM, lift PM.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 6.0,
+    "runs": [
+     25336188671
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-09",
@@ -6334,24 +6358,24 @@
   }
  ],
  "road": {
-  "miles": 70.1,
+  "miles": 76.1,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25325487775,
-  "date": "2026-12-07",
+  "id": 25336188671,
+  "date": "2026-12-08",
   "name": "Gainesville Running",
   "type": "running",
-  "miles": 4.0,
-  "time": "36:03",
-  "pace": "9:00",
-  "pace_s": 540,
-  "hr": 156.0,
-  "max_hr": 181.0,
-  "elev_ft": 113,
-  "cadence": 168.34375,
-  "te": 3.200000047683716,
-  "label": "TEMPO"
+  "miles": 6.0,
+  "time": "49:10",
+  "pace": "8:11",
+  "pace_s": 491,
+  "hr": 164.0,
+  "max_hr": 180.0,
+  "elev_ft": 12,
+  "cadence": 168.765625,
+  "te": 4.0,
+  "label": "LACTATE_THRESHOLD"
  },
  "sync_warnings": [],
  "demo": false
