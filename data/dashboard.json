@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:44-05:00",
+ "generated_at": "2026-12-09T23:42-05:00",
  "today": "2026-12-09",
  "goal": {
   "race": "Miami Marathon",
@@ -63,10 +63,10 @@
   "actual": {
    "run_miles": 0,
    "runs": [],
-   "lift": false,
-   "cross": false
+   "lift": true,
+   "cross": true
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-10",
@@ -118,7 +118,7 @@
   "actual_miles": 10.0,
   "long_planned": 13,
   "long_actual": 6.0,
-  "lifts": 2,
+  "lifts": 3,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -267,10 +267,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
-     "cross": false
+     "lift": true,
+     "cross": true
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-10",
@@ -480,7 +480,7 @@
    "actual_miles": 10.0,
    "long_planned": 13,
    "long_actual": 6.0,
-   "lifts": 2,
+   "lifts": 3,
    "is_current": true,
    "is_past": false
   },
@@ -1533,10 +1533,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-10",
@@ -4918,7 +4918,7 @@
    },
    {
     "date": "2026-12-09",
-    "v": 49
+    "v": 47
    }
   ],
   "hrv": [
@@ -5037,6 +5037,10 @@
    {
     "date": "2026-12-08",
     "v": 63
+   },
+   {
+    "date": "2026-12-09",
+    "v": 48
    }
   ],
   "sleep_hours": [
@@ -5155,6 +5159,10 @@
    {
     "date": "2026-12-08",
     "v": 9.22
+   },
+   {
+    "date": "2026-12-09",
+    "v": 7.5
    }
   ],
   "sleep_score": [
@@ -5273,6 +5281,10 @@
    {
     "date": "2026-12-08",
     "v": 87
+   },
+   {
+    "date": "2026-12-09",
+    "v": 66
    }
   ],
   "flags": []
@@ -6053,10 +6065,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-10",

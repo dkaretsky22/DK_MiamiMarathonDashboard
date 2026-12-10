@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:00+00:00",
+ "updated": "2026-12-10T04:42+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "8-2",
@@ -1099,6 +1099,13 @@
  ],
  "news": [
   {
+   "headline": "Men's college basketball championship, Wooden Award odds: Illinois, Houston on top",
+   "description": "The updated odds to win the 2027 men's college basketball championship and the Wooden Award.",
+   "published": "2026-12-09T21:07:19Z",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50586090/ncaa-mens-college-basketball-odds-championship-conference",
+   "image": "https://a.espncdn.com/photo/2026/1209/r1757813_1296x729_16-9.jpg"
+  },
+  {
    "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
    "description": "Kansas is back on the 1-line after three seasons, solidifying its status as the bluest of blue bloods.",
    "published": "2026-12-08T14:34:11Z",
@@ -1174,13 +1181,6 @@
    "published": "2026-11-30T19:04:25Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
    "image": "https://a.espncdn.com/photo/2026/1130/r1753644_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Louisville vaults to No. 7 in AP men's basketball poll; Houston holds down No. 1",
-   "description": "Louisville jumped up into the No. 7 spot in the AP Top 25 men's college basketball poll, while Houston held the top spot for the second straight week.",
-   "published": "2026-11-30T19:07:24Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50646257/louisville-beats-4-teams-5-days-hits-no-7-ap-men-poll",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753674_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
@@ -2956,6 +2956,7 @@
        "id": "int",
        "type": "str",
        "name": "str",
+       "caption": "str",
        "credit": "str",
        "height": "int",
        "width": "int",
