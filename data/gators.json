@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:42+00:00",
+ "updated": "2026-12-10T20:20+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "8-2",
@@ -1099,6 +1099,13 @@
  ],
  "news": [
   {
+   "headline": "Men's Power Rankings: Houston edges out Illinois for the top spot",
+   "description": "Houston's unbeaten record trumps Illinois's margin of victory -- for now.",
+   "published": "2026-12-10T16:39:56Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50733681/mens-college-basketball-power-rankings-houston-illinois",
+   "image": "https://a.espncdn.com/photo/2026/1210/r1758161_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Men's college basketball championship, Wooden Award odds: Illinois, Houston on top",
    "description": "The updated odds to win the 2027 men's college basketball championship and the Wooden Award.",
    "published": "2026-12-09T21:07:19Z",
@@ -1174,13 +1181,6 @@
    "published": "2026-12-01T13:12:59Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50648002/mens-sec-acc-challenge",
    "image": "https://a.espncdn.com/photo/2026/1130/r1753791_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
-   "description": "Houston stays No. 1, Texas joins top-5 and Louisville makes a big jump in the latest Top-25 AP men's basketball poll.",
-   "published": "2026-11-30T19:04:25Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753644_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
@@ -2956,7 +2956,6 @@
        "id": "int",
        "type": "str",
        "name": "str",
-       "caption": "str",
        "credit": "str",
        "height": "int",
        "width": "int",

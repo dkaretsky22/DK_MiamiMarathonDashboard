@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T23:42-05:00",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10T15:20-05:00",
+ "today": "2026-12-10",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,49 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 53,
-  "half_days": 38,
+  "race_days": 52,
+  "half_days": 37,
   "week": 4,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-09",
-  "week": 4,
-  "location": "Gainesville",
-  "run": null,
-  "cross": {
-   "type": "incline_walk",
-   "minutes": 35,
-   "title": "Incline walk 35 min",
-   "details": "10\u201312% incline, 3.0\u20133.5 mph, no rails. Swap for bike if legs are sore."
-  },
-  "lift": {
-   "focus": "Shoulders & Arms",
-   "details": ""
-  },
-  "core": {
-   "routine": "B",
-   "title": "Core B \u00b7 hips & lower abs",
-   "minutes": 12,
-   "home": false,
-   "exercises": [
-    "Hanging knee raises \u2014 3 \u00d7 10",
-    "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
-    "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
-    "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
-   ],
-   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-  },
-  "note": "",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": true,
-   "cross": true
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-10",
   "week": 4,
   "location": "Gainesville",
@@ -100,6 +63,50 @@
   },
   "core": null,
   "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-11",
+  "week": 4,
+  "location": "Gainesville",
+  "run": {
+   "type": "long",
+   "miles": 13,
+   "title": "Long run 13 mi",
+   "details": "10 easy, last 3 @ marathon pace (8:35).",
+   "steps": [
+    {
+     "label": "Easy miles",
+     "miles": 10,
+     "pace": "9:00\u20139:30",
+     "kind": "long",
+     "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
+    },
+    {
+     "label": "Marathon-pace finish",
+     "miles": 3,
+     "pace": "8:35",
+     "kind": "mp",
+     "feel": "Goal marathon pace: controlled, rhythmic, short phrases only. RPE 5\u20136/10."
+    }
+   ],
+   "shoe": {
+    "key": "megablast",
+    "name": "ASICS Megablast",
+    "short": "Megablast",
+    "why": "Marathon-pace miles in this run. Wear the faster, lighter shoe."
+   }
+  },
+  "cross": null,
+  "lift": null,
+  "core": null,
+  "note": "First marathon-pace miles.",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -310,7 +317,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-11",
@@ -1576,7 +1583,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-11",
@@ -4389,7 +4396,7 @@
     "fitness_seconds": 12839
    },
    {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "seconds": 13199,
     "fitness_seconds": 12839,
     "source": "Today"
@@ -4801,10 +4808,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-10",
-    "v": 44
-   },
-   {
     "date": "2026-11-11",
     "v": 44
    },
@@ -4919,13 +4922,13 @@
    {
     "date": "2026-12-09",
     "v": 47
+   },
+   {
+    "date": "2026-12-10",
+    "v": 46
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-10",
-    "v": 62
-   },
    {
     "date": "2026-11-11",
     "v": 61
@@ -5041,13 +5044,13 @@
    {
     "date": "2026-12-09",
     "v": 48
+   },
+   {
+    "date": "2026-12-10",
+    "v": 52
    }
   ],
   "sleep_hours": [
-   {
-    "date": "2026-11-10",
-    "v": 7.2
-   },
    {
     "date": "2026-11-11",
     "v": 9.95
@@ -5163,13 +5166,13 @@
    {
     "date": "2026-12-09",
     "v": 7.5
+   },
+   {
+    "date": "2026-12-10",
+    "v": 8.58
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-10",
-    "v": 78
-   },
    {
     "date": "2026-11-11",
     "v": 60
@@ -5285,6 +5288,10 @@
    {
     "date": "2026-12-09",
     "v": 66
+   },
+   {
+    "date": "2026-12-10",
+    "v": 77
    }
   ],
   "flags": []
@@ -6034,43 +6041,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-09",
-   "week": 4,
-   "location": "Gainesville",
-   "run": null,
-   "cross": {
-    "type": "incline_walk",
-    "minutes": 35,
-    "title": "Incline walk 35 min",
-    "details": "10\u201312% incline, 3.0\u20133.5 mph, no rails. Swap for bike if legs are sore."
-   },
-   "lift": {
-    "focus": "Shoulders & Arms",
-    "details": ""
-   },
-   "core": {
-    "routine": "B",
-    "title": "Core B \u00b7 hips & lower abs",
-    "minutes": 12,
-    "home": false,
-    "exercises": [
-     "Hanging knee raises \u2014 3 \u00d7 10",
-     "Copenhagen plank, short lever (knee on bench) \u2014 3 \u00d7 15 sec/side",
-     "RKC plank (squeeze glutes + abs hard) \u2014 3 \u00d7 20 sec",
-     "Suitcase carry, heavy DB in one hand \u2014 3 \u00d7 30 m/side"
-    ],
-    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-   },
-   "note": "",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": true,
-    "cross": true
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-10",
    "week": 4,
    "location": "Gainesville",
@@ -6108,7 +6078,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-11",
@@ -6286,6 +6256,67 @@
    "lift": null,
    "core": null,
    "note": "Travel to NY (approx.) \u2014 rest.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-16",
+   "week": 5,
+   "location": "Gainesville \u2192 New York",
+   "run": {
+    "type": "easy",
+    "miles": 4,
+    "title": "Easy 4 mi",
+    "details": "Conversational, 9:00\u20139:45/mi.",
+    "steps": [
+     {
+      "label": "Easy run",
+      "miles": 4,
+      "pace": "9:00\u20139:45",
+      "kind": "easy",
+      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+     }
+    ],
+    "shoe": {
+     "key": "vomero",
+     "name": "Nike Vomero Plus",
+     "short": "Vomero+",
+     "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+    }
+   },
+   "cross": null,
+   "lift": {
+    "focus": "Chest & Back",
+    "home": true,
+    "exercises": [
+     "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
+     "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
+     "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
+     "Backpack bent-over rows \u2014 4 \u00d7 12",
+     "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
+     "Plank \u2014 3 \u00d7 45 sec"
+    ],
+    "details": "At home \u00b7 ~40 min"
+   },
+   "core": {
+    "routine": "A",
+    "title": "Core A \u00b7 anti-rotation",
+    "minutes": 12,
+    "home": true,
+    "exercises": [
+     "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+     "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+     "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+     "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+    ],
+    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+   },
+   "note": "",
    "actual": {
     "run_miles": 0,
     "runs": [],
