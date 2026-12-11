@@ -5398,5 +5398,30 @@
   "startTimeLocal": "2026-12-09 20:42:05",
   "trainingEffectLabel": "RECOVERY",
   "type": "indoor_cardio"
+ },
+ {
+  "activityId": 25357361214,
+  "activityName": "Gainesville Running",
+  "activityTrainingLoad": 81.25515747070312,
+  "aerobicTrainingEffect": 3.0,
+  "anaerobicTrainingEffect": 0.10000000149011612,
+  "averageHR": 138.0,
+  "averageRunningCadenceInStepsPerMinute": 166.40625,
+  "averageSpeed": 3.0829999446868896,
+  "avgStrideLength": 110.64000244140625,
+  "calories": 514.0,
+  "distance": 8055.1298828125,
+  "duration": 2612.419921875,
+  "elapsedDuration": 2634.173095703125,
+  "elevationGain": 20.09134292602539,
+  "lapCount": 6,
+  "maxHR": 177.0,
+  "maxSpeed": 3.7160000801086426,
+  "movingDuration": 2608.261993408203,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-10 16:48:10",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "running",
+  "vO2MaxValue": 56.0
  }
 ]
