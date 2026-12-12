@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:20+00:00",
+ "updated": "2026-12-12T03:40+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "8-2",
@@ -408,7 +408,7 @@
   },
   {
    "id": "401902335",
-   "date": "2027-01-16T19:00Z",
+   "date": "2027-01-16T18:00Z",
    "opponent": "Alabama Crimson Tide",
    "opp_short": "Alabama",
    "opp_abbr": "ALA",
@@ -421,7 +421,7 @@
    "opp_rank": null,
    "completed": false,
    "state": "pre",
-   "detail": "1/16 - 2:00 PM EST",
+   "detail": "1/16 - 1:00 PM EST",
    "result": null,
    "tv": "",
    "venue": "Coleman Coliseum",
@@ -1099,6 +1099,20 @@
  ],
  "news": [
   {
+   "headline": "Ranking the AP top 12 by their likelihood to win the national championship",
+   "description": "Historically, the national champion is found among the sixth AP poll's top 12 teams. Who could it be this season?",
+   "published": "2026-12-11T13:34:30Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753651_1296x729_16-9.jpg"
+  },
+  {
+   "headline": "No. 9 Florida Gators and the Georgia Tech Yellow Jackets square off in Orlando, Florida",
+   "description": "Georgia Tech Yellow Jackets (7-4) vs. Florida Gators (8-2)",
+   "published": "2026-12-11T09:24:01Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401920313",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "Men's Power Rankings: Houston edges out Illinois for the top spot",
    "description": "Houston's unbeaten record trumps Illinois's margin of victory -- for now.",
    "published": "2026-12-10T16:39:56Z",
@@ -1167,20 +1181,6 @@
    "published": "2026-12-02T05:11:52Z",
    "url": "https://www.espn.com/video/clip/_/id/50660650/game-highlights",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/2ba1a52a-24a4-4d39-8592-fd1303935562/2ba1a52a-24a4-4d39-8592-fd1303935562.jpg"
-  },
-  {
-   "headline": "Boozer scores 25, No. 13 Duke takes down No. 3 Florida 74-63",
-   "description": "\u2014 Cayden Boozer's 25 points helped No. 13 Duke defeat No. 3 Florida 74-63 on Tuesday.",
-   "published": "2026-12-02T05:08:32Z",
-   "url": "http://www.espn.com/ncb/recap?gameId=401906775",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906775.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Teams with the most at stake in the men's SEC/ACC Challenge",
-   "description": "Who needs a quality win to save their season -- or their coach? Breaking down four teams, and two marquee matchups.",
-   "published": "2026-12-01T13:12:59Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50648002/mens-sec-acc-challenge",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753791_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
