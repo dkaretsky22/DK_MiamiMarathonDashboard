@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T22:40-05:00",
- "today": "2026-12-11",
+ "generated_at": "2026-12-12T13:59-05:00",
+ "today": "2026-12-12",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,58 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 51,
-  "half_days": 36,
+  "race_days": 50,
+  "half_days": 35,
   "week": 4,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-11",
-  "week": 4,
-  "location": "Gainesville",
-  "run": {
-   "type": "long",
-   "miles": 13,
-   "title": "Long run 13 mi",
-   "details": "10 easy, last 3 @ marathon pace (8:35).",
-   "steps": [
-    {
-     "label": "Easy miles",
-     "miles": 10,
-     "pace": "9:00\u20139:30",
-     "kind": "long",
-     "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
-    },
-    {
-     "label": "Marathon-pace finish",
-     "miles": 3,
-     "pace": "8:35",
-     "kind": "mp",
-     "feel": "Goal marathon pace: controlled, rhythmic, short phrases only. RPE 5\u20136/10."
-    }
-   ],
-   "shoe": {
-    "key": "megablast",
-    "name": "ASICS Megablast",
-    "short": "Megablast",
-    "why": "Marathon-pace miles in this run. Wear the faster, lighter shoe."
-   }
-  },
-  "cross": null,
-  "lift": null,
-  "core": null,
-  "note": "First marathon-pace miles.",
-  "actual": {
-   "run_miles": 13.11,
-   "runs": [
-    25364860810
-   ],
-   "lift": false,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-12",
   "week": 4,
   "location": "Gainesville",
@@ -121,6 +75,23 @@
    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
   },
   "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-13",
+  "week": 4,
+  "location": "Gainesville",
+  "run": null,
+  "cross": null,
+  "lift": null,
+  "core": null,
+  "note": "Full rest.",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -431,7 +402,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-13",
@@ -1701,7 +1672,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-13",
@@ -3933,11 +3904,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 16,
-  "runs_done": 16,
+  "runs_planned": 17,
+  "runs_done": 17,
   "pct": 100,
-  "miles_planned": 77,
-  "miles_done": 81.0
+  "miles_planned": 90,
+  "miles_done": 94.1
  },
  "totals": {
   "block_miles": 94.2,
@@ -4428,6 +4399,12 @@
     "seconds": 13059,
     "source": "VO2max trend",
     "fitness_seconds": 12839
+   },
+   {
+    "date": "2026-12-12",
+    "seconds": 13059,
+    "fitness_seconds": 12839,
+    "source": "Today"
    }
   ],
   "goal_seconds": 13500
@@ -4850,10 +4827,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-12",
-    "v": 46
-   },
-   {
     "date": "2026-11-13",
     "v": 42
    },
@@ -4968,13 +4941,13 @@
    {
     "date": "2026-12-11",
     "v": 46
+   },
+   {
+    "date": "2026-12-12",
+    "v": 43
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-12",
-    "v": 42
-   },
    {
     "date": "2026-11-13",
     "v": 63
@@ -5090,13 +5063,13 @@
    {
     "date": "2026-12-11",
     "v": 53
+   },
+   {
+    "date": "2026-12-12",
+    "v": 57
    }
   ],
   "sleep_hours": [
-   {
-    "date": "2026-11-12",
-    "v": 4.68
-   },
    {
     "date": "2026-11-13",
     "v": 5.73
@@ -5212,13 +5185,13 @@
    {
     "date": "2026-12-11",
     "v": 4.9
+   },
+   {
+    "date": "2026-12-12",
+    "v": 8.05
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-12",
-    "v": 38
-   },
    {
     "date": "2026-11-13",
     "v": 70
@@ -5334,11 +5307,13 @@
    {
     "date": "2026-12-11",
     "v": 44
+   },
+   {
+    "date": "2026-12-12",
+    "v": 79
    }
   ],
-  "flags": [
-   "HRV is well below normal \u2014 prioritize sleep and keep runs easy."
-  ]
+  "flags": []
  },
  "recent_runs": [
   {
@@ -6085,52 +6060,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-11",
-   "week": 4,
-   "location": "Gainesville",
-   "run": {
-    "type": "long",
-    "miles": 13,
-    "title": "Long run 13 mi",
-    "details": "10 easy, last 3 @ marathon pace (8:35).",
-    "steps": [
-     {
-      "label": "Easy miles",
-      "miles": 10,
-      "pace": "9:00\u20139:30",
-      "kind": "long",
-      "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
-     },
-     {
-      "label": "Marathon-pace finish",
-      "miles": 3,
-      "pace": "8:35",
-      "kind": "mp",
-      "feel": "Goal marathon pace: controlled, rhythmic, short phrases only. RPE 5\u20136/10."
-     }
-    ],
-    "shoe": {
-     "key": "megablast",
-     "name": "ASICS Megablast",
-     "short": "Megablast",
-     "why": "Marathon-pace miles in this run. Wear the faster, lighter shoe."
-    }
-   },
-   "cross": null,
-   "lift": null,
-   "core": null,
-   "note": "First marathon-pace miles.",
-   "actual": {
-    "run_miles": 13.11,
-    "runs": [
-     25364860810
-    ],
-    "lift": false,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-12",
    "week": 4,
    "location": "Gainesville",
@@ -6180,7 +6109,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-13",
@@ -6368,6 +6297,40 @@
      "Hammer curls (water jugs) \u2014 3 \u00d7 12",
      "Supermans \u2014 3 \u00d7 12",
      "Dead bugs \u2014 3 \u00d7 10/side"
+    ],
+    "details": "At home \u00b7 ~40 min"
+   },
+   "core": null,
+   "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-18",
+   "week": 5,
+   "location": "Gainesville \u2192 New York",
+   "run": null,
+   "cross": {
+    "type": "walk",
+    "minutes": 40,
+    "title": "Brisk walk 40 min",
+    "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
+   },
+   "lift": {
+    "focus": "Shoulders & Arms",
+    "home": true,
+    "exercises": [
+     "Pike push-ups \u2014 4 \u00d7 8\u201312",
+     "Backpack overhead press \u2014 3 \u00d7 12",
+     "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
+     "Backpack/band curls \u2014 4 \u00d7 12\u201315",
+     "Chair dips \u2014 3 \u00d7 12\u201315",
+     "Diamond push-ups \u2014 3 \u00d7 10\u201312"
     ],
     "details": "At home \u00b7 ~40 min"
    },
