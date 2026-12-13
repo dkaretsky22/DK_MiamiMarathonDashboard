@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T13:59-05:00",
- "today": "2026-12-12",
+ "generated_at": "2026-12-13T02:56-05:00",
+ "today": "2026-12-13",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,55 +26,20 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 50,
-  "half_days": 35,
+  "race_days": 49,
+  "half_days": 34,
   "week": 4,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "week": 4,
   "location": "Gainesville",
-  "run": {
-   "type": "recovery",
-   "miles": 3,
-   "title": "Recovery 3 mi",
-   "details": "Very easy, 9:45+/mi. Shake out the long run.",
-   "steps": [
-    {
-     "label": "Recovery run",
-     "miles": 3,
-     "pace": "9:45+",
-     "kind": "recovery",
-     "feel": "Very easy \u2014 slower than you think. RPE 2\u20133/10."
-    }
-   ],
-   "shoe": {
-    "key": "vomero",
-    "name": "Nike Vomero Plus",
-    "short": "Vomero+",
-    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-   }
-  },
+  "run": null,
   "cross": null,
-  "lift": {
-   "focus": "Chest, Tris & Shoulders",
-   "details": ""
-  },
-  "core": {
-   "routine": "A",
-   "title": "Core A \u00b7 anti-rotation",
-   "minutes": 12,
-   "home": false,
-   "exercises": [
-    "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
-    "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
-    "Side plank \u2014 3 \u00d7 30 sec/side",
-    "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
-   ],
-   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-  },
-  "note": "",
+  "lift": null,
+  "core": null,
+  "note": "Full rest.",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -84,14 +49,51 @@
   "status": "today"
  },
  "tomorrow_plan": {
-  "date": "2026-12-13",
-  "week": 4,
-  "location": "Gainesville",
-  "run": null,
+  "date": "2026-12-14",
+  "week": 5,
+  "location": "Gainesville \u2192 New York",
+  "run": {
+   "type": "workout",
+   "miles": 5,
+   "title": "MP run: 3 mi @ 8:35",
+   "details": "1 mi warm-up \u00b7 3 mi @ 8:35 \u00b7 1 mi cool-down",
+   "steps": [
+    {
+     "label": "Warm-up",
+     "miles": 1,
+     "pace": "9:00\u20139:45",
+     "kind": "easy",
+     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+    },
+    {
+     "label": "Marathon pace",
+     "miles": 3,
+     "pace": "8:35",
+     "kind": "mp",
+     "feel": "Goal marathon pace: controlled, rhythmic, short phrases only. RPE 5\u20136/10."
+    },
+    {
+     "label": "Cool-down",
+     "miles": 1,
+     "pace": "9:00\u20139:45",
+     "kind": "easy",
+     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+    }
+   ],
+   "shoe": {
+    "key": "megablast",
+    "name": "ASICS Megablast",
+    "short": "Megablast",
+    "why": "Faster work. The Megablast's springy foam is built for tempo and marathon-pace running."
+   }
+  },
   "cross": null,
-  "lift": null,
+  "lift": {
+   "focus": "Legs",
+   "details": ""
+  },
   "core": null,
-  "note": "Full rest.",
+  "note": "Before travel.",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -107,10 +109,10 @@
   "start": "2026-12-07",
   "end": "2026-12-13",
   "planned_miles": 31.0,
-  "actual_miles": 28.1,
+  "actual_miles": 31.1,
   "long_planned": 13,
   "long_actual": 13.1,
-  "lifts": 3,
+  "lifts": 4,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -397,12 +399,14 @@
     },
     "note": "",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
-     "lift": false,
+     "run_miles": 3.01,
+     "runs": [
+      25377613317
+     ],
+     "lift": true,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-13",
@@ -419,7 +423,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    }
   ]
  },
@@ -473,10 +477,10 @@
    "start": "2026-12-07",
    "end": "2026-12-13",
    "planned_miles": 31.0,
-   "actual_miles": 28.1,
+   "actual_miles": 31.1,
    "long_planned": 13,
    "long_actual": 13.1,
-   "lifts": 3,
+   "lifts": 4,
    "is_current": true,
    "is_past": false
   },
@@ -1667,12 +1671,14 @@
    },
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 3.01,
+    "runs": [
+     25377613317
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-13",
@@ -1689,7 +1695,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-14",
@@ -3904,15 +3910,15 @@
   }
  ],
  "compliance": {
-  "runs_planned": 17,
-  "runs_done": 17,
+  "runs_planned": 18,
+  "runs_done": 18,
   "pct": 100,
-  "miles_planned": 90,
-  "miles_done": 94.1
+  "miles_planned": 93,
+  "miles_done": 97.1
  },
  "totals": {
-  "block_miles": 94.2,
-  "block_runs": 19,
+  "block_miles": 97.2,
+  "block_runs": 20,
   "longest": 13.1
  },
  "prediction": {
@@ -4403,6 +4409,12 @@
    {
     "date": "2026-12-12",
     "seconds": 13059,
+    "source": "VO2max trend",
+    "fitness_seconds": 12839
+   },
+   {
+    "date": "2026-12-13",
+    "seconds": 13059,
     "fitness_seconds": 12839,
     "source": "Today"
    }
@@ -4822,14 +4834,17 @@
    "pace": "9:03",
    "hr": 155.0,
    "ef_avg": 1.186
+  },
+  {
+   "date": "2026-12-12",
+   "ef": 1.148,
+   "pace": "10:10",
+   "hr": 138.0,
+   "ef_avg": 1.201
   }
  ],
  "recovery": {
   "resting_hr": [
-   {
-    "date": "2026-11-13",
-    "v": 42
-   },
    {
     "date": "2026-11-14",
     "v": 45
@@ -4945,13 +4960,13 @@
    {
     "date": "2026-12-12",
     "v": 43
+   },
+   {
+    "date": "2026-12-13",
+    "v": 49
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-13",
-    "v": 63
-   },
    {
     "date": "2026-11-14",
     "v": 67
@@ -5071,10 +5086,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-13",
-    "v": 5.73
-   },
-   {
     "date": "2026-11-14",
     "v": 6.78
    },
@@ -5192,10 +5203,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-13",
-    "v": 70
-   },
    {
     "date": "2026-11-14",
     "v": 81
@@ -5316,6 +5323,22 @@
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25377613317,
+   "date": "2026-12-12",
+   "name": "Palm Beach Running",
+   "type": "running",
+   "miles": 3.01,
+   "time": "30:32",
+   "pace": "10:10",
+   "pace_s": 610,
+   "hr": 138.0,
+   "max_hr": 152.0,
+   "elev_ft": 2,
+   "cadence": 166.59375,
+   "te": 2.4000000953674316,
+   "label": "RECOVERY"
+  },
   {
    "id": 25364860810,
    "date": "2026-12-11",
@@ -5939,27 +5962,11 @@
    "cadence": 169.34375,
    "te": 4.199999809265137,
    "label": "AEROBIC_BASE"
-  },
-  {
-   "id": 24641840928,
-   "date": "2026-10-07",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 5.23,
-   "time": "40:02",
-   "pace": "7:39",
-   "pace_s": 459,
-   "hr": 168.0,
-   "max_hr": 190.0,
-   "elev_ft": 4,
-   "cadence": 168.5625,
-   "te": 4.099999904632568,
-   "label": "LACTATE_THRESHOLD"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 17,
+ "streak": 18,
  "prs": [
   {
    "label": "Longest run",
@@ -6060,58 +6067,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-12",
-   "week": 4,
-   "location": "Gainesville",
-   "run": {
-    "type": "recovery",
-    "miles": 3,
-    "title": "Recovery 3 mi",
-    "details": "Very easy, 9:45+/mi. Shake out the long run.",
-    "steps": [
-     {
-      "label": "Recovery run",
-      "miles": 3,
-      "pace": "9:45+",
-      "kind": "recovery",
-      "feel": "Very easy \u2014 slower than you think. RPE 2\u20133/10."
-     }
-    ],
-    "shoe": {
-     "key": "vomero",
-     "name": "Nike Vomero Plus",
-     "short": "Vomero+",
-     "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-    }
-   },
-   "cross": null,
-   "lift": {
-    "focus": "Chest, Tris & Shoulders",
-    "details": ""
-   },
-   "core": {
-    "routine": "A",
-    "title": "Core A \u00b7 anti-rotation",
-    "minutes": 12,
-    "home": false,
-    "exercises": [
-     "Dead bugs \u2014 3 \u00d7 8/side (low back pressed down)",
-     "Pallof press, cable or band \u2014 3 \u00d7 10/side, 2-sec hold",
-     "Side plank \u2014 3 \u00d7 30 sec/side",
-     "Bird dogs \u2014 2 \u00d7 8/side, 3-sec hold"
-    ],
-    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-   },
-   "note": "",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
-    "cross": false
-   },
-   "status": "today"
-  },
-  {
    "date": "2026-12-13",
    "week": 4,
    "location": "Gainesville",
@@ -6126,7 +6081,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-14",
@@ -6343,27 +6298,64 @@
     "cross": false
    },
    "status": "planned"
+  },
+  {
+   "date": "2026-12-19",
+   "week": 5,
+   "location": "Gainesville \u2192 New York",
+   "run": {
+    "type": "long",
+    "miles": 11,
+    "title": "Long run 11 mi",
+    "details": "Easy, steady effort (9:00\u20139:30/mi). Practice fueling (gel every ~45 min once over 10 mi).",
+    "steps": [
+     {
+      "label": "Long run",
+      "miles": 11,
+      "pace": "9:00\u20139:30",
+      "kind": "long",
+      "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
+     }
+    ],
+    "shoe": {
+     "key": "vomero",
+     "name": "Nike Vomero Plus",
+     "short": "Vomero+",
+     "why": "Easy long run. Max cushion keeps your legs fresh and saves Megablast miles."
+    }
+   },
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "Cutback week.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
   }
  ],
  "road": {
-  "miles": 94.2,
+  "miles": 97.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25364860810,
-  "date": "2026-12-11",
-  "name": "Gainesville Running",
+  "id": 25377613317,
+  "date": "2026-12-12",
+  "name": "Palm Beach Running",
   "type": "running",
-  "miles": 13.11,
-  "time": "1:58:34",
-  "pace": "9:03",
-  "pace_s": 543,
-  "hr": 155.0,
-  "max_hr": 179.0,
-  "elev_ft": 258,
-  "cadence": 168.546875,
-  "te": 4.199999809265137,
-  "label": "AEROBIC_BASE"
+  "miles": 3.01,
+  "time": "30:32",
+  "pace": "10:10",
+  "pace_s": 610,
+  "hr": 138.0,
+  "max_hr": 152.0,
+  "elev_ft": 2,
+  "cadence": 166.59375,
+  "te": 2.4000000953674316,
+  "label": "RECOVERY"
  },
  "sync_warnings": [],
  "demo": false

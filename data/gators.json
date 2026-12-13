@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T18:59+00:00",
+ "updated": "2026-12-13T07:56+00:00",
  "team": {
   "name": "Florida Gators",
-  "record": "8-2",
+  "record": "9-2",
   "records": {
-   "total": "8-2"
+   "total": "9-2"
   },
   "rank": 9,
   "standing": "1st in SEC"
@@ -239,14 +239,14 @@
    "opp_color": null,
    "home": true,
    "neutral": true,
-   "fla_score": null,
-   "opp_score": null,
+   "fla_score": 92,
+   "opp_score": 77,
    "fla_rank": 9,
    "opp_rank": null,
-   "completed": false,
-   "state": "in",
-   "detail": "7:34 - 2nd",
-   "result": null,
+   "completed": true,
+   "state": "post",
+   "detail": "Final",
+   "result": "W",
    "tv": "ESPNU",
    "venue": "Kia Center",
    "city": "Orlando, FL",
@@ -715,12 +715,13 @@
    "conference": false
   }
  ],
- "live_game": {
-  "id": "401920313",
-  "date": "2026-12-12T17:00Z",
-  "opponent": "Georgia Tech Yellow Jackets",
-  "opp_short": "Georgia Tech",
-  "opp_abbr": "GT",
+ "live_game": null,
+ "next_game": {
+  "id": "401911353",
+  "date": "2026-12-18T23:00Z",
+  "opponent": "Grand Canyon Lopes",
+  "opp_short": "Grand Canyon",
+  "opp_abbr": "GCU",
   "opp_color": null,
   "home": true,
   "neutral": true,
@@ -729,9 +730,32 @@
   "fla_rank": 9,
   "opp_rank": null,
   "completed": false,
-  "state": "in",
-  "detail": "7:34 - 2nd",
+  "state": "pre",
+  "detail": "12/18 - 6:00 PM EST",
   "result": null,
+  "tv": "ESPNU",
+  "venue": "VyStar Veterans Memorial Arena",
+  "city": "Jacksonville, FL",
+  "conference": false,
+  "box": null
+ },
+ "last_game": {
+  "id": "401920313",
+  "date": "2026-12-12T17:00Z",
+  "opponent": "Georgia Tech Yellow Jackets",
+  "opp_short": "Georgia Tech",
+  "opp_abbr": "GT",
+  "opp_color": null,
+  "home": true,
+  "neutral": true,
+  "fla_score": 92,
+  "opp_score": 77,
+  "fla_rank": 9,
+  "opp_rank": null,
+  "completed": true,
+  "state": "post",
+  "detail": "Final",
+  "result": "W",
   "tv": "ESPNU",
   "venue": "Kia Center",
   "city": "Orlando, FL",
@@ -964,241 +988,44 @@
    }
   ]
  },
- "next_game": {
-  "id": "401911353",
-  "date": "2026-12-18T23:00Z",
-  "opponent": "Grand Canyon Lopes",
-  "opp_short": "Grand Canyon",
-  "opp_abbr": "GCU",
-  "opp_color": null,
-  "home": true,
-  "neutral": true,
-  "fla_score": null,
-  "opp_score": null,
-  "fla_rank": 9,
-  "opp_rank": null,
-  "completed": false,
-  "state": "pre",
-  "detail": "12/18 - 6:00 PM EST",
-  "result": null,
-  "tv": "ESPNU",
-  "venue": "VyStar Veterans Memorial Arena",
-  "city": "Jacksonville, FL",
-  "conference": false,
-  "box": null
- },
- "last_game": {
-  "id": "401906776",
-  "date": "2026-12-06T17:00Z",
-  "opponent": "Vermont Catamounts",
-  "opp_short": "Vermont",
-  "opp_abbr": "UVM",
-  "opp_color": null,
-  "home": true,
-  "neutral": false,
-  "fla_score": 87,
-  "opp_score": 47,
-  "fla_rank": 3,
-  "opp_rank": null,
-  "completed": true,
-  "state": "post",
-  "detail": "Final",
-  "result": "W",
-  "tv": "SEC Network",
-  "venue": "Tower Hill Arena",
-  "city": "Gainesville, FL",
-  "conference": false,
-  "box": [
-   {
-    "name": "Alex Condon",
-    "short": "A. Condon",
-    "pos": "F",
-    "jersey": "21",
-    "starter": true,
-    "min": 30.0,
-    "pts": 15.0,
-    "reb": 7.0,
-    "ast": 6.0,
-    "stl": 1.0,
-    "blk": 1.0,
-    "fg": "6-9",
-    "3pt": "1-1"
-   },
-   {
-    "name": "Thomas Haugh",
-    "short": "T. Haugh",
-    "pos": "F",
-    "jersey": "10",
-    "starter": true,
-    "min": 31.0,
-    "pts": 9.0,
-    "reb": 6.0,
-    "ast": 3.0,
-    "stl": 2.0,
-    "blk": 0.0,
-    "fg": "3-6",
-    "3pt": "0-1"
-   },
-   {
-    "name": "Rueben Chinyelu",
-    "short": "R. Chinyelu",
-    "pos": "C",
-    "jersey": "9",
-    "starter": true,
-    "min": 26.0,
-    "pts": 14.0,
-    "reb": 13.0,
-    "ast": 2.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "fg": "7-7",
-    "3pt": "0-0"
-   },
-   {
-    "name": "Urban Klavzar",
-    "short": "U. Klavzar",
-    "pos": "G",
-    "jersey": "7",
-    "starter": true,
-    "min": 28.0,
-    "pts": 20.0,
-    "reb": 3.0,
-    "ast": 1.0,
-    "stl": 1.0,
-    "blk": 0.0,
-    "fg": "7-12",
-    "3pt": "6-11"
-   },
-   {
-    "name": "Denzel Aberdeen",
-    "short": "D. Aberdeen",
-    "pos": "G",
-    "jersey": "1",
-    "starter": true,
-    "min": 26.0,
-    "pts": 8.0,
-    "reb": 1.0,
-    "ast": 0.0,
-    "stl": 1.0,
-    "blk": 0.0,
-    "fg": "3-9",
-    "3pt": "1-6"
-   },
-   {
-    "name": "Arturas Butajevas",
-    "short": "A. Butajevas",
-    "pos": "F",
-    "jersey": "25",
-    "starter": false,
-    "min": 3.0,
-    "pts": 4.0,
-    "reb": 6.0,
-    "ast": 0.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "fg": "2-4",
-    "3pt": "0-1"
-   },
-   {
-    "name": "Jones Lay",
-    "short": "J. Lay",
-    "pos": "C",
-    "jersey": "13",
-    "starter": false,
-    "min": 14.0,
-    "pts": 2.0,
-    "reb": 1.0,
-    "ast": 1.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "fg": "1-1",
-    "3pt": "0-0"
-   },
-   {
-    "name": "Isaiah Brown",
-    "short": "I. Brown",
-    "pos": "G",
-    "jersey": "20",
-    "starter": false,
-    "min": 16.0,
-    "pts": 1.0,
-    "reb": 1.0,
-    "ast": 0.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "fg": "0-1",
-    "3pt": "0-1"
-   },
-   {
-    "name": "AJ Brown",
-    "short": "AJ Brown",
-    "pos": "G",
-    "jersey": "3",
-    "starter": false,
-    "min": 3.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "ast": 1.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "fg": "0-1",
-    "3pt": "0-1"
-   },
-   {
-    "name": "Alex Lloyd",
-    "short": "A. Lloyd",
-    "pos": "G",
-    "jersey": "4",
-    "starter": false,
-    "min": 23.0,
-    "pts": 14.0,
-    "reb": 2.0,
-    "ast": 2.0,
-    "stl": 1.0,
-    "blk": 1.0,
-    "fg": "5-9",
-    "3pt": "1-3"
-   }
-  ]
- },
  "players": [
   {
    "name": "Thomas Haugh",
    "short": "T. Haugh",
    "pos": "F",
    "jersey": "10",
-   "gp": 10,
-   "minpg": 33.7,
-   "ptspg": 15.4,
-   "rebpg": 6.8,
-   "astpg": 2.5,
-   "stlpg": 0.6,
-   "blkpg": 0.6
+   "gp": 11,
+   "minpg": 30.6,
+   "ptspg": 14.0,
+   "rebpg": 6.2,
+   "astpg": 2.3,
+   "stlpg": 0.5,
+   "blkpg": 0.5
   },
   {
    "name": "Alex Condon",
    "short": "A. Condon",
    "pos": "F",
    "jersey": "21",
-   "gp": 10,
-   "minpg": 30.4,
-   "ptspg": 12.5,
-   "rebpg": 8.4,
-   "astpg": 4.5,
-   "stlpg": 1.0,
-   "blkpg": 1.5
+   "gp": 11,
+   "minpg": 27.6,
+   "ptspg": 11.4,
+   "rebpg": 7.6,
+   "astpg": 4.1,
+   "stlpg": 0.9,
+   "blkpg": 1.4
   },
   {
    "name": "Urban Klavzar",
    "short": "U. Klavzar",
    "pos": "G",
    "jersey": "7",
-   "gp": 10,
-   "minpg": 25.5,
-   "ptspg": 12.5,
-   "rebpg": 1.5,
-   "astpg": 1.1,
-   "stlpg": 0.7,
+   "gp": 11,
+   "minpg": 23.2,
+   "ptspg": 11.4,
+   "rebpg": 1.4,
+   "astpg": 1.0,
+   "stlpg": 0.6,
    "blkpg": 0.0
   },
   {
@@ -1206,24 +1033,24 @@
    "short": "R. Chinyelu",
    "pos": "C",
    "jersey": "9",
-   "gp": 10,
-   "minpg": 25.7,
-   "ptspg": 11.6,
-   "rebpg": 9.2,
-   "astpg": 1.6,
+   "gp": 11,
+   "minpg": 23.4,
+   "ptspg": 10.5,
+   "rebpg": 8.4,
+   "astpg": 1.5,
    "stlpg": 0.3,
-   "blkpg": 0.7
+   "blkpg": 0.6
   },
   {
    "name": "Denzel Aberdeen",
    "short": "D. Aberdeen",
    "pos": "G",
    "jersey": "1",
-   "gp": 10,
-   "minpg": 29.5,
-   "ptspg": 10.9,
-   "rebpg": 1.9,
-   "astpg": 2.1,
+   "gp": 11,
+   "minpg": 26.8,
+   "ptspg": 9.9,
+   "rebpg": 1.7,
+   "astpg": 1.9,
    "stlpg": 0.5,
    "blkpg": 0.1
   },
@@ -1232,12 +1059,12 @@
    "short": "B. Fland",
    "pos": "G",
    "jersey": "0",
-   "gp": 5,
-   "minpg": 25.2,
-   "ptspg": 6.8,
-   "rebpg": 2.4,
-   "astpg": 3.0,
-   "stlpg": 1.4,
+   "gp": 6,
+   "minpg": 21.0,
+   "ptspg": 5.7,
+   "rebpg": 2.0,
+   "astpg": 2.5,
+   "stlpg": 1.2,
    "blkpg": 0.2
   },
   {
@@ -1245,62 +1072,62 @@
    "short": "A. Lloyd",
    "pos": "G",
    "jersey": "4",
-   "gp": 7,
-   "minpg": 14.1,
-   "ptspg": 6.4,
-   "rebpg": 0.9,
-   "astpg": 1.1,
-   "stlpg": 0.7,
-   "blkpg": 0.3
+   "gp": 8,
+   "minpg": 12.4,
+   "ptspg": 5.6,
+   "rebpg": 0.8,
+   "astpg": 1.0,
+   "stlpg": 0.6,
+   "blkpg": 0.2
   },
   {
    "name": "Isaiah Brown",
    "short": "I. Brown",
    "pos": "G",
    "jersey": "20",
-   "gp": 10,
-   "minpg": 13.4,
-   "ptspg": 3.9,
-   "rebpg": 2.0,
+   "gp": 11,
+   "minpg": 12.2,
+   "ptspg": 3.5,
+   "rebpg": 1.8,
    "astpg": 0.2,
    "stlpg": 0.4,
    "blkpg": 0.2
-  },
-  {
-   "name": "Alex Kovatchev",
-   "short": "A. Kovatchev",
-   "pos": "G",
-   "jersey": "8",
-   "gp": 3,
-   "minpg": 3.7,
-   "ptspg": 2.3,
-   "rebpg": 0.7,
-   "astpg": 0.3,
-   "stlpg": 0.0,
-   "blkpg": 0.0
   },
   {
    "name": "Jones Lay",
    "short": "J. Lay",
    "pos": "C",
    "jersey": "13",
-   "gp": 6,
-   "minpg": 9.5,
-   "ptspg": 2.2,
-   "rebpg": 2.5,
+   "gp": 7,
+   "minpg": 8.1,
+   "ptspg": 1.9,
+   "rebpg": 2.1,
+   "astpg": 0.1,
+   "stlpg": 0.1,
+   "blkpg": 0.6
+  },
+  {
+   "name": "Alex Kovatchev",
+   "short": "A. Kovatchev",
+   "pos": "G",
+   "jersey": "8",
+   "gp": 4,
+   "minpg": 2.8,
+   "ptspg": 1.8,
+   "rebpg": 0.5,
    "astpg": 0.2,
-   "stlpg": 0.2,
-   "blkpg": 0.7
+   "stlpg": 0.0,
+   "blkpg": 0.0
   },
   {
    "name": "AJ Brown",
    "short": "AJ Brown",
    "pos": "G",
    "jersey": "3",
-   "gp": 5,
-   "minpg": 4.8,
-   "ptspg": 2.2,
-   "rebpg": 0.4,
+   "gp": 6,
+   "minpg": 4.0,
+   "ptspg": 1.8,
+   "rebpg": 0.3,
    "astpg": 0.2,
    "stlpg": 0.0,
    "blkpg": 0.2
@@ -1310,11 +1137,11 @@
    "short": "D. Petrovic",
    "pos": "F",
    "jersey": "19",
-   "gp": 8,
-   "minpg": 9.2,
-   "ptspg": 1.9,
-   "rebpg": 1.6,
-   "astpg": 0.9,
+   "gp": 9,
+   "minpg": 8.2,
+   "ptspg": 1.7,
+   "rebpg": 1.4,
+   "astpg": 0.8,
    "stlpg": 0.0,
    "blkpg": 0.1
   },
@@ -1323,11 +1150,11 @@
    "short": "A. Butajevas",
    "pos": "F",
    "jersey": "25",
-   "gp": 4,
-   "minpg": 5.0,
-   "ptspg": 1.8,
-   "rebpg": 3.2,
-   "astpg": 0.8,
+   "gp": 5,
+   "minpg": 4.0,
+   "ptspg": 1.4,
+   "rebpg": 2.6,
+   "astpg": 0.6,
    "stlpg": 0.0,
    "blkpg": 0.0
   },
@@ -1336,16 +1163,50 @@
    "short": "V. Mikic",
    "pos": "C",
    "jersey": "12",
-   "gp": 2,
-   "minpg": 5.0,
-   "ptspg": 1.0,
-   "rebpg": 2.5,
-   "astpg": 0.5,
+   "gp": 3,
+   "minpg": 3.3,
+   "ptspg": 0.7,
+   "rebpg": 1.7,
+   "astpg": 0.3,
+   "stlpg": 0.0,
+   "blkpg": 0.0
+  },
+  {
+   "name": "CJ Ingram",
+   "short": "CJ Ingram",
+   "pos": "G",
+   "jersey": "11",
+   "gp": 1,
+   "minpg": 0.0,
+   "ptspg": 0.0,
+   "rebpg": 0.0,
+   "astpg": 0.0,
    "stlpg": 0.0,
    "blkpg": 0.0
   }
  ],
  "news": [
+  {
+   "headline": "Florida's Denzel Aberdeen on how it feels to play for hometown crowd",
+   "description": "After scoring 17 in the No. 9 Gators' win over Georgia Tech to earn MVP honors, Aberdeen describes how he showed out for his hometown and credits his high-performing teammates.",
+   "published": "2026-12-12T20:56:35Z",
+   "url": "https://www.espn.com/video/clip/_/id/50763213/florida-denzel-aberdeen-how-feels-play-hometown-crowd",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_SEC_NCB_Interview_UF_Aberdeen_261212/dm_261212_SEC_NCB_Interview_UF_Aberdeen_261212.jpg"
+  },
+  {
+   "headline": "Georgia Tech Yellow Jackets vs. Florida Gators - Game Highlights",
+   "description": "Georgia Tech Yellow Jackets vs. Florida Gators - Game Highlights",
+   "published": "2026-12-12T23:54:57Z",
+   "url": "https://www.espn.com/video/clip/_/id/50762717/georgia-tech-yellow-jackets-vs-florida-gators-game-highlights",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/606fe90e-fb19-41e5-8aa3-90329024122f/606fe90e-fb19-41e5-8aa3-90329024122f.jpg"
+  },
+  {
+   "headline": "Backcourt, including 18 points from Urban Klavzar, leads No. 9 Florida over Georgia Tech 92-77",
+   "description": "\u2014 Urban Klavzar had 18 points, all in the second half, and Denzel Aberdeen added 17 to lead No. 9 Florida past Georgia Tech 92-77 Saturday afternoon in the latest installment of the Hall of Fame Series.",
+   "published": "2026-12-12T20:02:33Z",
+   "url": "http://www.espn.com/ncb/recap?gameId=401920313",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1"
+  },
   {
    "headline": "Ranking the AP top 12 by their likelihood to win the national championship",
    "description": "Historically, the national champion is found among the sixth AP poll's top 12 teams. Who could it be this season?",
@@ -1408,27 +1269,6 @@
    "published": "2026-12-06T09:43:45Z",
    "url": "http://www.espn.com/ncb/preview?gameId=401906776",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906776.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Men's Power Rankings: Everything looks different after Feast Week shake-ups",
-   "description": "Unbeaten Houston takes the top spot, Louisville leaps into the top 10 and every top-25 spot has a new team.",
-   "published": "2026-12-03T15:56:24Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50667422/mens-college-basketball-power-rankings-feast-week",
-   "image": "https://a.espncdn.com/photo/2026/1203/r1754942_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-   "description": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
-   "published": "2026-12-03T21:08:00Z",
-   "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-   "image": "https://a.espncdn.com/photo/2026/1201/nba_mockdraft_16x9.jpg"
-  },
-  {
-   "headline": "Duke Blue Devils vs. Florida Gators: Game Highlights",
-   "description": "Duke Blue Devils vs. Florida Gators: Game Highlights",
-   "published": "2026-12-02T05:11:52Z",
-   "url": "https://www.espn.com/video/clip/_/id/50660650/game-highlights",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/2ba1a52a-24a4-4d39-8592-fd1303935562/2ba1a52a-24a4-4d39-8592-fd1303935562.jpg"
   }
  ],
  "boxscores": {
@@ -3401,574 +3241,6 @@
     "displayName": "str"
    }
   },
-  "summary": {
-   "boxscore": {
-    "teams": [
-     {
-      "team": {
-       "id": "str",
-       "uid": "str",
-       "slug": "str",
-       "location": "str",
-       "name": "str",
-       "abbreviation": "str",
-       "displayName": "str",
-       "shortDisplayName": "str",
-       "color": "str",
-       "alternateColor": "str",
-       "logo": "str"
-      },
-      "statistics": [],
-      "displayOrder": "int",
-      "homeAway": "str"
-     }
-    ],
-    "players": [
-     {
-      "team": {
-       "id": "str",
-       "uid": "str",
-       "slug": "str",
-       "location": "str",
-       "name": "str",
-       "abbreviation": "str",
-       "displayName": "str",
-       "shortDisplayName": "str",
-       "color": "str",
-       "alternateColor": "str",
-       "logo": "str"
-      },
-      "statistics": [
-       {
-        "names": "...",
-        "keys": "...",
-        "labels": "...",
-        "descriptions": "...",
-        "athletes": "...",
-        "totals": "..."
-       }
-      ],
-      "displayOrder": "int"
-     }
-    ]
-   },
-   "format": {
-    "regulation": {
-     "periods": "int",
-     "displayName": "str",
-     "slug": "str",
-     "clock": "float"
-    },
-    "overtime": {
-     "displayName": "str",
-     "slug": "str",
-     "clock": "float"
-    }
-   },
-   "gameInfo": {
-    "venue": {
-     "id": "str",
-     "guid": "str",
-     "fullName": "str",
-     "address": {
-      "city": "str",
-      "state": "str",
-      "zipCode": "str"
-     },
-     "grass": "bool",
-     "images": []
-    },
-    "weather": {
-     "temperature": "int",
-     "highTemperature": "int",
-     "lowTemperature": "int",
-     "conditionId": "str",
-     "gust": "int",
-     "precipitation": "int",
-     "link": {
-      "language": "str",
-      "rel": [
-       "str"
-      ],
-      "href": "str",
-      "text": "str",
-      "shortText": "str",
-      "isExternal": "bool",
-      "isPremium": "bool"
-     }
-    },
-    "officials": [
-     {
-      "fullName": "str",
-      "displayName": "str",
-      "position": {
-       "name": "str",
-       "displayName": "str",
-       "id": "str"
-      },
-      "order": "int"
-     }
-    ]
-   },
-   "leaders": [
-    {
-     "team": {
-      "id": "str",
-      "uid": "str",
-      "displayName": "str",
-      "abbreviation": "str",
-      "links": [
-       {
-        "href": "...",
-        "text": "..."
-       }
-      ],
-      "logo": "str",
-      "logos": [
-       {
-        "href": "...",
-        "width": "...",
-        "height": "...",
-        "alt": "...",
-        "rel": "...",
-        "lastUpdated": "..."
-       }
-      ]
-     },
-     "leaders": []
-    }
-   ],
-   "broadcasts": [],
-   "pickcenter": [
-    {
-     "provider": {
-      "id": "str",
-      "name": "str",
-      "priority": "int",
-      "logos": [
-       {
-        "href": "...",
-        "rel": "..."
-       }
-      ]
-     },
-     "details": "str",
-     "overUnder": "float",
-     "spread": "float",
-     "overOdds": "float",
-     "underOdds": "float",
-     "awayTeamOdds": {
-      "favorite": "bool",
-      "underdog": "bool",
-      "moneyLine": "int",
-      "spreadOdds": "float",
-      "team": {
-       "$ref": "str"
-      },
-      "teamId": "str",
-      "favoriteAtOpen": "bool"
-     },
-     "homeTeamOdds": {
-      "favorite": "bool",
-      "underdog": "bool",
-      "moneyLine": "int",
-      "spreadOdds": "float",
-      "team": {
-       "$ref": "str"
-      },
-      "teamId": "str",
-      "favoriteAtOpen": "bool"
-     },
-     "links": [
-      {
-       "language": "str",
-       "rel": [
-        "..."
-       ],
-       "href": "str",
-       "text": "str",
-       "shortText": "str",
-       "isExternal": "bool",
-       "isPremium": "bool",
-       "tracking": {
-        "campaign": "...",
-        "tags": "..."
-       }
-      }
-     ],
-     "moneyline": {
-      "displayName": "str",
-      "shortDisplayName": "str",
-      "home": {
-       "close": {
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "odds": "..."
-       },
-       "live": {
-        "odds": "..."
-       }
-      },
-      "away": {
-       "close": {
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "odds": "..."
-       },
-       "live": {
-        "odds": "..."
-       }
-      }
-     },
-     "pointSpread": {
-      "displayName": "str",
-      "shortDisplayName": "str",
-      "home": {
-       "close": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "line": "...",
-        "odds": "..."
-       },
-       "live": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       }
-      },
-      "away": {
-       "close": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "line": "...",
-        "odds": "..."
-       },
-       "live": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       }
-      }
-     },
-     "total": {
-      "displayName": "str",
-      "shortDisplayName": "str",
-      "over": {
-       "close": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "line": "...",
-        "odds": "..."
-       },
-       "live": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       }
-      },
-      "under": {
-       "close": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       },
-       "open": {
-        "line": "...",
-        "odds": "..."
-       },
-       "live": {
-        "line": "...",
-        "odds": "...",
-        "link": "..."
-       }
-      }
-     },
-     "link": {
-      "language": "str",
-      "rel": [
-       "str"
-      ],
-      "href": "str",
-      "text": "str",
-      "shortText": "str",
-      "isExternal": "bool",
-      "isPremium": "bool",
-      "tracking": {
-       "campaign": "str",
-       "tags": {
-        "league": "...",
-        "sport": "...",
-        "gameId": "...",
-        "betSide": "...",
-        "betType": "..."
-       }
-      }
-     },
-     "header": {
-      "logo": {
-       "dark": "str",
-       "light": "str",
-       "exclusivesLogoDark": "str",
-       "exclusivesLogoLight": "str"
-      },
-      "text": "str"
-     },
-     "footer": {
-      "disclaimer": "str"
-     }
-    }
-   ],
-   "odds": [],
-   "againstTheSpread": [
-    {
-     "team": {
-      "id": "str",
-      "uid": "str",
-      "displayName": "str",
-      "abbreviation": "str",
-      "links": [
-       {
-        "href": "...",
-        "text": "..."
-       }
-      ],
-      "logo": "str",
-      "logos": [
-       {
-        "href": "...",
-        "width": "...",
-        "height": "...",
-        "alt": "...",
-        "rel": "...",
-        "lastUpdated": "..."
-       }
-      ]
-     },
-     "records": []
-    }
-   ],
-   "news": {
-    "header": "str",
-    "link": {
-     "language": "str",
-     "rel": [
-      "str"
-     ],
-     "href": "str",
-     "text": "str",
-     "shortText": "str",
-     "isExternal": "bool",
-     "isPremium": "bool"
-    },
-    "articles": [
-     {
-      "id": "int",
-      "nowId": "str",
-      "contentKey": "str",
-      "dataSourceIdentifier": "str",
-      "type": "str",
-      "headline": "str",
-      "description": "str",
-      "lastModified": "str",
-      "published": "str",
-      "images": [
-       {
-        "type": "...",
-        "name": "...",
-        "url": "..."
-       }
-      ],
-      "categories": [
-       {
-        "id": "...",
-        "type": "...",
-        "uid": "...",
-        "guid": "...",
-        "description": "...",
-        "sportId": "...",
-        "leagueId": "...",
-        "league": "..."
-       }
-      ],
-      "links": {
-       "api": {
-        "self": "..."
-       },
-       "app": {
-        "sportscenter": "..."
-       },
-       "mobile": {
-        "href": "..."
-       },
-       "web": {
-        "href": "..."
-       }
-      },
-      "premium": "bool"
-     }
-    ]
-   },
-   "plays": [],
-   "videos": [],
-   "winprobability": [],
-   "header": {
-    "id": "str",
-    "uid": "str",
-    "season": {
-     "year": "int",
-     "current": "bool",
-     "type": "int"
-    },
-    "timeValid": "bool",
-    "competitions": [
-     {
-      "id": "str",
-      "uid": "str",
-      "date": "str",
-      "neutralSite": "bool",
-      "conferenceCompetition": "bool",
-      "boxscoreAvailable": "bool",
-      "commentaryAvailable": "bool",
-      "liveAvailable": "bool",
-      "shotChartAvailable": "bool",
-      "timeoutsAvailable": "bool",
-      "possessionArrowAvailable": "bool",
-      "onWatchESPN": "bool",
-      "recent": "bool",
-      "wallclockAvailable": "bool",
-      "boxscoreSource": "str",
-      "playByPlaySource": "str",
-      "competitors": [
-       {
-        "id": "...",
-        "uid": "...",
-        "order": "...",
-        "homeAway": "...",
-        "team": "...",
-        "score": "...",
-        "linescores": "...",
-        "record": "...",
-        "timeoutsUsed": "...",
-        "timeoutsRemaining": "...",
-        "fouls": "...",
-        "possession": "...",
-        "rank": "..."
-       }
-      ],
-      "status": {
-       "displayClock": "str",
-       "period": "int",
-       "type": {
-        "id": "...",
-        "name": "...",
-        "state": "...",
-        "completed": "...",
-        "description": "...",
-        "detail": "...",
-        "shortDetail": "...",
-        "statusPrimary": "...",
-        "statusSecondary": "..."
-       },
-       "displayPeriod": "str"
-      },
-      "broadcasts": [
-       {
-        "type": "...",
-        "market": "...",
-        "media": "...",
-        "lang": "...",
-        "region": "...",
-        "isNational": "..."
-       }
-      ],
-      "boxscoreMinutes": "bool"
-     }
-    ],
-    "links": [
-     {
-      "rel": [
-       "str"
-      ],
-      "href": "str",
-      "text": "str",
-      "shortText": "str",
-      "isExternal": "bool",
-      "isPremium": "bool"
-     }
-    ],
-    "week": "int",
-    "league": {
-     "id": "str",
-     "uid": "str",
-     "name": "str",
-     "abbreviation": "str",
-     "shortName": "str",
-     "midsizeName": "str",
-     "slug": "str",
-     "isTournament": "bool",
-     "links": [
-      {
-       "rel": [
-        "..."
-       ],
-       "href": "str",
-       "text": "str"
-      }
-     ],
-     "logos": [
-      {
-       "href": "str",
-       "rel": [
-        "..."
-       ]
-      }
-     ]
-    },
-    "gameNote": "str"
-   },
-   "wallclockAvailable": "bool",
-   "meta": {
-    "gp_topic": "str",
-    "gameSwitcherEnabled": "bool",
-    "picker_topic": "str",
-    "gameState": "str"
-   },
-   "standings": {
-    "fullViewLink": {
-     "text": "str",
-     "href": "str"
-    },
-    "header": "str",
-    "groups": [
-     {
-      "standings": {
-       "entries": [
-        "..."
-       ]
-      },
-      "header": "str",
-      "href": "str",
-      "conferenceHeader": "str",
-      "divisionHeader": "str",
-      "shortDivisionHeader": "str"
-     }
-    ],
-    "isSameConference": "bool"
-   }
-  },
   "news": {
    "header": "str",
    "link": {
@@ -3995,11 +3267,9 @@
      "published": "str",
      "images": [
       {
-       "dataSourceIdentifier": "str",
-       "id": "int",
-       "type": "str",
        "name": "str",
-       "credit": "str",
+       "caption": "str",
+       "alt": "str",
        "height": "int",
        "width": "int",
        "url": "str"
@@ -4013,32 +3283,32 @@
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "leagueId": "int",
-       "league": {
+       "athleteId": "int",
+       "athlete": {
         "id": "...",
         "description": "...",
-        "abbreviation": "...",
         "links": "..."
        }
       }
      ],
-     "byline": "str",
      "links": {
       "api": {
+       "artwork": {
+        "href": "..."
+       },
        "self": {
         "href": "..."
        }
       },
-      "app": {
-       "sportscenter": {
-        "href": "..."
-       }
-      },
-      "mobile": {
+      "sportscenter": {
        "href": "str"
       },
       "web": {
-       "href": "str"
+       "href": "str",
+       "self": {
+        "href": "...",
+        "dsi": "..."
+       }
       }
      },
      "premium": "bool"
