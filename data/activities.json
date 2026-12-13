@@ -5491,5 +5491,23 @@
   "trainingEffectLabel": "RECOVERY",
   "type": "running",
   "vO2MaxValue": 56.0
+ },
+ {
+  "activityId": 25386349580,
+  "activityName": "Strength",
+  "activityTrainingLoad": 3.25830078125,
+  "aerobicTrainingEffect": 0.20000000298023224,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 90.0,
+  "calories": 128.0,
+  "duration": 2011.6400146484375,
+  "elapsedDuration": 2359.299072265625,
+  "lapCount": 1,
+  "maxHR": 125.0,
+  "movingDuration": 2011.6400146484375,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-13 13:21:21",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]
