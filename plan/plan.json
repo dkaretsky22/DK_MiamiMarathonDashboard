@@ -1031,12 +1031,9 @@
         }
       },
       "cross": null,
-      "lift": {
-        "focus": "Legs",
-        "details": ""
-      },
+      "lift": null,
       "core": null,
-      "note": "Before travel."
+      "note": "Before travel. Leg day skipped \u2014 moved to Wednesday."
     },
     {
       "date": "2026-12-15",
@@ -1044,7 +1041,19 @@
       "location": "Gainesville \u2192 New York",
       "run": null,
       "cross": null,
-      "lift": null,
+      "lift": {
+        "focus": "Chest & Back",
+        "home": true,
+        "exercises": [
+          "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
+          "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
+          "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
+          "Backpack bent-over rows \u2014 4 \u00d7 12",
+          "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
+          "Plank \u2014 3 \u00d7 45 sec"
+        ],
+        "details": "At home \u00b7 OPTIONAL, light \u2014 moved from Wednesday. Only if you feel good; fine to skip (Fri + Sun lifts cover these muscles). \u00b7 ~40 min"
+      },
       "core": null,
       "note": "Travel to NY (approx.) \u2014 rest."
     },
@@ -1075,32 +1084,21 @@
       },
       "cross": null,
       "lift": {
-        "focus": "Chest & Back",
+        "focus": "Legs",
         "home": true,
         "exercises": [
-          "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
-          "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
-          "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
-          "Backpack bent-over rows \u2014 4 \u00d7 12",
-          "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
-          "Plank \u2014 3 \u00d7 45 sec"
+          "Bulgarian split squats (rear foot on couch) \u2014 3 \u00d7 10/leg",
+          "Single-leg Romanian deadlift (backpack) \u2014 3 \u00d7 10/leg",
+          "Step-ups onto a stair or chair \u2014 3 \u00d7 12/leg",
+          "Single-leg glute bridges \u2014 3 \u00d7 12/leg",
+          "Single-leg calf raises on a step \u2014 3 \u00d7 15\u201320",
+          "Wall sit \u2014 3 \u00d7 45 sec",
+          "Side plank \u2014 2 \u00d7 30 sec/side"
         ],
-        "details": "At home \u00b7 ~40 min"
+        "details": "At home \u00b7 Moved from Monday. 3 days before the long run \u2014 moderate, nothing to failure. Skip if still feeling off. \u00b7 ~40 min"
       },
-      "core": {
-        "routine": "A",
-        "title": "Core A \u00b7 anti-rotation",
-        "minutes": 12,
-        "home": true,
-        "exercises": [
-          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
-          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
-          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
-          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
-        ],
-        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-      },
-      "note": ""
+      "core": null,
+      "note": "Run AM, lift PM."
     },
     {
       "date": "2026-12-17",
@@ -1142,7 +1140,19 @@
         ],
         "details": "At home \u00b7 ~40 min"
       },
-      "core": null,
+      "core": {
+        "routine": "A",
+        "title": "Core A \u00b7 anti-rotation",
+        "minutes": 12,
+        "home": true,
+        "exercises": [
+          "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+          "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+          "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+          "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+        ],
+        "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+      },
       "note": ""
     },
     {

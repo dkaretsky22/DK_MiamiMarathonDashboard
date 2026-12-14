@@ -106,9 +106,9 @@ WEEKS = [
         6: (None, None, None, "Full rest."),
     }),
     ("Cutback + travel", "Gainesville → New York", {
-        0: (wo(5, "MP run: 3 mi @ 8:35", f"1 mi warm-up · 3 mi @ {PACES['mp']} · 1 mi cool-down"), None, lift(LEGS), "Before travel."),
-        1: (None, None, None, "Travel to NY (approx.) — rest."),
-        2: (easy(4), None, lift(CB), ""),
+        0: (wo(5, "MP run: 3 mi @ 8:35", f"1 mi warm-up · 3 mi @ {PACES['mp']} · 1 mi cool-down"), None, None, "Before travel. Leg day skipped — moved to Wednesday."),
+        1: (None, None, lift(CB, "OPTIONAL, light — moved from Wednesday. Only if you feel good; fine to skip (Fri + Sun lifts cover these muscles)."), "Travel to NY (approx.) — rest."),
+        2: (easy(4), None, lift(LEGS, "Moved from Monday. 3 days before the long run — moderate, nothing to failure. Skip if still feeling off."), "Run AM, lift PM."),
         3: (easy(4), None, lift(BB), ""),
         4: (None, bike(40), lift(SA), ""),
         5: (long_(11), None, None, "Cutback week."),
@@ -237,7 +237,7 @@ CORE_TITLES = {"A": "Core A · anti-rotation", "B": "Core B · hips & lower abs"
 CORE_SCHEDULE = {
     3: {0: "A", 2: "B", 6: "A"},
     4: {0: "A", 2: "B", 5: "A"},
-    5: {2: "A", 6: "B"},           # cutback + travel week: 2 sessions
+    5: {3: "A", 6: "B"},           # cutback + travel week: 2 sessions (A moved to Thu — Wed became a leg day)
     6: {0: "A", 2: "B", 6: "A"},
     7: {0: "A", 2: "B", 6: "A"},
     8: {0: "A", 2: "B", 6: "A"},
