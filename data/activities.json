@@ -5509,5 +5509,30 @@
   "startTimeLocal": "2026-12-13 13:21:21",
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "strength_training"
+ },
+ {
+  "activityId": 25395461735,
+  "activityName": "Palm Beach County Running",
+  "activityTrainingLoad": 149.5370635986328,
+  "aerobicTrainingEffect": 3.799999952316284,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 170.0,
+  "averageRunningCadenceInStepsPerMinute": 166.65625,
+  "averageSpeed": 3.1080000400543217,
+  "avgStrideLength": 111.20999755859376,
+  "calories": 593.0,
+  "distance": 8052.72998046875,
+  "duration": 2590.653076171875,
+  "elapsedDuration": 2932.251953125,
+  "elevationGain": 1.0,
+  "lapCount": 6,
+  "maxHR": 190.0,
+  "maxSpeed": 3.7320001125335693,
+  "movingDuration": 2588.7249755859375,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-14 13:01:34",
+  "trainingEffectLabel": "VO2MAX",
+  "type": "running",
+  "vO2MaxValue": 55.0
  }
 ]

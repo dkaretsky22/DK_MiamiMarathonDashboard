@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:56+00:00",
+ "updated": "2026-12-14T23:31+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "9-2",
@@ -263,7 +263,7 @@
    "neutral": true,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -285,7 +285,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -307,7 +307,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -329,8 +329,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 3,
+   "fla_rank": 7,
+   "opp_rank": 2,
    "completed": false,
    "state": "pre",
    "detail": "1/2 - 6:00 PM EST",
@@ -351,7 +351,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -373,8 +373,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 10,
+   "fla_rank": 7,
+   "opp_rank": 8,
    "completed": false,
    "state": "pre",
    "detail": "1/9 - 11:00 AM EST",
@@ -395,7 +395,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -417,7 +417,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -439,8 +439,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": null,
+   "fla_rank": 7,
+   "opp_rank": 23,
    "completed": false,
    "state": "pre",
    "detail": "1/20 - 7:00 PM EST",
@@ -461,7 +461,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -483,8 +483,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 17,
+   "fla_rank": 7,
+   "opp_rank": 25,
    "completed": false,
    "state": "pre",
    "detail": "TBD",
@@ -505,7 +505,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -527,8 +527,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 3,
+   "fla_rank": 7,
+   "opp_rank": 2,
    "completed": false,
    "state": "pre",
    "detail": "2/6 - 12:00 PM EST",
@@ -549,7 +549,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -571,7 +571,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -593,8 +593,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 14,
+   "fla_rank": 7,
+   "opp_rank": 5,
    "completed": false,
    "state": "pre",
    "detail": "2/17 - 8:00 PM EST",
@@ -615,7 +615,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -637,8 +637,8 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
-   "opp_rank": 21,
+   "fla_rank": 7,
+   "opp_rank": 20,
    "completed": false,
    "state": "pre",
    "detail": "2/24 - 9:00 PM EST",
@@ -659,7 +659,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -681,7 +681,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -703,7 +703,7 @@
    "neutral": false,
    "fla_score": null,
    "opp_score": null,
-   "fla_rank": 9,
+   "fla_rank": 7,
    "opp_rank": null,
    "completed": false,
    "state": "pre",
@@ -727,7 +727,7 @@
   "neutral": true,
   "fla_score": null,
   "opp_score": null,
-  "fla_rank": 9,
+  "fla_rank": 7,
   "opp_rank": null,
   "completed": false,
   "state": "pre",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 6",
+   "description": "LSU's win over Houston leads to a top-5 shakeup in the latest AP poll -- including a new No. 1 team.",
+   "published": "2026-12-14T19:10:41Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50773580/ap-mens-top-25-poll-reaction-week-6",
+   "image": "https://a.espncdn.com/photo/2026/1214/r1759981_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Florida's Denzel Aberdeen on how it feels to play for hometown crowd",
    "description": "After scoring 17 in the No. 9 Gators' win over Georgia Tech to earn MVP honors, Aberdeen describes how he showed out for his hometown and credits his high-performing teammates.",
    "published": "2026-12-12T20:56:35Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-06T18:58:21Z",
    "url": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.jpg"
-  },
-  {
-   "headline": "Vermont faces No. 3 Florida, looks to stop 5-game slide",
-   "description": "Vermont Catamounts (3-8) at Florida Gators (7-2)",
-   "published": "2026-12-06T09:43:45Z",
-   "url": "http://www.espn.com/ncb/preview?gameId=401906776",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906776.png?templateId=espn.applewatch.awayhome.1"
   }
  ],
  "boxscores": {
@@ -3267,9 +3267,11 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
+       "type": "str",
        "name": "str",
-       "caption": "str",
-       "alt": "str",
+       "credit": "str",
        "height": "int",
        "width": "int",
        "url": "str"
@@ -3279,36 +3281,29 @@
       {
        "id": "int",
        "type": "str",
-       "uid": "str",
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "athleteId": "int",
-       "athlete": {
-        "id": "...",
-        "description": "...",
-        "links": "..."
-       }
+       "topicId": "int"
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
-       "artwork": {
-        "href": "..."
-       },
        "self": {
         "href": "..."
        }
       },
-      "sportscenter": {
+      "app": {
+       "sportscenter": {
+        "href": "..."
+       }
+      },
+      "mobile": {
        "href": "str"
       },
       "web": {
-       "href": "str",
-       "self": {
-        "href": "...",
-        "dsi": "..."
-       }
+       "href": "str"
       }
      },
      "premium": "bool"
