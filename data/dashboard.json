@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:17-05:00",
+ "generated_at": "2026-12-16T17:40-05:00",
  "today": "2026-12-16",
  "goal": {
   "race": "Miami Marathon",
@@ -74,12 +74,14 @@
   "core": null,
   "note": "Run AM, lift PM.",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
+   "run_miles": 4.0,
+   "runs": [
+    25416462407
+   ],
+   "lift": true,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-17",
@@ -150,10 +152,10 @@
   "start": "2026-12-14",
   "end": "2026-12-20",
   "planned_miles": 27.0,
-  "actual_miles": 5.0,
+  "actual_miles": 9.0,
   "long_planned": 11,
   "long_actual": 5.0,
-  "lifts": 1,
+  "lifts": 2,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -282,12 +284,14 @@
     "core": null,
     "note": "Run AM, lift PM.",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
-     "lift": false,
+     "run_miles": 4.0,
+     "runs": [
+      25416462407
+     ],
+     "lift": true,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-17",
@@ -549,10 +553,10 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "planned_miles": 27.0,
-   "actual_miles": 5.0,
+   "actual_miles": 9.0,
    "long_planned": 11,
    "long_actual": 5.0,
-   "lifts": 1,
+   "lifts": 2,
    "is_current": true,
    "is_past": false
   },
@@ -1880,12 +1884,14 @@
    "core": null,
    "note": "Run AM, lift PM.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 4.0,
+    "runs": [
+     25416462407
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-17",
@@ -3987,8 +3993,8 @@
   "miles_done": 102.1
  },
  "totals": {
-  "block_miles": 102.2,
-  "block_runs": 21,
+  "block_miles": 106.2,
+  "block_runs": 22,
   "longest": 13.1
  },
  "prediction": {
@@ -4903,6 +4909,13 @@
    "pace": "10:10",
    "hr": 138.0,
    "ef_avg": 1.201
+  },
+  {
+   "date": "2026-12-16",
+   "ef": 1.254,
+   "pace": "9:02",
+   "hr": 142.0,
+   "ef_avg": 1.207
   }
  ],
  "recovery": {
@@ -5025,7 +5038,7 @@
    },
    {
     "date": "2026-12-16",
-    "v": 49
+    "v": 39
    }
   ],
   "hrv": [
@@ -5144,6 +5157,10 @@
    {
     "date": "2026-12-15",
     "v": 65
+   },
+   {
+    "date": "2026-12-16",
+    "v": 64
    }
   ],
   "sleep_hours": [
@@ -5262,6 +5279,10 @@
    {
     "date": "2026-12-15",
     "v": 9.4
+   },
+   {
+    "date": "2026-12-16",
+    "v": 9.87
    }
   ],
   "sleep_score": [
@@ -5380,11 +5401,31 @@
    {
     "date": "2026-12-15",
     "v": 82
+   },
+   {
+    "date": "2026-12-16",
+    "v": 94
    }
   ],
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25416462407,
+   "date": "2026-12-16",
+   "name": "Treadmill Running",
+   "type": "treadmill_running",
+   "miles": 4.0,
+   "time": "36:10",
+   "pace": "9:02",
+   "pace_s": 542,
+   "hr": 142.0,
+   "max_hr": 154.0,
+   "elev_ft": 0,
+   "cadence": 163.859375,
+   "te": 2.4000000953674316,
+   "label": "RECOVERY"
+  },
   {
    "id": 25395461735,
    "date": "2026-12-14",
@@ -6008,27 +6049,11 @@
    "cadence": 169.734375,
    "te": 2.9000000953674316,
    "label": "TEMPO"
-  },
-  {
-   "id": 24691148150,
-   "date": "2026-10-11",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 4.0,
-   "time": "37:47",
-   "pace": "9:26",
-   "pace_s": 566,
-   "hr": 152.0,
-   "max_hr": 169.0,
-   "elev_ft": 76,
-   "cadence": 167.90625,
-   "te": 3.0999999046325684,
-   "label": "AEROBIC_BASE"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 19,
+ "streak": 20,
  "prs": [
   {
    "label": "Longest run",
@@ -6171,12 +6196,14 @@
    "core": null,
    "note": "Run AM, lift PM.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 4.0,
+    "runs": [
+     25416462407
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-17",
@@ -6499,24 +6526,24 @@
   }
  ],
  "road": {
-  "miles": 102.2,
+  "miles": 106.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25395461735,
-  "date": "2026-12-14",
-  "name": "Palm Beach County Running",
-  "type": "running",
-  "miles": 5.0,
-  "time": "43:11",
-  "pace": "8:38",
-  "pace_s": 518,
-  "hr": 170.0,
-  "max_hr": 190.0,
-  "elev_ft": 3,
-  "cadence": 166.65625,
-  "te": 3.799999952316284,
-  "label": "VO2MAX"
+  "id": 25416462407,
+  "date": "2026-12-16",
+  "name": "Treadmill Running",
+  "type": "treadmill_running",
+  "miles": 4.0,
+  "time": "36:10",
+  "pace": "9:02",
+  "pace_s": 542,
+  "hr": 142.0,
+  "max_hr": 154.0,
+  "elev_ft": 0,
+  "cadence": 163.859375,
+  "te": 2.4000000953674316,
+  "label": "RECOVERY"
  },
  "sync_warnings": [],
  "demo": false

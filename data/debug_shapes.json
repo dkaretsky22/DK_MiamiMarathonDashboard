@@ -58,7 +58,6 @@
     },
     "hydration": {
      "consumedInFractionalMl": "float",
-     "consumedInMl": "int",
      "goalInFractionalMl": "float",
      "goalInMl": "int"
     },
