@@ -64,7 +64,7 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 .track i{display:block;height:100%;background:var(--blue);border-radius:4px}
 .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .hd h2{font-size:15px;font-weight:700}
-.wide,.wide-i{display:none}
+.wide,.wide-i,.wide-c{display:none}
 .chip{display:inline-flex;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--blue-bg);color:var(--blue)}
 
 /* hero */
@@ -138,8 +138,8 @@ details.ms[open] .chev{transform:rotate(90deg)}
 
 /* gators */
 .res{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.res .wl{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex:none;background:var(--blue-bg);color:var(--blue)}
-.res .wl.L{background:#f1f2f4;color:var(--ink-2)}
+.wl{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex:none;background:var(--blue-bg);color:var(--blue)}
+.wl.L{background:#f1f2f4;color:var(--ink-2)}
 .res .o{flex:1;font-weight:600}
 .res .sc{font-weight:700}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#d92d20}
@@ -160,6 +160,7 @@ details.ms[open] .chev{transform:rotate(90deg)}
   main{padding:24px 32px 24px}
   .wide{display:block}
   .wide-i{display:inline}
+  .wide-c{display:table-cell}
   .narrow{display:none!important}
   .hero{margin:0;height:300px;border-radius:24px}
   .hero:after{height:170px}
@@ -375,16 +376,37 @@ function vRuns(){
 function gTime(g){const d=new Date(g.date);return d.toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'})+' · '+d.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})}
 function vGators(){
   if(!G||!G.team)return`<div class="sec"><h1 class="ptitle">Gators</h1><p class="sub" style="margin-top:8px">Scores are not available right now.</p></div>`;
-  const t=G.team,games=G.games||[],done=games.filter(g=>g.completed).reverse(),up=games.filter(g=>!g.completed);
-  const live=G.live_game,next=up[0],vs=g=>`${g.home||g.neutral?'vs':'at'} ${esc(g.opp_short||g.opponent)}`;
+  const t=G.team,games=G.games||[],done=games.filter(g=>g.completed),up=games.filter(g=>!g.completed);
+  const live=G.live_game,next=up[0],last=G.last_game||done[done.length-1],vs=g=>`${g.home||g.neutral?'vs':'at'} ${esc(g.opp_short||g.opponent)}`;
+  const last5=done.slice(-5);
+  const box=last&&G.boxscores&&G.boxscores[last.id]?[...G.boxscores[last.id]].sort((x,y)=>(y.pts||0)-(x.pts||0)).filter(p=>(p.pts||0)>0).slice(0,3):[];
+  const players=(G.players||[]).filter(p=>p.minpg>=5).sort((x,y)=>y.ptspg-x.ptspg).slice(0,8);
+  const ago=iso=>{const m=(Date.now()-new Date(iso))/6e4;return m<60?`${Math.max(1,Math.round(m))} min ago`:m<1440?`${Math.round(m/60)} hr ago`:(Math.round(m/1440)===1?'1 day ago':`${Math.round(m/1440)} days ago`)};
+  const gd=g=>new Date(g.date).toLocaleDateString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric'});
   return`
-  <div class="sec" style="padding-top:8px"><h1 class="ptitle">Gators</h1><p class="sub" style="margin-top:4px">Men's basketball${t.rank?` · No. ${t.rank}`:''} · ${esc(t.record)}${t.standing?` · ${esc(t.standing)}`:''}</p></div>
+  <div class="sec" style="padding-top:8px"><h1 class="ptitle">Gators</h1><p class="sub" style="margin-top:4px">Men's basketball · 2026–27</p></div>
+  <section class="sec" style="padding-top:14px"><div class="stats">
+    <div class="stat"><div class="s">Record</div><div class="n">${esc(t.record)}</div><div class="s" style="margin-top:2px">${esc(t.standing||'')}</div></div>
+    <div class="stat"><div class="s">AP rank</div><div class="n">${t.rank?'No. '+t.rank:'NR'}</div></div>
+    <div class="stat"><div class="s">Last 5</div><div style="display:flex;gap:4px;margin-top:6px">${last5.map(g=>`<span class="wl ${g.result==='L'?'L':''}" style="width:22px;height:22px;border-radius:6px;font-size:11px">${esc(g.result)}</span>`).join('')}</div></div>
+  </div></section>
   <div class="grid2">
   ${live?`<section class="soft card"><span class="live">Live</span><div class="big" style="font-size:24px;margin-top:6px">${vs(live)}</div><p class="sub" style="margin-top:4px">Florida ${live.fla_score??0} – ${live.opp_score??0} · ${esc(live.detail||'')}</p></section>`
     :next?`<section class="soft card"><div class="lbl">Next game</div><div class="big" style="font-size:24px;margin-top:6px">${vs(next)}</div><p class="sub" style="margin-top:4px">${gTime(next)}${next.tv?` · ${esc(next.tv)}`:''}</p></section>`:''}
-  <section class="sec card"><div class="lbl" style="margin-bottom:2px">Recent results</div>${done.slice(0,5).map(g=>`<div class="res"><span class="wl ${g.result==='L'?'L':''}">${esc(g.result)}</span><span class="o">${esc(g.opp_short||g.opponent)}</span><span class="sc">${g.fla_score}–${g.opp_score}</span></div>`).join('')}</section>
+  ${last?`<section class="soft card"><div class="hd"><span class="lbl">Last game · ${gd(last)}</span><span class="lbl" style="font-weight:500">${esc(last.detail||'Final')}</span></div>
+    <div class="big" style="font-size:24px;margin-top:6px">${last.result==='W'?'Won':'Lost'} ${last.fla_score}–${last.opp_score} ${vs(last)}</div>
+    ${box.length?`<div style="margin-top:10px">${box.map(p=>`<div class="ex" style="border-color:#e4e6ea"><span style="font-weight:600">${esc(p.name)}</span><span>${p.pts} pts · ${p.reb} reb · ${p.ast} ast</span></div>`).join('')}</div>`:''}</section>`:''}
   </div>
-  ${up.length>1?`<section class="sec"><div class="lbl" style="margin-bottom:2px">Coming up</div>${up.slice(1,4).map(g=>`<div class="row"><span class="v">${vs(g)}</span><span class="muted">${new Date(g.date).toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'})}${g.tv?` · ${esc(g.tv.replace('SEC Network','SECN'))}`:''}</span></div>`).join('')}</section>`:''}`}
+  ${players.length?`<section class="sec card mt"><div class="hd"><h2>Season averages</h2><span class="lbl" style="font-weight:500">Per game</span></div>
+    <div style="overflow-x:auto;margin-top:4px"><table class="tbl"><thead><tr><th>Player</th><th>PTS</th><th>REB</th><th>AST</th><th class="wide-c">MIN</th></tr></thead><tbody>
+    ${players.map(p=>`<tr><td style="font-weight:600;white-space:normal">${esc(p.name)} <span class="muted" style="font-weight:500">${esc(p.pos||'')}</span></td><td style="font-weight:700">${num(p.ptspg)}</td><td>${num(p.rebpg)}</td><td>${num(p.astpg)}</td><td class="wide-c muted">${num(p.minpg)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <div class="grid2">
+  <section class="sec card"><details class="ms"><summary class="row"><span class="v">Schedule and results</span><span class="muted" style="font-size:14px">${games.length} games</span>${CHEV}</summary>
+    ${games.map(g=>`<div class="row" style="font-size:14px"><span class="muted" style="width:56px;flex:none">${gd(g)}</span><span class="v">${vs(g)}${g.conference?' <span class="muted" style="font-weight:500">· SEC</span>':''}</span><span style="white-space:nowrap">${g.result?`<b class="${g.result==='W'?'':'muted'}" style="${g.result==='W'?'color:var(--blue)':''}">${g.result}</b> ${g.fla_score}–${g.opp_score}`:g.state==='in'?`<span class="live">Live</span>`:new Date(g.date).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})}</span></div>`).join('')}
+  </details></section>
+  ${(G.news||[]).length?`<section class="sec card"><div class="lbl" style="margin-bottom:2px">Latest news</div>${G.news.slice(0,3).map(n=>`<a class="row" href="${esc(n.url)}" target="_blank" rel="noopener" style="align-items:flex-start"><span style="flex:1"><span style="display:block;font-weight:600">${esc(n.headline)}</span><span class="muted" style="font-size:13px">${n.published?ago(n.published):''}</span></span>${CHEV}</a>`).join('')}</section>`:''}
+  </div>
+  <p class="sec muted" style="font-size:12px">Scores, stats and news from ESPN${G.updated?` · updated ${ago(G.updated)}`:''}</p>`}
 
 function vDay(iso){
   const d=O.days.find(x=>x.date===iso);
