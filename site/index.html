@@ -31,7 +31,8 @@ h1,h2,h3,p{margin:0}
 
 /* header + tabs */
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 20px 10px}
-.brand{font-size:17px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.logo{width:28px;height:28px;border-radius:7px;box-shadow:0 0 0 1px var(--line)}
 .wk{font-size:13px;font-weight:500;color:var(--ink-3)}
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(8px + env(safe-area-inset-bottom))}
 .tab{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;text-decoration:none;font-size:11px;font-weight:600;color:var(--ink-3)}
@@ -187,7 +188,7 @@ details.ms[open] .chev{transform:rotate(90deg)}
 <body>
 <header class="bar-top">
   <div class="top">
-    <a class="brand" href="#today">Road to Miami</a>
+    <a class="brand" href="#today"><img class="logo" id="logo" src="icons/icon-192.png" alt="" width="28" height="28">Road to Miami</a>
     <nav class="tabs" aria-label="Sections">
       <a class="tab" href="#today" data-v="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Today</a>
       <a class="tab" href="#progress" data-v="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg>Progress</a>
@@ -444,6 +445,16 @@ function vFuel(){
       <section><h3>Race morning</h3><p>Breakfast 3 hours before (1–2 g carbs per kg), a small top-up 15 min before the start, then your gel plan.</p></section>
     </div></div>`}
 
+
+/* logo: "26.2" with a bar showing miles done, drawn live */
+function drawLogo(pct,px){const c=document.createElement('canvas');c.width=c.height=px;const x=c.getContext('2d'),k=px/1024;
+  x.fillStyle='#fff';x.fillRect(0,0,px,px);x.fillStyle='#0b0b0c';x.textAlign='center';x.textBaseline='alphabetic';
+  x.font=`800 ${330*k}px Inter, -apple-system, "Segoe UI", sans-serif`;x.fillText('26.2',px/2,620*k);
+  const r=(x0,y,w,h,col)=>{x.fillStyle=col;x.beginPath();x.roundRect?x.roundRect(x0,y,w,h,h/2):x.rect(x0,y,w,h);x.fill()};
+  r(232*k,700*k,560*k,44*k,'#d9dce1');if(pct>0)r(232*k,700*k,Math.max(44,560*pct)*k,44*k,'#1f5eff');return c.toDataURL('image/png')}
+function setLogo(){try{const r=O.road;if(!r||!r.total)return;const p=Math.min(1,r.miles/r.total);
+  const url=drawLogo(p,128);$('#logo').src=url;let l=document.querySelector('link[rel=icon]');l.href=url;l.type='image/png'}catch(e){}}
+
 /* ---------- router ---------- */
 function show(){
   const h=(location.hash||'#today').slice(1),[v,arg]=h.split('/');
@@ -462,7 +473,8 @@ async function main(){
   if(a.status!=='fulfilled')throw new Error('training data is missing');
   O=roll(a.value);G=b.status==='fulfilled'?b.value:null;
   window.addEventListener('hashchange',show);show();
-  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=roll(n);show()}}catch(e){}},3e5);
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(setLogo);
+  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=roll(n);show();setLogo()}}catch(e){}},3e5);
   const rolled=()=>{if(O&&etToday()>O.today){roll(O);show()}};setInterval(rolled,6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)rolled()});
 }
 main().catch(e=>{$('#app').innerHTML=`<p class="sec sub">Couldn't load the dashboard: ${esc(e.message)}</p>`});
