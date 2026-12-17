@@ -5593,5 +5593,30 @@
   "startTimeLocal": "2026-12-16 12:06:47",
   "trainingEffectLabel": "RECOVERY",
   "type": "treadmill_running"
+ },
+ {
+  "activityId": 25427364708,
+  "activityName": "Rye Brook - Easy 4 mi",
+  "activityTrainingLoad": 53.40638732910156,
+  "aerobicTrainingEffect": 2.5999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 137.0,
+  "averageRunningCadenceInStepsPerMinute": 167.609375,
+  "averageSpeed": 2.9089999198913574,
+  "avgStrideLength": 103.65999755859376,
+  "calories": 420.0,
+  "distance": 6445.68017578125,
+  "duration": 2216.093017578125,
+  "elapsedDuration": 2452.43505859375,
+  "elevationGain": 68.56448364257812,
+  "lapCount": 5,
+  "maxHR": 165.0,
+  "maxSpeed": 3.7339999675750732,
+  "movingDuration": 2214.93701171875,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-17 13:28:56",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "running",
+  "vO2MaxValue": 55.0
  }
 ]

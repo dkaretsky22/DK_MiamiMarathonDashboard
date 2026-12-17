@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:29-05:00",
+ "generated_at": "2026-12-17T18:50-05:00",
  "today": "2026-12-17",
  "goal": {
   "race": "Miami Marathon",
@@ -86,12 +86,14 @@
   },
   "note": "",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
+   "run_miles": 4.01,
+   "runs": [
+    25427364708
+   ],
    "lift": false,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-18",
@@ -134,7 +136,7 @@
   "start": "2026-12-14",
   "end": "2026-12-20",
   "planned_miles": 27.0,
-  "actual_miles": 9.0,
+  "actual_miles": 13.0,
   "long_planned": 11,
   "long_actual": 5.0,
   "lifts": 2,
@@ -330,12 +332,14 @@
     },
     "note": "",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
+     "run_miles": 4.01,
+     "runs": [
+      25427364708
+     ],
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-18",
@@ -535,7 +539,7 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "planned_miles": 27.0,
-   "actual_miles": 9.0,
+   "actual_miles": 13.0,
    "long_planned": 11,
    "long_actual": 5.0,
    "lifts": 2,
@@ -1930,12 +1934,14 @@
    },
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 4.01,
+    "runs": [
+     25427364708
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-18",
@@ -3975,8 +3981,8 @@
   "miles_done": 106.1
  },
  "totals": {
-  "block_miles": 106.2,
-  "block_runs": 22,
+  "block_miles": 110.2,
+  "block_runs": 23,
   "longest": 13.1
  },
  "prediction": {
@@ -4478,9 +4484,9 @@
    },
    {
     "date": "2026-12-17",
-    "seconds": 13059,
-    "fitness_seconds": 12839,
-    "source": "Today"
+    "seconds": 13084,
+    "source": "VO2max trend",
+    "fitness_seconds": 12864
    }
   ],
   "goal_seconds": 13500
@@ -4898,6 +4904,13 @@
    "pace": "9:02",
    "hr": 142.0,
    "ef_avg": 1.207
+  },
+  {
+   "date": "2026-12-17",
+   "ef": 1.274,
+   "pace": "9:13",
+   "hr": 137.0,
+   "ef_avg": 1.233
   }
  ],
  "recovery": {
@@ -5392,6 +5405,22 @@
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25427364708,
+   "date": "2026-12-17",
+   "name": "Rye Brook - Easy 4 mi",
+   "type": "running",
+   "miles": 4.01,
+   "time": "36:56",
+   "pace": "9:13",
+   "pace_s": 553,
+   "hr": 137.0,
+   "max_hr": 165.0,
+   "elev_ft": 225,
+   "cadence": 167.609375,
+   "te": 2.5999999046325684,
+   "label": "AEROBIC_BASE"
+  },
   {
    "id": 25416462407,
    "date": "2026-12-16",
@@ -6015,27 +6044,11 @@
    "cadence": 170.71875,
    "te": 3.4000000953674316,
    "label": "TEMPO"
-  },
-  {
-   "id": 24698652463,
-   "date": "2026-10-12",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 2.06,
-   "time": "16:39",
-   "pace": "8:06",
-   "pace_s": 486,
-   "hr": 164.0,
-   "max_hr": 175.0,
-   "elev_ft": 42,
-   "cadence": 169.734375,
-   "te": 2.9000000953674316,
-   "label": "TEMPO"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 20,
+ "streak": 21,
  "prs": [
   {
    "label": "Longest run",
@@ -6190,12 +6203,14 @@
    },
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 4.01,
+    "runs": [
+     25427364708
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-18",
@@ -6502,24 +6517,24 @@
   }
  ],
  "road": {
-  "miles": 106.2,
+  "miles": 110.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25416462407,
-  "date": "2026-12-16",
-  "name": "Treadmill Running",
-  "type": "treadmill_running",
-  "miles": 4.0,
-  "time": "36:10",
-  "pace": "9:02",
-  "pace_s": 542,
-  "hr": 142.0,
-  "max_hr": 154.0,
-  "elev_ft": 0,
-  "cadence": 163.859375,
-  "te": 2.4000000953674316,
-  "label": "RECOVERY"
+  "id": 25427364708,
+  "date": "2026-12-17",
+  "name": "Rye Brook - Easy 4 mi",
+  "type": "running",
+  "miles": 4.01,
+  "time": "36:56",
+  "pace": "9:13",
+  "pace_s": 553,
+  "hr": 137.0,
+  "max_hr": 165.0,
+  "elev_ft": 225,
+  "cadence": 167.609375,
+  "te": 2.5999999046325684,
+  "label": "AEROBIC_BASE"
  },
  "sync_warnings": [],
  "demo": false
