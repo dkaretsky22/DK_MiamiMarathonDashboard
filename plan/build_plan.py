@@ -125,7 +125,7 @@ WEEKS = [
     }),
     ("Peak", "New York", {
         0: (easy(4), None, lift(CB), ""),
-        1: (wo(8, "Tempo: 3 × 1.5 mi", f"1.5 mi warm-up · 3 × 1.5 mi @ {PACES['tempo']} w/ 2 min jog · 1 mi cool-down"), None, lift(LEGS, "Last heavy leg day — maintenance from here"), ""),
+        1: (wo(8, "Tempo: 3 × 1.5 mi", f"1.5 mi warm-up · 3 × 1.5 mi @ {PACES['tempo']} w/ 2 min jog · 2 mi cool-down"), None, lift(LEGS, "Last heavy leg day — maintenance from here"), ""),
         2: (None, bike(40), lift(SA), ""),
         3: (easy(5), None, lift(BB), ""),
         4: (None, None, None, "New Year's Day — rest before the long run."),

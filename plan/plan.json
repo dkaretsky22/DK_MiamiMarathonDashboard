@@ -1615,7 +1615,7 @@
         "type": "workout",
         "miles": 8,
         "title": "Tempo: 3 \u00d7 1.5 mi",
-        "details": "1.5 mi warm-up \u00b7 3 \u00d7 1.5 mi @ 7:40\u20137:55 w/ 2 min jog \u00b7 1 mi cool-down",
+        "details": "1.5 mi warm-up \u00b7 3 \u00d7 1.5 mi @ 7:40\u20137:55 w/ 2 min jog \u00b7 2 mi cool-down",
         "steps": [
           {
             "label": "Warm-up",
