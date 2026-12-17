@@ -1,0 +1,42 @@
+name: Send workouts to watch (intervals.icu)
+
+on:
+  schedule:
+    - cron: "41 10 * * *"   # daily, ~5:41 AM New York
+  push:
+    branches: [main]
+    paths: ["plan/**", "sync/push_workouts.py"]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Send just this date (YYYY-MM-DD). Leave blank for the next 14 days."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: push-workouts
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Send workouts
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then
+            python sync/push_workouts.py --only "${{ github.event.inputs.only }}"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -f .workouts-enabled ]; then
+            python sync/push_workouts.py --days 14
+          else
+            echo "Full sending not switched on yet (add .workouts-enabled to the repo after the test)."
+          fi
