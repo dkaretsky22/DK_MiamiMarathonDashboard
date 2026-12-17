@@ -3,537 +3,447 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Road to Miami · Sub-3:45</title>
-<meta name="theme-color" content="#0a1330">
+<title>Road to Miami</title>
+<meta name="description" content="Daniel Karetsky's live training dashboard for the 2027 Miami Marathon.">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Miami 26.2">
+<meta property="og:title" content="Road to Miami">
+<meta property="og:description" content="Live training dashboard for the 2027 Miami Marathon.">
+<meta property="og:image" content="img/miami-900.jpg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0a1330; --bg-2:#0d1838; --surface:#111d47; --surface-2:#172558; --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
-  --ink:#f3f5fb; --ink-2:#b9c2de; --ink-3:#7f8ab0;
-  --orange:#fa4616; --orange-2:#ff7a4d; --blue:#0021a5; --blue-2:#3e6bff;
-  --planned:rgba(255,255,255,.16); --good:#2fc26b; --warn:#fab219; --crit:#ff5a5a;
-  --grid:rgba(255,255,255,.07); --axis:rgba(255,255,255,.16);
-  --radius:16px;
-}
+:root{--ink:#0b0b0c;--ink-2:#4b5563;--ink-3:#6b7280;--line:#eef0f3;--soft:#f5f6f8;--blue:#1f5eff;--blue-bg:#eef3ff;--bar:#d9dce1}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;color:var(--ink);font:15px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(1200px 500px at 85% -10%,rgba(250,70,22,.18),transparent 60%),radial-gradient(900px 500px at -10% 0%,rgba(0,33,165,.45),transparent 60%),var(--bg);min-height:100vh}
-a{color:var(--orange-2)}
-.wrap{max-width:1140px;margin:0 auto;padding:0 18px 70px}
-.disp{font-family:Oswald,Inter,sans-serif;letter-spacing:.01em;text-transform:uppercase}
-/* header */
-.top{padding:calc(14px + env(safe-area-inset-top)) 0 10px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px}
-.brand img{width:42px;height:42px;border-radius:11px}
-.brand h1{margin:0;font-size:24px;line-height:1}
-.brand h1 span{color:var(--orange)}
-.brand .sub{font-size:12.5px;color:var(--ink-2);margin-top:3px}
-.chip{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line-2);border-radius:999px;padding:7px 13px;font-size:13px;color:var(--ink-2);white-space:nowrap}
-.chip b{color:var(--ink);font-family:Oswald,Inter,sans-serif;font-size:15px;letter-spacing:.03em;font-variant-numeric:tabular-nums}
-/* tabs */
-.tabs{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg) 70%,rgba(10,19,48,0));padding:8px 0 12px;margin:0 -18px;}
-.tabs nav{display:flex;gap:6px;overflow-x:auto;padding:0 18px;scrollbar-width:none}
-.tabs nav::-webkit-scrollbar{display:none}
-.tab{flex:none;border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);padding:9px 14px;border-radius:999px;font:600 13.5px Inter;cursor:pointer;white-space:nowrap}
-.tab:hover{color:var(--ink);border-color:rgba(255,255,255,.28)}
-.tab[aria-selected=true]{background:var(--orange);border-color:var(--orange);color:#fff}
-.view{display:none;animation:fade .25s ease}
-.view.on{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
-/* layout */
-.grid{display:grid;gap:14px}
-.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
-@media(max-width:860px){.g2,.g3{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}}
-.card{background:linear-gradient(180deg,var(--surface),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-.view>*+*,section+section,.mt{margin-top:14px}
-h2{font:600 18px Oswald,Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;margin:0 0 12px}
-h3{margin:0 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
-.muted{color:var(--ink-3)} .sub{color:var(--ink-2);font-size:13.5px}
-.tile .val{font:700 34px/1.05 Oswald,Inter,sans-serif;letter-spacing:.01em;margin-top:6px;font-variant-numeric:tabular-nums}
-.tile .val small{font:500 15px Inter;color:var(--ink-3)}
-.tile .note{font-size:13px;color:var(--ink-2);margin-top:4px}
-.up{color:var(--good)} .down{color:var(--crit)}
-.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:12px;overflow:hidden}
-.bar>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--orange),var(--orange-2))}
-/* countdown hero */
-.hero{position:relative;overflow:hidden;padding:24px 22px}
-.hero:after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;border:2px solid rgba(255,255,255,.07);box-shadow:0 0 0 46px rgba(255,255,255,.02)}
-.cd{display:grid;grid-template-columns:repeat(4,minmax(0,92px));gap:10px;margin-top:10px}
-.cd div{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center}
-@media(max-width:560px){.cd{grid-template-columns:repeat(4,1fr)}.cd b{font-size:34px!important}.gauge .big{font-size:42px}}
-.cd b{display:block;font:700 44px/1 Oswald,Inter,sans-serif;font-variant-numeric:tabular-nums}
-.cd span{font-size:11px;letter-spacing:.12em;color:var(--ink-3);text-transform:uppercase}
-.cd .d b{color:var(--orange)}
-.gauge{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.gauge .big{font:700 52px/1 Oswald,Inter,sans-serif;font-variant-numeric:tabular-nums}
-/* day items */
-.item{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
-.item:first-of-type{border-top:0}
-.ic{width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.06);font-size:16px}
-.item b{display:block;font-weight:600}
-.item span{color:var(--ink-2);font-size:13.5px}
-.pill{display:inline-flex;align-items:center;gap:4px;font:600 11.5px Inter;padding:2px 9px;border-radius:99px;border:1px solid var(--line-2);vertical-align:2px;margin-left:6px;white-space:nowrap}
-.pill.done{color:var(--good);border-color:rgba(47,194,107,.4)} .pill.missed{color:var(--crit);border-color:rgba(255,90,90,.4)} .pill.partial{color:var(--warn)}
-.pill.o{background:var(--orange);border-color:var(--orange);color:#fff}
-.flag{background:rgba(250,178,25,.1);border:1px solid rgba(250,178,25,.45);border-radius:12px;padding:11px 14px;margin-top:14px;font-size:14px}
-/* week ahead */
-.wa{display:grid;gap:12px}
-.wa .day{display:grid;grid-template-columns:96px 1fr 1.1fr;gap:16px;align-items:start}
-@media(max-width:860px){.wa .day{grid-template-columns:1fr}}
-.wa .date b{display:block;font:700 26px/1 Oswald}
-.wa .date span{font-size:12px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.08em}
-.wa .today{border-color:rgba(250,70,22,.6);box-shadow:0 0 0 1px rgba(250,70,22,.35) inset}
-.fuel{background:rgba(250,70,22,.07);border:1px solid rgba(250,70,22,.22);border-radius:12px;padding:12px 14px;font-size:13.5px}
-.fuel h4{margin:0 0 6px;font:600 13px Oswald,Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--orange-2)}
-.fuel ul{margin:0;padding-left:18px}.fuel li{margin:3px 0;color:var(--ink-2)}.fuel li b{color:var(--ink)}
-input[type=number]{background:var(--bg);border:1px solid var(--line-2);color:var(--ink);border-radius:10px;padding:8px 10px;width:100px;font:600 15px Inter}
-/* tables */
-table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
-th{text-align:left;font-weight:600;color:var(--ink-3);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:8px;border-bottom:1px solid var(--axis)}
-td{padding:9px 8px;border-bottom:1px solid var(--line)}
-tr.cur td{background:rgba(250,70,22,.08)}
-.num{text-align:right}
-.scroll{overflow-x:auto}
-/* charts */
-.chart{position:relative}.chart svg{display:block;width:100%;height:auto;overflow:visible}
-.legend{display:flex;gap:14px;font-size:12.5px;color:var(--ink-2);margin:-4px 0 8px;flex-wrap:wrap}
+html{background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:15px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit;letter-spacing:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1200px;margin:0 auto}
+
+/* header + tabs */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 20px 10px}
+.brand{font-size:17px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.wk{font-size:13px;font-weight:500;color:var(--ink-3)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(8px + env(safe-area-inset-bottom))}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;text-decoration:none;font-size:11px;font-weight:600;color:var(--ink-3)}
+.tab[aria-current=page]{color:var(--ink)}
+.tab svg{width:22px;height:22px}
+main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.ptitle{font-size:28px;font-weight:800;letter-spacing:-.03em}
+
+/* shared bits */
+.lbl{font-size:13px;font-weight:600;color:var(--ink-3)}
+.muted{color:var(--ink-3)}
+.sub{font-size:15px;color:var(--ink-2)}
+.big{font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;background:var(--blue-bg);color:var(--blue)}
+.pill.gray{background:#f1f2f4;color:var(--ink-2)}
+.pill svg{width:16px;height:16px}
+.link{display:inline-flex;align-items:center;gap:4px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none;min-height:32px}
+.link svg,.chev{width:18px;height:18px;flex:none}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);min-height:46px;text-decoration:none;width:100%}
+.row:last-child{border-bottom:0}
+.row .k{color:var(--ink-3);width:92px;flex:none}
+.row .v{flex:1;font-weight:600}
+.sec{padding:24px 20px 0}
+.soft{margin:20px 12px 0;padding:16px;background:var(--soft);border-radius:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat .s{font-size:12px;font-weight:500;color:var(--ink-3)}
+.stat .n{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:2px;white-space:nowrap}
+.stat .n small{font-size:13px;font-weight:500;color:var(--ink-3)}
+.track{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:10px}
+.track i{display:block;height:100%;background:var(--blue);border-radius:4px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.hd h2{font-size:15px;font-weight:700}
+.wide,.wide-i{display:none}
+.chip{display:inline-flex;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--blue-bg);color:var(--blue)}
+
+/* hero */
+.hero{position:relative;margin:0 12px;height:220px;border-radius:20px;overflow:hidden;background:#cfe3f3}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.6))}
+.hero .cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:1;color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.hero .days{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.hero .race{font-size:14px;font-weight:500;margin-top:4px;opacity:.92}
+
+/* week bars */
+.bars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.bar{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:44px;text-decoration:none}
+.bar .col{width:100%;height:54px;display:flex;align-items:flex-end}
+.bar .col i{display:block;width:100%;border-radius:4px;background:var(--bar)}
+.bar .col i.on{background:var(--blue)}
+.bar span{font-size:11px;font-weight:500;color:var(--ink-3)}
+.bar.today span{font-weight:800;color:var(--ink)}
+
+/* weekly chart */
+.wchart{display:grid;grid-template-columns:repeat(11,1fr);gap:5px;margin-top:14px}
+.wchart .c{position:relative;height:120px}
+.wchart .c i{position:absolute;left:0;right:0;bottom:0;border-radius:3px;background:var(--bar)}
+.wchart .c i.on{background:var(--blue)}
+.wchart span{display:block;text-align:center;font-size:11px;font-weight:500;color:var(--ink-3);margin-top:6px}
+.wchart .cur span{font-weight:800;color:var(--ink)}
+.legend{display:flex;gap:14px;margin-top:12px;font-size:12px;color:var(--ink-2)}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
-.tip{position:absolute;pointer-events:none;background:#fff;color:#0a1330;font-size:12.5px;padding:7px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-110%);opacity:0;transition:opacity .08s;z-index:5;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+
+/* runs */
+.run{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.run .dt{width:40px;text-align:center;flex:none}
+.run .dt b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.run .dt span{font-size:11px;font-weight:600;color:var(--ink-3);text-transform:uppercase}
+.run .mid{flex:1;min-width:0}
+.run .t{font-weight:600}
+.run .m{font-size:13px;color:var(--ink-3);margin-top:2px}
+.run .mi{font-size:18px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.run .mi small{font-size:12px;font-weight:500;color:var(--ink-3)}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:12px;font-weight:600;color:var(--ink-3);padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+.tbl td{padding:12px 12px 12px 0;border-bottom:1px solid #f3f4f6;white-space:nowrap}
+
+/* day + fuel */
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600;color:var(--ink-2);text-decoration:none}
+.back svg{width:22px;height:22px}
+.fuel{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.fuel div{display:flex;gap:12px;font-size:14px;line-height:1.45}
+.fuel b{color:var(--blue);font-size:13px;width:72px;flex:none}
+.step{padding:12px 0;border-bottom:1px solid var(--line)}
+.step .hd span{font-weight:700;white-space:nowrap}
+.step p{font-size:13px;color:var(--ink-3);margin-top:4px}
+.ex{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ex span:last-child{color:var(--ink-3);white-space:nowrap}
+.guide{display:grid;gap:12px;margin-top:16px}
+.guide section{background:var(--soft);border-radius:16px;padding:16px}
+.guide h3{font-size:15px;font-weight:700;margin-bottom:4px}
+.guide p{font-size:14px;color:var(--ink-2)}
+.wt{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:14px;color:var(--ink-2);flex-wrap:wrap}
+.wt input{width:96px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid #d9dce1;border-radius:10px}
+
 /* badges */
-.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.badge{border:1px solid var(--line-2);border-radius:14px;padding:14px;text-align:center;background:rgba(255,255,255,.03)}
-.badge .e{font-size:30px}
-.badge b{display:block;font:600 15px Oswald,Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;margin-top:6px}
+details.ms summary{list-style:none;cursor:pointer}
+details.ms summary::-webkit-details-marker{display:none}
+details.ms[open] .chev{transform:rotate(90deg)}
+.badges{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:4px 0 8px}
+.badge{padding:12px;border-radius:12px;background:var(--soft)}
+.badge b{display:block;font-size:14px}
 .badge span{font-size:12px;color:var(--ink-3)}
-.badge.on{border-color:rgba(250,70,22,.6);background:linear-gradient(180deg,rgba(250,70,22,.16),rgba(250,70,22,.03))}
-.badge:not(.on) .e{filter:grayscale(1);opacity:.35}
-/* road */
-.road{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:18px;align-items:start}
-@media(max-width:860px){.road{grid-template-columns:1fr}}
-.stops{list-style:none;margin:0;padding:0}
-.stops li{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:flex-start}
-.stops li:first-child{border-top:0}
-.stops .dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink-3);margin-top:4px;flex:none}
-.stops li.done .dot{background:var(--orange);border-color:var(--orange)}
-.stops li.next .dot{border-color:var(--orange);box-shadow:0 0 0 4px rgba(250,70,22,.25)}
-.stops b{display:block}.stops span{font-size:12.5px;color:var(--ink-3)}
+.badge.off{opacity:.5}
+
 /* gators */
-.score{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.team{display:flex;align-items:center;gap:10px;font-weight:700}
-.tb{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:700 13px Oswald,Inter,sans-serif;letter-spacing:.04em;color:#fff;flex:none}
-.tb.fla{background:linear-gradient(135deg,var(--blue),#0a2fd0);box-shadow:inset 0 -4px 0 var(--orange)}
-.pts{font:700 40px/1 Oswald,Inter,sans-serif;font-variant-numeric:tabular-nums}
-.wl{font:700 13px Oswald,Inter,sans-serif;padding:2px 8px;border-radius:6px}
-.wl.W{background:rgba(47,194,107,.18);color:var(--good)}.wl.L{background:rgba(255,90,90,.15);color:var(--crit)}
-.live{display:inline-flex;align-items:center;gap:6px;color:#fff;background:var(--crit);border-radius:6px;padding:2px 8px;font:700 12px Oswald,Inter,sans-serif;letter-spacing:.06em}
-.live:before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1s infinite}
-@keyframes pulse{50%{opacity:.3}}
-.news{display:grid;gap:12px}
-.news a{display:grid;grid-template-columns:110px 1fr;gap:14px;text-decoration:none;color:inherit;padding:10px;border-radius:12px;border:1px solid var(--line)}
-.news a:hover{border-color:rgba(250,70,22,.5)}
-.news img{width:110px;height:72px;object-fit:cover;border-radius:8px;background:var(--surface-2)}
-.news b{display:block;font-size:14.5px}
-.news span{font-size:12.5px;color:var(--ink-3)}
-@media(max-width:560px){.news a{grid-template-columns:1fr}.news img{width:100%;height:150px}}
-details summary{cursor:pointer;font-weight:600;padding:6px 0}
-details.pg{border-top:1px solid var(--line)}details.pg:first-of-type{border-top:0}
-details.pg>summary{list-style:none;padding:0;font-weight:400}details.pg>summary::-webkit-details-marker{display:none}
-details.pg>summary .item{border-top:0}
-.hint{display:inline-block;margin-top:4px;font:600 12px Inter;color:var(--orange-2)}
-details.pg[open] .hint .arr{transform:rotate(90deg)}.hint .arr{display:inline-block;transition:transform .15s}
-.guide{margin:0 0 12px 42px;background:rgba(255,255,255,.035);border:1px solid var(--line-2);border-radius:12px;padding:12px 14px}
-@media(max-width:560px){.guide{margin-left:0}}
-.guide table td,.guide table th{padding:7px 6px}
-.guide .feel{font-size:12.5px;color:var(--ink-3);margin-top:2px}
-.seg{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;vertical-align:0}
-.k-easy,.k-long,.k-recovery{background:#5b7bd6}.k-mp{background:var(--orange)}.k-tempo{background:#ff2d55}.k-stride{background:var(--warn)}.k-race{background:#fff}
-.tl{display:flex;height:12px;border-radius:99px;overflow:hidden;margin:10px 0 4px;gap:2px}
-.tl i{display:block;height:100%}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips span{font-size:12px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:8px;padding:4px 8px;color:var(--ink-2)}
-.chips b{color:var(--ink)}
-footer{margin-top:30px;color:var(--ink-3);font-size:12px;text-align:center}
-.shoe{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;margin-top:5px;font:600 12px Inter;padding:3px 9px;border-radius:99px;border:1px solid var(--line-2);background:rgba(255,255,255,.05);color:var(--ink)}
-.shoe.s-megablast,.shoe.s-vaporfly{border-color:rgba(250,70,22,.55);background:rgba(250,70,22,.12)}
-.shoe-why{display:block;font-size:12px;color:var(--ink-3);margin-top:3px}
-.demo{background:var(--orange);color:#fff;font:700 11px Inter;padding:2px 8px;border-radius:6px;margin-left:8px;vertical-align:4px}
+.res{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.res .wl{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex:none;background:var(--blue-bg);color:var(--blue)}
+.res .wl.L{background:#f1f2f4;color:var(--ink-2)}
+.res .o{flex:1;font-weight:600}
+.res .sc{font-weight:700}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#d92d20}
+.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#d92d20}
+
+.foot{padding:28px 20px 8px;font-size:12px;color:var(--ink-3);line-height:1.6}
+.foot a{color:var(--ink-3)}
+
+/* computer layout */
+@media (min-width:900px){
+  .top{max-width:1200px;margin:0 auto;padding:0 32px;min-height:64px}
+  header.bar-top{border-bottom:1px solid var(--line)}
+  .brand{font-size:18px}
+  .tabs{position:static;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;display:flex;gap:4px;padding:0}
+  .tab{flex-direction:row;font-size:14px;color:var(--ink-3);padding:10px 14px;border-radius:10px;min-height:0}
+  .tab svg{display:none}
+  .tab[aria-current=page]{background:#f1f2f4;color:var(--ink)}
+  main{padding:24px 32px 24px}
+  .wide{display:block}
+  .wide-i{display:inline}
+  .narrow{display:none!important}
+  .hero{margin:0;height:300px;border-radius:24px}
+  .hero:after{height:170px}
+  .hero .cap{left:32px;right:32px;bottom:28px}
+  .hero .days{font-size:64px;letter-spacing:-.04em}
+  .hero .race{font-size:16px;margin-top:6px}
+  .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px;align-items:start}
+  .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:20px;align-items:start}
+  .card{border:1px solid var(--line);border-radius:20px;padding:24px;margin:0;background:#fff}
+  .grid3 .sec,.grid2 .sec{padding:24px}
+  .soft.card{background:#fff}
+  .mt{margin-top:24px}
+  .ptitle{font-size:34px}
+  .bars .col{height:70px}
+  .guide{grid-template-columns:repeat(3,1fr)}
+  .badges{grid-template-columns:repeat(4,1fr)}
+  .foot{padding:28px 0 8px}
+  .sec:not(.card){padding-left:0;padding-right:0}
+  .daywrap{max-width:760px;margin:0 auto}
+  .daywrap .soft{margin:20px 0 0}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header class="bar-top">
   <div class="top">
-    <div class="brand"><img src="icons/icon-192.png" alt=""><div>
-      <h1 class="disp">Road to <span>Miami</span></h1>
-      <div class="sub" id="hdr-sub">Sub-3:45 · Jan 31, 2027</div></div></div>
-    <div class="chip">🏁 <b id="chip-cd">--</b> to race day</div>
+    <a class="brand" href="#today">Road to Miami</a>
+    <nav class="tabs" aria-label="Sections">
+      <a class="tab" href="#today" data-v="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Today</a>
+      <a class="tab" href="#progress" data-v="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg>Progress</a>
+      <a class="tab" href="#runs" data-v="runs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>Runs</a>
+      <a class="tab" href="#day" data-v="day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>Day</a>
+      <a class="tab" href="#gators" data-v="gators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Gators</a>
+    </nav>
+    <span class="wk" id="wk"></span>
   </div>
-  <div class="tabs"><nav id="tabs" role="tablist"></nav></div>
-  <main id="app"><p class="muted">Loading…</p></main>
-  <footer id="foot"></footer>
-</div>
+</header>
+<main class="wrap" id="app"><p class="sec muted">Loading…</p></main>
 
 <script>
-const $=(s,el=document)=>el.querySelector(s), $$=(s,el=document)=>[...el.querySelectorAll(s)];
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const fmt=s=>{if(s==null)return'–';s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
 const D=iso=>new Date(iso+'T12:00:00');
-const dn=iso=>D(iso).toLocaleDateString('en-US',{weekday:'short'});
+const dn=iso=>D(iso).toLocaleDateString('en-US',{weekday:'long'});
+const dns=iso=>D(iso).toLocaleDateString('en-US',{weekday:'short'});
 const md=iso=>D(iso).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const dmd=iso=>D(iso).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-const ICON={easy:'🏃',recovery:'🏃',long:'🛣️',workout:'⚡',race:'🏁',shakeout:'🏃',bike:'🚴',incline_walk:'🚶',walk:'🚶'};
-const ST={done:['✓','Done'],missed:['✕','Missed'],partial:['◐','Partial'],skipped:['–','Skipped']};
-const pill=st=>ST[st]?`<span class="pill ${st}">${ST[st][0]} ${ST[st][1]}</span>`:'';
-const RACE=new Date('2027-01-31T06:00:00-05:00');
-let O, G;
-
-const TABS=[['home','🏠','Home'],['week','📅','Week Ahead'],['progress','📈','Progress'],['road','🗺️','Road to Miami'],['recovery','❤️','Recovery'],['runs','🏃','Runs'],['plan','📋','Plan'],['gators','🐊','Gators Hoops']];
-
-/* ---------- chart kit ---------- */
-function chart(el,{series,labels,yFmt=v=>v,yMin,yMax,ref,height=230,width=560,kind='line',tip}){
-  const W=width,H=height,L=44,R=10,T=12,B=26,iw=W-L-R,ih=H-T-B;
-  const all=series.flatMap(s=>s.values.filter(v=>v!=null)).concat(ref?[ref.value]:[]);
-  if(!all.length){el.innerHTML='<p class="muted">No data yet.</p>';return}
-  let lo=yMin??Math.min(...all),hi=yMax??Math.max(...all);if(lo===hi){lo-=1;hi+=1}
-  const pad=(hi-lo)*.1;if(yMin==null)lo-=pad;if(yMax==null)hi+=pad;
-  const n=labels.length,x=i=>L+(kind==='bar'?(i+.5)*iw/n:(n<2?iw/2:i*iw/(n-1))),y=v=>T+ih-(v-lo)/(hi-lo)*ih;
-  let g='';
-  for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4,yy=y(v);g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="${css(k?'--grid':'--axis')}"/><text x="${L-7}" y="${yy+4}" text-anchor="end" font-size="11" fill="${css('--ink-3')}">${yFmt(v)}</text>`}
-  const step=Math.max(1,Math.ceil(n/8));
-  labels.forEach((lb,i)=>{if((i%step===0&&n-1-i>=step*.6)||i===n-1)g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" font-size="11" fill="${css('--ink-3')}">${esc(lb)}</text>`});
-  if(ref)g+=`<line x1="${L}" x2="${W-R}" y1="${y(ref.value)}" y2="${y(ref.value)}" stroke="#fff" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${W-R}" y="${y(ref.value)-6}" text-anchor="end" font-size="11.5" font-weight="600" fill="${css('--ink-2')}">${esc(ref.label)}</text>`;
-  if(kind==='bar'){const bw=Math.min(28,iw/n*.62);
-    series.forEach((s,si)=>s.values.forEach((v,i)=>{if(v==null)return;const w=si===0?bw:bw*.56,top=y(v),base=y(Math.max(lo,0)),h=Math.max(0,base-top),r=Math.min(4,h/2,w/2);
-      g+=`<path d="M${x(i)-w/2},${base} V${top+r} q0,-${r} ${r},-${r} H${x(i)+w/2-r} q${r},0 ${r},${r} V${base} Z" fill="${s.color}"/>`}))}
-  else series.forEach(s=>{
-    if(s.dots){s.values.forEach((v,i)=>{if(v!=null)g+=`<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${s.color}" opacity=".45"/>`});return}
-    if(s.area){let a='',f=null,l=null;s.values.forEach((v,i)=>{if(v==null)return;a+=(f==null?'M':'L')+x(i)+','+y(v);if(f==null)f=i;l=i});
-      if(f!=null)g+=`<path d="${a}L${x(l)},${T+ih}L${x(f)},${T+ih}Z" fill="${s.color}" opacity=".12"/>`}
-    let d='',on=false;s.values.forEach((v,i)=>{if(v==null){on=false;return}d+=(on?'L':'M')+x(i)+','+y(v);on=true});
-    g+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>`;
-    const li=s.values.length-1;if(s.values[li]!=null&&s.endDot)g+=`<circle cx="${x(li)}" cy="${y(s.values[li])}" r="5" fill="${s.color}" stroke="${css('--surface')}" stroke-width="2"/>`});
-  g+=`<line class="cr" x1="0" x2="0" y1="${T}" y2="${T+ih}" stroke="${css('--axis')}" opacity="0"/><rect x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent"/>`;
-  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg><div class="tip"></div>`;
-  const svg=$('svg',el),tp=$('.tip',el),cr=$('.cr',el);
-  const move=e=>{const r=svg.getBoundingClientRect(),cx=(e.touches?e.touches[0].clientX:e.clientX),px=(cx-r.left)/r.width*W;
-    let i=kind==='bar'?Math.floor((px-L)/(iw/n)):Math.round((px-L)/(iw/Math.max(1,n-1)));i=Math.max(0,Math.min(n-1,i));const h=tip(i);if(!h){tp.style.opacity=0;return}
-    cr.setAttribute('x1',x(i));cr.setAttribute('x2',x(i));cr.setAttribute('opacity',kind==='bar'?0:1);tp.innerHTML=h;tp.style.left=(x(i)/W*r.width)+'px';tp.style.top='22px';tp.style.opacity=1};
-  svg.addEventListener('mousemove',move);svg.addEventListener('touchstart',move,{passive:true});
-  svg.addEventListener('mouseleave',()=>{tp.style.opacity=0;cr.setAttribute('opacity',0)});
-}
-const spark=(el,pts,unit,color)=>chart(el,{kind:'line',height:220,width:560,labels:pts.map(p=>md(p.date)),series:[{values:pts.map(p=>p.v),color:color||css('--orange'),endDot:true,area:true}],
-  yFmt:v=>{const vs=pts.map(p=>p.v);return Math.max(...vs)-Math.min(...vs)<6?v.toFixed(1):Math.round(v)},tip:i=>`${md(pts[i].date)}: <b>${pts[i].v}${unit}</b>`});
-
-/* ---------- pace guide ---------- */
-const sec=t=>{const m=String(t).match(/(\d+):(\d{2})/);return m?(+m[1])*60+(+m[2]):null};
-const range=p=>{const all=[...String(p).matchAll(/(\d+):(\d{2})/g)].map(m=>(+m[1])*60+(+m[2]));return all.length?[Math.min(...all),Math.max(...all)]:null};
-const mmss=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
-const rng=(a,b)=>a===b?mmss(a):`${mmss(a)}–${mmss(b)}`;
-function guide(r){
-  const st=r.steps||[];if(!st.length)return'';
-  let lo=0,hi=0,rows='',cum=0,miles=[];
-  st.forEach(x=>{const pr=range(x.pace);
-    if(x.rep_desc){rows+=`<tr><td><span class="seg k-stride"></span><b>${esc(x.label)}</b><div class="feel">${esc(x.feel)}</div></td><td class="num">${x.reps} × ${esc(x.rep_desc)}</td><td class="num">${esc(x.pace)}</td><td class="num muted">${esc(x.rest)}</td></tr>`;return}
-    const each=pr?rng(pr[0]*x.rep_miles,pr[1]*x.rep_miles):'';
-    if(pr){lo+=pr[0]*x.miles;hi+=pr[1]*x.miles}
-    if(x.reps){rows+=`<tr><td><span class="seg k-${x.kind}"></span><b>${esc(x.label)}</b><div class="feel">${esc(x.feel)}</div><div class="feel">Recovery: ${esc(x.rest)} between reps${pr?` · lap tip: ${rng(pr[0]/4,pr[1]/4)} per ¼ mi`:''}</div></td><td class="num">${x.miles} mi</td><td class="num"><b>${esc(x.pace)}</b>/mi</td><td class="num">${each} each</td></tr>`;
-      for(let k=1;k<=x.reps;k++){miles.push({a:cum,b:cum+x.rep_miles,lab:`Rep ${k}`,pace:x.pace,kind:x.kind});cum+=x.rep_miles}}
-    else{rows+=`<tr><td><span class="seg k-${x.kind}"></span><b>${esc(x.label)}</b><div class="feel">${esc(x.feel)}</div></td><td class="num">${x.miles} mi</td><td class="num"><b>${esc(x.pace)}</b>/mi</td><td class="num">${pr?rng(pr[0]*x.miles,pr[1]*x.miles):''}</td></tr>`;
-      miles.push({a:cum,b:cum+x.miles,lab:x.label,pace:x.pace,kind:x.kind});cum+=x.miles}});
-  const tot=miles.reduce((a,m)=>a+(m.b-m.a),0)||1;
-  const bar=`<div class="tl">${miles.map(m=>`<i class="k-${m.kind}" style="flex:${m.b-m.a}" title="${esc(m.lab)}"></i>`).join('')}</div><div class="sub" style="font-size:12px">Mile 0 → ${tot.toFixed(1).replace('.0','')}</div>`;
-  let extra='';
-  if(miles.length>1)extra+=`<div class="chips">${miles.map(m=>`<span>Mi ${+m.a.toFixed(1)}–${+m.b.toFixed(1)} · ${esc(m.lab)} · <b>${esc(m.pace)}</b></span>`).join('')}</div>`;
-  if(r.type==='race'){const marks=r.miles>20?[[3.1,'5K'],[6.2,'10K'],[13.1,'Half'],[20,'20 mi'],[26.2,'Finish']]:[[3.1,'5K'],[6.2,'10K'],[10,'10 mi'],[13.1,'Half']];
-    const at=(d,which)=>{let t=0,c=0;for(const m of miles){const pr=range(m.pace);if(!pr)continue;const seg=Math.min(m.b,d)-Math.max(m.a,c);if(seg>0){t+=pr[which]*seg;c=Math.max(m.a,c)+seg}if(m.b>=d)break}return t};
-    const off=miles[0]&&miles[0].lab==='Warm-up'?miles[0].b:0;
-    extra+=`<h3 style="margin-top:12px">Race clock checkpoints</h3><div class="chips">${marks.map(([d,l])=>`<span>${l} · <b>${rng(at(d+off,0)-at(off,0),at(d+off,1)-at(off,1))}</b></span>`).join('')}</div>`}
-  return`<div class="guide"><h3>Pace guide · est. ${rng(lo,hi)}${st.some(x=>x.reps&&!x.rep_desc)?' + recovery jogs':''}</h3>${bar}
-    <div class="scroll"><table><thead><tr><th>Segment</th><th class="num">Distance</th><th class="num">Target pace</th><th class="num">Time</th></tr></thead><tbody>${rows}</tbody></table></div>${extra}</div>`;
-}
-
-/* ---------- day rendering ---------- */
-function shoeTag(r,why){const sh=r&&r.shoe;if(!sh)return'';
-  return`<br><span class="shoe s-${esc(sh.key)}">👟 ${esc(sh.name)}</span>${why?`<span class="shoe-why">${esc(sh.why)}</span>`:''}`}
-function shoeCard(){
-  const t={};O.days.forEach(d=>{const sh=d.run&&d.run.shoe;if(!sh)return;const x=t[sh.key]||(t[sh.key]={name:sh.name,key:sh.key,plan:0,done:0,runs:0});
-    x.plan+=d.run.miles;x.runs++;if(d.date<=O.today)x.done+=(d.actual&&d.actual.run_miles)||0});
-  const r=Object.values(t).sort((a,b)=>b.plan-a.plan);if(!r.length)return'';
-  return`<div class="card" style="margin-bottom:10px"><h2>👟 Shoe rotation</h2>
-    <p class="sub">Vomero Plus for easy days, recovery runs and easy long runs. Megablast for tempo, intervals, marathon-pace work and the race.</p>
-    <div class="scroll"><table><thead><tr><th>Shoe</th><th class="num">Runs</th><th class="num">Block miles (plan)</th><th class="num">Logged so far*</th></tr></thead><tbody>
-    ${r.map(x=>`<tr><td><span class="shoe s-${esc(x.key)}">${esc(x.name)}</span></td><td class="num">${x.runs}</td><td class="num"><b>${Math.round(x.plan)}</b></td><td class="num">${Math.round(x.done*10)/10}</td></tr>`).join('')}</tbody></table></div>
-    <p class="sub" style="margin-bottom:0">*Counts logged miles toward the shoe the plan says to wear that day. Most daily trainers last about 300–500 mi.</p></div>`}
-function items(d){
-  if(!d)return'<div class="item"><div class="ic">📅</div><div><b>Before the training block</b><span>Plan starts Mon, Nov 16.</span></div></div>';
-  const o=[];
-  if(d.run)o.push(`<details class="pg"><summary><div class="item"><div class="ic">${ICON[d.run.type]||'🏃'}</div><div><b>${esc(d.run.title)}${d.date<=O.today?pill(d.status):''}</b><span>${esc(d.run.details)}</span>${shoeTag(d.run,true)}${d.actual.run_miles?`<span> · Logged <b style="display:inline">${d.actual.run_miles} mi</b></span>`:''}<br><span class="hint"><span class="arr">▸</span> Pace guide</span></div></div></summary>${guide(d.run)}</details>`);
-  if(d.cross)o.push(`<div class="item"><div class="ic">${ICON[d.cross.type]}</div><div><b>${esc(d.cross.title)}${d.actual.cross?'<span class="pill done">✓ Logged</span>':''}</b><span>${esc(d.cross.details)}</span></div></div>`);
-  if(d.lift&&d.lift.exercises)o.push(`<details class="pg"><summary><div class="item"><div class="ic">🏠</div><div><b>Home lift · ${esc(d.lift.focus)}${d.actual.lift?'<span class="pill done">✓ Logged</span>':''}</b><span>${esc(d.lift.details)}</span><br><span class="hint"><span class="arr">▸</span> Workout</span></div></div></summary>
-    <div class="guide"><h3>At-home workout · ~40 min</h3><ol style="margin:6px 0 0;padding-left:20px">${d.lift.exercises.map(e=>`<li style="margin:5px 0">${esc(e)}</li>`).join('')}</ol>
-    <p class="sub" style="margin:10px 0 0">Rest 60–90 sec between sets. Use a backpack loaded with books for extra weight; a resistance band helps for rows, curls and raises.</p></div></details>`);
-  else if(d.lift)o.push(`<div class="item"><div class="ic">🏋️</div><div><b>Lift · ${esc(d.lift.focus)}${d.actual.lift?'<span class="pill done">✓ Logged</span>':''}</b>${d.lift.details?`<span>${esc(d.lift.details)}</span>`:''}</div></div>`);
-  if(d.core)o.push(`<details class="pg"><summary><div class="item"><div class="ic">🧱</div><div><b>${esc(d.core.title)} · ${d.core.minutes} min</b><span>Right after your lift${d.core.home?' · at home':''}</span><br><span class="hint"><span class="arr">▸</span> Exercises</span></div></div></summary>
-    <div class="guide"><h3>${esc(d.core.title)}</h3><ol style="margin:6px 0 0;padding-left:20px">${d.core.exercises.map(e=>`<li style="margin:5px 0">${esc(e)}</li>`).join('')}</ol>
-    <p class="sub" style="margin:10px 0 0">${esc(d.core.details)} Rest ~30 sec between sets.</p></div></details>`);
-  if(!o.length)o.push(`<div class="item"><div class="ic">${/tailgate/i.test(d.note||'')?'🐊':'😴'}</div><div><b>${/tailgate/i.test(d.note||'')?'Gameday — rest day':'Rest day'}</b><span>Recover — sleep, hydrate, eat well.</span></div></div>`);
-  if(d.note)o.push(`<div class="item"><div class="ic">📝</div><div><span>${esc(d.note)}</span></div></div>`);
-  return o.join('');
-}
-
-/* ---------- fueling ---------- */
-function kg(){const lb=parseFloat(store.get('wt_lb'));return lb>0?lb/2.2046:null}
-const gr=(lo,hi)=>{const k=kg();return k?` (≈${Math.round(lo*k)}${hi?`–${Math.round(hi*k)}`:''} g for you)`:''};
-function fuel(d,next){
-  const r=d.run,t=r?.type,mi=r?.miles||0,tips=[];let title='Fuel';
-  const nextBig=next&&next.run&&(next.run.type==='long'||next.run.type==='race');
-  if(t==='race'&&mi>20){title='Race day';
-    tips.push(`<b>Breakfast 3 h before:</b> familiar, low-fiber carbs ~1–2 g/kg${gr(1,2)} — bagel + honey, banana, sports drink.`,
-      `<b>During:</b> a gel every ~40–45 min (≈30–60 g carbs/hr) with water; take electrolytes if warm.`,
-      `<b>Nothing new today</b> — only what you practiced on long runs.`)}
-  else if(t==='race'){title='Half marathon (rehearsal)';
-    tips.push(`<b>Practice your marathon breakfast</b> 2.5–3 h before${gr(1,2)}.`,`<b>Gel</b> at ~45 min and ~90 min. Note how your stomach handles it.`,`<b>After:</b> carbs + 20–30 g protein within an hour.`)}
-  else if(t==='long'){title=`Long run · ${mi} mi`;
-    tips.push(`<b>2–3 h before:</b> ~1–2 g carbs/kg${gr(1,2)} — oatmeal + banana, or bagel + PB + honey.`,
-      mi>=10?`<b>During:</b> gel every ~45 min (30–60 g carbs/hr). Carry water + electrolytes — Florida heat raises sweat loss.`:`<b>During:</b> water is enough; bring a gel to practice if you like.`,
-      `<b>Within 1 h after:</b> ~1 g carbs/kg${gr(1)} + 20–30 g protein (chocolate milk, rice bowl, smoothie).`)}
-  else if(t==='workout'){title='Workout day';
-    tips.push(`<b>60–90 min before:</b> easy carbs, ~30–50 g — toast + jam, banana, granola bar.`,`<b>After:</b> carbs + 20–30 g protein to recover for tomorrow.`)}
-  else if(r){title='Easy day';
-    tips.push(`<b>Under an hour:</b> no fuel needed during — just water.`,`<b>Normal balanced meals</b>: carbs at each meal keep your glycogen topped up.`)}
-  else if(d.cross){title='Cross-training';tips.push(`<b>30–45 min easy cardio:</b> no fuel needed during — water only.`,`<b>Normal balanced meals</b>; a good day to top up carbs before bigger runs.`)}
-  else tips.push(`<b>Rest/recovery:</b> normal meals, still hit your protein, extra water.`);
-  if(d.lift)tips.push(`<b>Lift recovery:</b> 20–40 g protein within ~2 h. Daily target ≈1.6–2.0 g/kg${gr(1.6,2.0)}.`);
-  if(nextBig&&next.run.miles>20)tips.push(`<b>Carb load:</b> ~8–10 g carbs/kg${gr(8,10)} today — rice, pasta, bagels, juice; cut back on fiber and fat.`);
-  else if(nextBig)tips.push(`<b>Tonight:</b> carb-focused dinner (pasta, rice, potatoes) for tomorrow's ${next.run.miles} mi.`);
-  return `<div class="fuel"><h4>🍝 ${esc(title)}</h4><ul>${tips.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
-}
-
-/* ---------- Road to Miami ---------- */
-const STOPS=[['Gainesville',29.65,-82.32,0,'Start line — the Swamp.'],['Ocala',29.19,-82.14,37,'Horse Capital of the World.'],['Wildwood',28.86,-82.04,70,'Where I-75 meets the Turnpike.'],
- ['Clermont',28.55,-81.77,100,'Florida hill country — the Citrus Tower.','L'],['Orlando',28.54,-81.38,120,'Theme-park capital.'],['Kissimmee',28.29,-81.41,137,'Lakes and cattle country.'],
- ['Yeehaw Junction',27.70,-80.90,185,'Yes, that’s a real place.'],['Fort Pierce',27.45,-80.33,230,'Home of the Navy UDT-SEAL Museum.','L'],['Port St. Lucie',27.29,-80.35,245,'Mets spring training.'],
- ['Jupiter',26.93,-80.09,280,'Jupiter Inlet Lighthouse.'],['West Palm Beach',26.71,-80.05,295,'Gateway to Palm Beach.'],['Boca Raton',26.37,-80.10,320,'Almost there — keep the pace.'],
- ['Fort Lauderdale',26.12,-80.14,337,'The “Venice of America.”'],['Miami',25.76,-80.19,360,'FINISH — Miami Marathon.']];
-const FL=[[30.75,-83.7],[30.71,-81.45],[30.3,-81.39],[29.9,-81.29],[29.45,-81.12],[29.2,-81.0],[28.8,-80.83],[28.45,-80.55],[28.1,-80.6],[27.65,-80.37],[27.2,-80.17],[26.95,-80.07],[26.7,-80.03],[26.35,-80.07],[26.1,-80.1],[25.77,-80.13],[25.6,-80.3],[25.35,-80.4],[25.15,-80.75],[25.13,-81.08],[25.5,-81.2],[25.85,-81.4],[26.15,-81.8],[26.45,-81.95],[26.7,-82.25],[27.05,-82.45],[27.35,-82.6],[27.6,-82.75],[27.85,-82.85],[28.15,-82.8],[28.6,-82.66],[28.95,-82.75],[29.15,-83.05],[29.45,-83.25],[29.7,-83.42],[29.95,-83.62],[30.05,-83.7]];
-function road(){
-  const R=O.road,total=R.total,done=Math.min(R.miles,total),scale=total/360;
-  const pt=([la,lo])=>[(lo+83.85)*88.3,(31.0-la)*100];
-  const stops=STOPS.map(s=>({name:s[0],xy:pt([s[1],s[2]]),at:s[3]*scale,fact:s[4],left:s[5]==='L'||pt([s[1],s[2]])[0]>250}));
-  const shouldBe=O.days.filter(d=>d.date<O.today&&d.run).reduce((a,d)=>a+d.run.miles,0);
-  const posAt=m=>{m=Math.max(0,Math.min(total,m));for(let i=1;i<stops.length;i++){const a=stops[i-1],b=stops[i];if(m<=b.at){const f=(m-a.at)/((b.at-a.at)||1);return[a.xy[0]+(b.xy[0]-a.xy[0])*f,a.xy[1]+(b.xy[1]-a.xy[1])*f]}}return stops.at(-1).xy};
-  const pathTo=m=>{let d=`M${stops[0].xy}`;for(let i=1;i<stops.length;i++){if(stops[i].at<=m)d+=`L${stops[i].xy}`;else{d+=`L${posAt(m)}`;break}}return d};
-  const full=`M${stops.map(s=>s.xy).join('L')}`,me=posAt(done),ghost=posAt(shouldBe);
-  const next=stops.find(s=>s.at>done);
-  const fl=`M${FL.map(pt).join('L')}Z`;
-  const svg=`<svg viewBox="0 0 360 600" style="width:100%;height:auto;display:block">
-    <defs><pattern id="w" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 q3.5 -3 7 0 t7 0" fill="none" stroke="rgba(255,255,255,.05)"/></pattern></defs>
-    <rect width="360" height="600" fill="url(#w)"/>
-    <path d="${fl}" fill="rgba(0,33,165,.35)" stroke="rgba(255,255,255,.22)" stroke-width="1.2" stroke-linejoin="round"/>
-    <path d="${full}" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/>
-    <path d="${pathTo(done)}" fill="none" stroke="${css('--orange')}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    ${stops.map((s,i)=>`<g><circle cx="${s.xy[0]}" cy="${s.xy[1]}" r="${i===0||i===stops.length-1?6:4}" fill="${s.at<=done?css('--orange'):'#0a1330'}" stroke="${s.at<=done?css('--orange'):'rgba(255,255,255,.6)'}" stroke-width="2"/>
-      <text x="${s.xy[0]+(s.left?-14:14)}" y="${s.xy[1]+4}" text-anchor="${s.left?'end':'start'}" font-size="${i===0||i===stops.length-1?13:11}" font-weight="${i===0||i===stops.length-1?700:500}" fill="${s.at<=done?'#fff':'rgba(255,255,255,.7)'}" font-family="Inter">${s.name}</text></g>`).join('')}
-    ${shouldBe>done+1?`<g opacity=".7"><circle cx="${ghost[0]}" cy="${ghost[1]}" r="7" fill="none" stroke="#fff" stroke-dasharray="3 3"/></g>`:''}
-    <g transform="translate(${me[0]},${me[1]})"><circle r="13" fill="${css('--orange')}" opacity=".25"><animate attributeName="r" values="11;17;11" dur="2s" repeatCount="indefinite"/></circle><circle r="10" fill="${css('--orange')}" stroke="#fff" stroke-width="2"/><text y="4.5" text-anchor="middle" font-size="12">🏃</text></g>
-  </svg>`;
-  const pct=Math.round(100*done/total);
-  return `<div class="road">
-    <div class="card" style="padding:10px">${svg}</div>
-    <div>
-      <div class="grid g2">
-        <div class="card tile"><h3>Miles covered</h3><div class="val">${done.toFixed(1)}<small> / ${total} mi</small></div><div class="bar"><i style="width:${pct}%"></i></div><div class="note">${pct}% of the way to Miami</div></div>
-        <div class="card tile"><h3>Next stop</h3><div class="val">${next?esc(next.name):'Miami 🏁'}</div><div class="note">${next?`${(next.at-done).toFixed(1)} mi away`:'You made it!'}${shouldBe>done+1?` · plan says you'd be at mile ${shouldBe.toFixed(0)}`:''}</div></div>
-      </div>
-      <div class="card mt"><h2>The route</h2><p class="sub" style="margin-top:-6px">Every block mile moves you down the road. Run the whole plan and you reach Miami on race weekend.</p>
-        <ul class="stops">${stops.map(s=>`<li class="${s.at<=done?'done':(s===next?'next':'')}"><div class="dot"></div><div><b>${esc(s.name)} <span>· mile ${s.at.toFixed(0)}</span></b><span>${esc(s.fact)}</span></div></li>`).join('')}</ul></div>
-    </div></div>`;
-}
-
-/* ---------- Gators ---------- */
-const etDate=iso=>new Date(iso).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'America/New_York'});
-const etTime=iso=>new Date(iso).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})+' ET';
-const ago=iso=>{const m=(Date.now()-new Date(iso))/6e4;return m<60?`${Math.max(1,Math.round(m))}m ago`:m<1440?`${Math.round(m/60)}h ago`:`${Math.round(m/1440)}d ago`};
-const rk=r=>r?`<span class="muted" style="font-weight:600">#${r}</span> `:'';
-const oppBadge=g=>`<div class="tb" style="background:${g.opp_color?'#'+g.opp_color:'#444'}">${esc(g.opp_abbr||'OPP')}</div>`;
-function gameCard(g,label){
-  if(!g)return'';
-  const vs=g.home?'vs':(g.neutral?'vs':'@');
-  if(g.state==='pre')return`<div class="card"><h3>${label}</h3>
-    <div class="score" style="margin-top:8px"><div class="team"><div class="tb fla">FLA</div>Florida</div><div class="disp" style="font-size:18px;color:var(--ink-3)">${vs}</div><div class="team">${rk(g.opp_rank)}${esc(g.opp_short||g.opponent)} ${oppBadge(g)}</div></div>
-    <p class="sub" style="margin:12px 0 0">📅 <b>${etDate(g.date)}</b> · ${etTime(g.date)}${g.tv?` · 📺 ${esc(g.tv)}`:''}<br>📍 ${esc(g.venue||'')}${g.city?`, ${esc(g.city)}`:''}</p>
-    <p class="sub" id="tipoff" data-t="${g.date}" style="margin:6px 0 0"></p></div>`;
-  const box=(g.box||[]).slice().sort((a,b)=>b.pts-a.pts).slice(0,5);
-  return`<div class="card"><h3>${label} ${g.state==='in'?'<span class="live">LIVE</span>':''}</h3>
-    <div class="score" style="margin-top:8px"><div class="team"><div class="tb fla">FLA</div><span class="pts">${g.fla_score??'–'}</span></div>
-      <div style="text-align:center">${g.result?`<span class="wl ${g.result}">${g.result}</span>`:''}<div class="sub">${esc(g.detail||'')}</div></div>
-      <div class="team"><span class="pts">${g.opp_score??'–'}</span>${oppBadge(g)}</div></div>
-    <p class="sub" style="margin:10px 0 0">${vs} ${rk(g.opp_rank)}${esc(g.opponent)} · ${etDate(g.date)}</p>
-    ${box.length?`<div class="scroll mt"><table><thead><tr><th>Top Gators</th><th class="num">PTS</th><th class="num">REB</th><th class="num">AST</th><th class="num">MIN</th></tr></thead><tbody>${box.map(p=>`<tr><td>${esc(p.short||p.name)}</td><td class="num"><b>${p.pts}</b></td><td class="num">${p.reb}</td><td class="num">${p.ast}</td><td class="num">${p.min}</td></tr>`).join('')}</tbody></table></div>`:''}</div>`;
-}
-function gators(){
-  if(!G)return`<div class="card"><h2>🐊 Gators Hoops</h2><p class="sub">Basketball data appears after the next sync.</p></div>`;
-  const t=G.team||{},games=G.games||[];
-  const w=games.filter(g=>g.result==='W').length,l=games.filter(g=>g.result==='L').length;
-  const rec=a=>`${a.filter(g=>g.result==='W').length}-${a.filter(g=>g.result==='L').length}`;
-  return`<div class="grid g4">
-      <div class="card tile"><h3>Record</h3><div class="val">${esc(t.record||`${w}-${l}`)}</div><div class="note">${esc(t.standing||'')}</div></div>
-      <div class="card tile"><h3>AP rank</h3><div class="val">${t.rank?'#'+t.rank:'NR'}</div><div class="note">2026–27 season</div></div>
-      <div class="card tile"><h3>Home</h3><div class="val">${rec(games.filter(g=>g.home&&!g.neutral))}</div><div class="note">Away ${rec(games.filter(g=>!g.home&&!g.neutral))} · Neutral ${rec(games.filter(g=>g.neutral))}</div></div>
-      <div class="card tile"><h3>Last 5</h3><div class="val" style="font-size:26px">${games.filter(g=>g.result).slice(-5).map(g=>`<span class="wl ${g.result}" style="margin-right:3px">${g.result}</span>`).join('')||'–'}</div><div class="note">Most recent on the right</div></div>
-    </div>
-    <section class="grid g2">${G.live_game?gameCard(G.live_game,'Live now'):gameCard(G.next_game,'Next game')}${gameCard(G.last_game,'Last game')}</section>
-    <section class="grid g2">
-      <div class="card"><h2>Schedule & results</h2><div class="scroll" style="max-height:560px;overflow:auto"><table><tbody>${games.map(g=>`<tr class="${g.state==='in'?'cur':''}">
-        <td style="white-space:nowrap">${etDate(g.date)}</td><td>${g.home?'vs':(g.neutral?'vs':'@')} ${rk(g.opp_rank)}${esc(g.opp_short||g.opponent)}${g.conference?' <span class="muted">*</span>':''}</td>
-        <td class="num" style="white-space:nowrap">${g.result?`<span class="wl ${g.result}">${g.result}</span> ${g.fla_score}-${g.opp_score}`:g.state==='in'?`<span class="live">LIVE</span> ${g.fla_score}-${g.opp_score}`:`${etTime(g.date)}`}</td>
-        <td class="muted" style="white-space:nowrap">${esc(g.tv||'')}</td></tr>`).join('')}</tbody></table></div><p class="sub">* SEC game</p></div>
-      <div class="card"><h2>Season averages</h2>${(G.players||[]).length?`<div class="scroll"><table><thead><tr><th>Player</th><th class="num">GP</th><th class="num">PPG</th><th class="num">RPG</th><th class="num">APG</th><th class="num">MPG</th></tr></thead><tbody>${G.players.filter(p=>p.minpg>=3).map(p=>`<tr><td>${esc(p.name)} <span class="muted">${esc(p.pos||'')}</span></td><td class="num">${p.gp}</td><td class="num"><b>${p.ptspg}</b></td><td class="num">${p.rebpg}</td><td class="num">${p.astpg}</td><td class="num">${p.minpg}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Appears once games are played.</p>'}</div>
-    </section>
-    <section class="card"><h2>Latest news</h2><div class="news">${(G.news||[]).map(n=>`<a href="${esc(n.url)}" target="_blank" rel="noopener">${n.image?`<img src="${esc(n.image)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`:'<div></div>'}<div><b>${esc(n.headline)}</b><span>${esc(n.description||'')}</span><br><span>${n.published?ago(n.published):''}</span></div></a>`).join('')||'<p class="sub">No news right now.</p>'}</div></section>
-    <p class="sub" style="text-align:center">Scores and news from ESPN · updated ${G.updated?ago(G.updated):''}</p>`;
-}
-
-/* ---------- views ---------- */
-function home(){
-  const c=O.prediction.current,cw=O.current_week,g=O.goal,wk=cw.planned_miles?Math.min(100,Math.round(100*cw.actual_miles/cw.planned_miles)):0;
-  const gap=c.gap,gapT=gap<=0?`<span class="up">${fmt(-gap)} under goal</span>`:`<span class="down">${fmt(gap)} over goal</span>`;
-  const la=O.last_activity;
-  return`<section class="grid g2">
-      <div class="card hero"><h3>Miami Marathon · Sun Jan 31 · 6:00 AM</h3><div class="cd" id="cd"></div>
-        <p class="sub" style="margin:12px 0 0">🏁 Gainesville Half in <b>${Math.max(0,O.countdown.half_days)}</b> days · Week <b>${O.countdown.week}</b> of ${O.countdown.weeks_total} — ${esc(cw.label)}</p></div>
-      <div class="card hero"><h3>Projected finish</h3><div class="gauge"><span class="big">${c.time}</span><span class="sub">${c.pace}/mi</span></div>
-        <p style="margin:8px 0 0;font-weight:600">${gapT} <span class="muted" style="font-weight:400">· goal ${g.goal_time.replace(/:00$/,'')}</span></p>
-        <p class="sub" style="margin:6px 0 0">${esc(c.method)}${c.endurance_penalty?` · +${fmt(c.endurance_penalty)} until your long run reaches 18 mi`:''}</p></div>
-    </section>
-    ${O.recovery.flags.map(f=>`<div class="flag">⚠️ ${esc(f)}</div>`).join('')}
-    <section class="grid g2">
-      <div class="card"><h3>Today · ${dn(O.today)} ${md(O.today)}</h3>${items(O.today_plan)}</div>
-      <div class="card"><h3>Tomorrow</h3>${items(O.tomorrow_plan)}</div>
-    </section>
-    <section class="grid g4">
-      <div class="card tile"><h3>This week</h3><div class="val">${cw.actual_miles}<small> / ${cw.planned_miles} mi</small></div><div class="bar"><i style="width:${wk}%"></i></div></div>
-      <div class="card tile"><h3>Streak</h3><div class="val">🔥 ${O.streak}</div><div class="note">planned runs in a row</div></div>
-      <div class="card tile"><h3>Road to Miami</h3><div class="val">${O.road.miles}<small> / ${O.road.total} mi</small></div><div class="bar"><i style="width:${Math.min(100,100*O.road.miles/O.road.total)}%"></i></div></div>
-      <div class="card tile"><h3>Last run</h3><div class="val">${la?la.miles:'–'}<small> mi</small></div><div class="note">${la?`${dn(la.date)} ${md(la.date)} · ${la.pace}/mi${la.hr?` · ${Math.round(la.hr)} bpm`:''}`:''}</div></div>
-    </section>`;
-}
-function weekAhead(){
-  const days=[];for(let i=0;i<7;i++){const d=new Date(D(O.today));d.setDate(d.getDate()+i);const iso=d.toLocaleDateString('en-CA');days.push(O.days.find(x=>x.date===iso)||{date:iso,run:null,cross:null,lift:null,note:'',actual:{},status:''})}
-  const plannedMi=days.reduce((a,d)=>a+(d.run?d.run.miles:0),0),lifts=days.filter(d=>d.lift).length,cores=days.filter(d=>d.core).length;
-  return`<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
-      <div><h2 style="margin:0">The next 7 days</h2><div class="sub">${plannedMi} mi of running · ${lifts} lifts · ${cores} core</div></div>
-      <label class="sub">Your weight (lb) for exact fuel grams: <input type="number" id="wt" min="80" max="350" value="${esc(store.get('wt_lb')||'')}" placeholder="e.g. 165"></label></div>
-    <div class="wa mt">${days.map((d,i)=>`<div class="card day ${d.date===O.today?'today':''}">
-      <div class="date"><span>${i===0?'Today':i===1?'Tomorrow':dn(d.date)}</span><b>${md(d.date)}</b><span>${esc(d.location||'')}</span></div>
-      <div>${items(d.date<'2026-11-16'?null:d)}</div>${fuel(d,days[i+1]||O.days.find(x=>x.date>d.date))}</div>`).join('')}</div>
-    <div class="card mt"><h2>Fueling playbook</h2><div class="grid g3">
-      <div><h3>Daily carbs</h3><p class="sub">Easy/rest days ≈3–5 g/kg${gr(3,5)}. Training days ≈5–7 g/kg${gr(5,7)}. Long-run & peak days ≈6–10 g/kg${gr(6,10)}.</p></div>
-      <div><h3>Long-run fuel</h3><p class="sub">Start a gel at ~40–45 min, then every 40–45 min (30–60 g carbs/hr). Practice the exact gels you'll use in Miami.</p></div>
-      <div><h3>Heat & hydration</h3><p class="sub">Florida sweat rates run high: drink to thirst, add sodium/electrolytes on runs over 60–75 min, and weigh before/after long runs to learn your losses.</p></div>
-      <div><h3>Protein</h3><p class="sub">≈1.6–2.0 g/kg/day${gr(1.6,2.0)}, spread over 4–5 meals; 20–40 g after lifts and long runs.</p></div>
-      <div><h3>Carb load (Jan 29–30)</h3><p class="sub">≈8–10 g/kg/day${gr(8,10)} for the 2 days before the marathon. Low fiber, low fat, familiar foods.</p></div>
-      <div><h3>Race morning</h3><p class="sub">Breakfast 3 h before (1–2 g/kg carbs), small top-up 15 min before the start, then your gel plan.</p></div>
-    </div><p class="sub" style="margin-bottom:0">General sports-nutrition guidance — adjust to what your stomach handles in training.</p></div>`;
-}
-function progress(){
-  const W=O.weeks,wl=W.map(w=>'W'+w.week),c=O.prediction.current;
-  return`<div class="grid g4">
-      <div class="card tile"><h3>Block miles</h3><div class="val">${O.totals.block_miles}<small> mi</small></div><div class="note">${O.totals.block_runs} runs</div></div>
-      <div class="card tile"><h3>Plan completed</h3><div class="val">${O.compliance.pct==null?'–':O.compliance.pct+'%'}</div><div class="note">${O.compliance.runs_done}/${O.compliance.runs_planned} runs · ${O.compliance.miles_done}/${O.compliance.miles_planned} mi</div></div>
-      <div class="card tile"><h3>Longest (block)</h3><div class="val">${O.totals.longest}<small> / ${O.peak_long} mi</small></div><div class="bar"><i style="width:${Math.min(100,100*O.totals.longest/O.peak_long)}%"></i></div></div>
-      <div class="card tile"><h3>Projected</h3><div class="val">${c.time}</div><div class="note">${c.gap<=0?'<span class="up">on track for sub-3:45</span>':'<span class="down">behind goal pace</span>'}</div></div></div>
-    <section class="grid g2">
-      <div class="card"><h2>Weekly mileage</h2><div class="legend"><span><i style="background:var(--planned)"></i>Planned</span><span><i style="background:var(--orange)"></i>Actual</span></div><div class="chart" id="c-miles"></div></div>
-      <div class="card"><h2>Projected finish</h2><div class="legend"><span><i style="background:var(--orange)"></i>Projection</span><span><i style="background:#fff"></i>Goal 3:45</span></div><div class="chart" id="c-pred"></div><p class="sub">Lower is faster. ${esc(c.method)}.</p></div></section>
-    <section class="grid g2">
-      <div class="card"><h2>Long runs</h2><div class="legend"><span><i style="background:var(--planned)"></i>Planned</span><span><i style="background:var(--orange)"></i>Actual</span></div><div class="chart" id="c-long"></div></div>
-      <div class="card"><h2>Aerobic efficiency</h2><div class="legend"><span><i style="background:var(--orange)"></i>5-run average</span><span><i style="background:var(--orange);opacity:.45;border-radius:50%"></i>Easy run</span></div><div class="chart" id="c-eff"></div><p class="sub">Speed per heartbeat on easy runs. Rising = fitter.</p></div></section>
-    <section class="card"><h2>Personal records</h2><div class="grid g3">${O.prs.map(p=>`<div class="tile"><h3>${esc(p.label)}</h3><div class="val">${esc(p.value)}</div><div class="note">${md(p.date)}${p.note?' · '+esc(p.note):''}</div></div>`).join('')}</div></section>
-    <section class="card"><h2>Badges · ${O.badges.filter(b=>b.earned).length}/${O.badges.length}</h2><div class="badges">${O.badges.map(b=>`<div class="badge ${b.earned?'on':''}"><div class="e">${b.icon}</div><b>${esc(b.name)}</b><span>${b.earned?'Earned '+md(b.earned):esc(b.desc)}</span></div>`).join('')}</div></section>`;
-}
-function recovery(){
-  const r=O.recovery,avg=a=>a.length?(a.reduce((s,p)=>s+p.v,0)/a.length):null,L7=a=>a.slice(-7);
-  const t=(lab,a,u,d=0)=>`<div class="card tile"><h3>${lab}</h3><div class="val">${avg(L7(a))!=null?avg(L7(a)).toFixed(d):'–'}<small> ${u}</small></div><div class="note">7-day avg · 30-day ${avg(a)!=null?avg(a).toFixed(d):'–'}</div></div>`;
-  return`${r.flags.map(f=>`<div class="flag" style="margin:0 0 14px">⚠️ ${esc(f)}</div>`).join('')}
-    <div class="grid g4">${t('Resting HR',r.resting_hr,'bpm')}${t('Overnight HRV',r.hrv,'ms')}${t('Sleep',r.sleep_hours,'h',1)}${t('Sleep score',r.sleep_score,'')}</div>
-    <section class="grid g2"><div class="card"><h2>Resting heart rate</h2><div class="chart" id="c-rhr"></div><p class="sub">Lower and steady = recovered. A jump of 5+ bpm = take it easy.</p></div>
-      <div class="card"><h2>Overnight HRV</h2><div class="chart" id="c-hrv"></div><p class="sub">Higher and steady = recovered.</p></div></section>
-    <section class="grid g2"><div class="card"><h2>Sleep hours</h2><div class="chart" id="c-sleep"></div></div>
-      <div class="card"><h2>Sleep score</h2><div class="chart" id="c-ss"></div></div></section>`;
-}
-function runs(){
-  return`<div class="card"><h2>Recent runs</h2><div class="scroll"><table><thead><tr><th>Date</th><th>Run</th><th class="num">Miles</th><th class="num">Time</th><th class="num">Pace</th><th class="num">Avg HR</th><th class="num">Elev ft</th><th class="num">Cadence</th><th class="num">TE</th></tr></thead>
-    <tbody>${O.recent_runs.map(r=>`<tr><td style="white-space:nowrap">${dn(r.date)} ${md(r.date)}</td><td>${esc(r.name)}</td><td class="num"><b>${r.miles}</b></td><td class="num">${r.time}</td><td class="num">${r.pace}</td><td class="num">${r.hr?Math.round(r.hr):'–'}</td><td class="num">${r.elev_ft}</td><td class="num">${r.cadence?Math.round(r.cadence):'–'}</td><td class="num">${r.te??'–'}</td></tr>`).join('')}</tbody></table></div></div>`;
-}
-function plan(){
-  return shoeCard()+O.weeks.map(w=>`<details class="card ${w.is_current?'':''}" style="margin-bottom:10px" ${w.is_current?'open':''}><summary><span class="disp" style="font-size:16px">Week ${w.week} · ${esc(w.label)}</span> <span class="sub">${md(w.start)}–${md(w.end)} · ${esc(w.location)} · ${w.planned_miles} mi${w.is_past||w.is_current?` · actual ${w.actual_miles}`:''}</span>${w.is_current?' <span class="pill o">This week</span>':''}</summary>
-    <div class="scroll"><table><tbody>${O.days.filter(d=>d.week===w.week).map(d=>`<tr class="${d.date===O.today?'cur':''}"><td style="white-space:nowrap">${dn(d.date)} ${md(d.date)}</td><td>${d.run?`${ICON[d.run.type]||''} ${esc(d.run.title)}${d.date<=O.today?pill(d.status):''}${d.run.shoe?` <span class="muted" style="font-size:12px">· 👟 ${esc(d.run.shoe.short)}</span>`:''}`:'<span class="muted">Rest from running</span>'}</td><td class="muted">${d.cross?esc(d.cross.title):''}</td><td class="muted">${d.lift?'🏋️ '+esc(d.lift.focus):''}${d.core?` · 🧱 Core ${esc(d.core.routine)}`:''}</td></tr>`).join('')}</tbody></table></div></details>`).join('')
-  +`<p class="sub">Paces — easy ${O.paces.easy}, long ${O.paces.long||O.paces.easy}, marathon ${O.paces.mp}, tempo ${O.paces.tempo} per mile.</p>`;
-}
-
-/* ---------- charts per view ---------- */
-function drawCharts(id){
-  const o=css('--orange'),pl=css('--planned');
-  if(id==='progress'){const W=O.weeks,wl=W.map(w=>'W'+w.week),act=w=>(w.is_past||w.is_current);
-    chart($('#c-miles'),{kind:'bar',labels:wl,yMin:0,series:[{values:W.map(w=>w.planned_miles),color:pl},{values:W.map(w=>act(w)?w.actual_miles:null),color:o}],yFmt:v=>Math.round(v),tip:i=>`<b>Week ${W[i].week}</b> · ${esc(W[i].label)}<br>Planned ${W[i].planned_miles} mi${act(W[i])?` · Actual <b>${W[i].actual_miles}</b>`:''}`});
-    chart($('#c-long'),{kind:'bar',labels:wl,yMin:0,series:[{values:W.map(w=>w.long_planned),color:pl},{values:W.map(w=>act(w)?w.long_actual:null),color:o}],yFmt:v=>Math.round(v),tip:i=>`<b>Week ${W[i].week}</b><br>Planned ${W[i].long_planned} mi${act(W[i])?` · Actual <b>${W[i].long_actual}</b>`:''}`});
-    const H=O.prediction.history;chart($('#c-pred'),{kind:'line',labels:H.map(h=>md(h.date)),series:[{values:H.map(h=>h.seconds),color:o,endDot:true,area:true}],ref:{value:O.prediction.goal_seconds,label:'Goal 3:45'},yFmt:v=>fmt(v).slice(0,4),tip:i=>`${md(H[i].date)}: <b>${fmt(H[i].seconds)}</b><br><span style="opacity:.7">${esc(H[i].source)}</span>`});
-    const E=O.efficiency;chart($('#c-eff'),{kind:'line',labels:E.map(e=>md(e.date)),series:[{values:E.map(e=>e.ef),color:o,dots:true},{values:E.map(e=>e.ef_avg),color:o,endDot:true}],yFmt:v=>v.toFixed(2),tip:i=>`${md(E[i].date)}: ${E[i].pace}/mi @ ${Math.round(E[i].hr)} bpm<br>Efficiency <b>${E[i].ef}</b>`})}
-  if(id==='recovery'){const r=O.recovery;spark($('#c-rhr'),r.resting_hr,' bpm');spark($('#c-hrv'),r.hrv,' ms',css('--blue-2'));spark($('#c-sleep'),r.sleep_hours,' h',css('--blue-2'));spark($('#c-ss'),r.sleep_score,'',o)}
-}
-
-/* ---------- router ---------- */
-const VIEWS={home,week:weekAhead,progress,road,recovery,runs,plan,gators};
-function show(id){if(!VIEWS[id])id='home';
-  $$('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.id===id));
-  $('#app').innerHTML=`<div class="view on">${VIEWS[id]()}</div>`;drawCharts(id);
-  if(id==='week'){const w=$('#wt');w&&w.addEventListener('change',()=>{store.set('wt_lb',w.value);show('week')})}
-  tick();window.scrollTo({top:0});
-  const t=$(`.tab[data-id="${id}"]`);t&&t.scrollIntoView({inline:'center',block:'nearest'});
-}
-function tick(){const ms=RACE-Date.now(),d=Math.max(0,Math.floor(ms/864e5)),h=Math.max(0,Math.floor(ms%864e5/36e5)),m=Math.max(0,Math.floor(ms%36e5/6e4)),s=Math.max(0,Math.floor(ms%6e4/1e3));
-  $('#chip-cd').textContent=`${d}d ${h}h ${m}m`;
-  const c=$('#cd');if(c)c.innerHTML=`<div class="d"><b>${d}</b><span>days</span></div><div><b>${String(h).padStart(2,'0')}</b><span>hrs</span></div><div><b>${String(m).padStart(2,'0')}</b><span>min</span></div><div><b>${String(s).padStart(2,'0')}</b><span>sec</span></div>`;
-  const tp=$('#tipoff');if(tp){const x=new Date(tp.dataset.t)-Date.now();if(x>0){const dd=Math.floor(x/864e5),hh=Math.floor(x%864e5/36e5),mm=Math.floor(x%36e5/6e4);tp.textContent=`⏱️ Tip-off in ${dd?dd+'d ':''}${hh}h ${mm}m`}}}
-
-/* If the last sync was on an earlier day, roll "today" forward in the browser (ET) so the page never shows a stale date */
 const etToday=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+const add=(iso,n)=>{const d=D(iso);d.setDate(d.getDate()+n);return d.toLocaleDateString('en-CA')};
+const num=(v,dp=1)=>v==null?'–':(+v).toFixed(dp).replace(/\.0$/,'');
+const mi1=v=>(+v).toFixed(1);
+const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+const CHEV='<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+const CHEVB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+const BACK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+
+let O,G;
+
+/* keep "today" correct if the last sync was yesterday */
 function roll(o){const t=etToday();if(!o||!o.today||t<=o.today)return o;
-  const add=(iso,n)=>{const d=D(iso);d.setDate(d.getDate()+n);return d.toLocaleDateString('en-CA')},tm=add(t,1),dd=(a,b)=>Math.round((D(a)-D(b))/864e5);
-  o.days.forEach(d=>{if(d.date>=o.today&&d.date<t&&d.status==='today')d.status=(d.actual&&(d.actual.run_miles||d.actual.cross))?'done':(d.run?'skipped':'rest');if(d.date===t&&!d.status)d.status='today'});
-  o.today=t;o.today_plan=o.days.find(x=>x.date===t)||null;o.tomorrow_plan=o.days.find(x=>x.date===tm)||null;
-  o.week_ahead=o.days.filter(x=>x.date>=t&&x.date<=add(t,6));
+  const dd=(a,b)=>Math.round((D(a)-D(b))/864e5);
+  o.days.forEach(d=>{if(d.date>=o.today&&d.date<t&&(d.status==='today'||d.status==='planned'))d.status=(d.actual&&(d.actual.run_miles||d.actual.cross))?'done':(d.run?'skipped':'rest')});
+  o.today=t;o.today_plan=o.days.find(x=>x.date===t)||null;
   o.weeks.forEach(w=>{w.is_current=w.start<=t&&t<=w.end;w.is_past=w.end<t});
-  const cw=o.weeks.find(w=>w.is_current);if(cw){o.current_week=cw;o.countdown.week=cw.week}
+  const cw=o.weeks.find(w=>w.is_current);if(cw){cw.days=o.days.filter(x=>x.date>=cw.start&&x.date<=cw.end);o.current_week=cw;o.countdown.week=cw.week}
   o.countdown.race_days=dd(o.goal.race_date,t);o.countdown.half_days=dd(o.goal.tuneup.date,t);
   return o}
 
+/* ---------- day helpers ---------- */
+const runById=id=>(O.recent_runs||[]).find(r=>r.id===id);
+const dayByRunId=id=>O.days.find(d=>d.actual&&(d.actual.runs||[]).includes(id));
+function dayTitle(d){if(!d)return'Rest day';if(d.run)return d.run.title;if(d.cross)return d.cross.title;if(d.lift)return`${d.lift.focus} lift`;return'Rest day'}
+function paceLine(d){const r=d&&d.run;if(!r)return d&&d.cross?d.cross.details:(d&&d.lift?'Strength day':'Recover and refuel');
+  if(r.steps&&r.steps.length===1)return`${r.steps[0].pace} per mile`;return r.details||''}
+function runLabel(type,title){return({easy:'Easy run',recovery:'Recovery run',long:'Long run',shakeout:'Shakeout',race:title||'Race'})[type]||title||'Run'}
+function statusPill(d){
+  if(!d)return'';
+  const a=d.actual||{};
+  if(d.status==='done'||(a.run_miles>0)){
+    const r=(a.runs||[]).map(runById).find(Boolean);
+    if(a.run_miles>0)return`<span class="pill">${CHECK}Done · ${num(a.run_miles)} mi${r?` at ${esc(r.pace)}`:''}</span>`;
+    return`<span class="pill">${CHECK}Done</span>`}
+  if(d.status==='missed'||d.status==='skipped')return`<span class="pill gray">Missed</span>`;
+  if(d.status==='partial')return`<span class="pill gray">Partly done</span>`;
+  if(d.date===O.today&&d.run)return`<span class="pill gray">Not logged yet</span>`;
+  return''}
+function nextDays(n){return O.days.filter(x=>x.date>O.today&&(x.run||x.cross)).slice(0,n)}
+function relDay(iso){if(iso===add(O.today,1))return'Tomorrow';const k=Math.round((D(iso)-D(O.today))/864e5);return k<7?dn(iso):md(iso)}
+
+/* ---------- fueling ---------- */
+function kg(){const lb=parseFloat(store.get('wt_lb'));return lb>0?lb/2.2046:null}
+const gr=(lo,hi)=>{const k=kg();return k?` (about ${Math.round(lo*k)}${hi?`–${Math.round(hi*k)}`:''} g for you)`:''};
+function fuel(d){
+  const next=O.days.find(x=>x.date===add(d.date,1));
+  const r=d.run,t=r&&r.type,mi=(r&&r.miles)||0,it=[];let title='Rest day';
+  const nextBig=next&&next.run&&(next.run.type==='long'||next.run.type==='race');
+  if(t==='race'&&mi>20){title='Race day';
+    it.push(['Breakfast',`3 hours before: familiar, low-fiber carbs, about 1–2 g per kg${gr(1,2)}. Bagel and honey, banana, sports drink.`],
+      ['During','A gel every 40–45 min (30–60 g carbs per hour) with water. Add electrolytes if it is warm.'],
+      ['Rule','Nothing new today. Only what you practiced on long runs.'])}
+  else if(t==='race'){title='Half marathon (rehearsal)';
+    it.push(['Breakfast',`Practice your marathon breakfast 2.5–3 hours before${gr(1,2)}.`],['During','A gel at about 45 and 90 min. Note how your stomach handles it.'],['After','Carbs plus 20–30 g protein within an hour.'])}
+  else if(t==='long'){title=`Long run · ${mi} mi`;
+    it.push(['Before',`2–3 hours before: about 1–2 g carbs per kg${gr(1,2)}. Oatmeal and banana, or a bagel with PB and honey.`],
+      ['During',mi>=10?'A gel every 45 min (30–60 g carbs per hour). Carry water and electrolytes.':'Water is enough. Bring a gel if you want to practice.'],
+      ['After',`Within an hour: about 1 g carbs per kg${gr(1)} plus 20–30 g protein. Chocolate milk, a rice bowl or a smoothie.`])}
+  else if(t==='workout'){title='Workout day';
+    it.push(['Before','60–90 min before: 30–50 g easy carbs. Toast and jam, a banana or a granola bar.'],['After','Carbs plus 20–30 g protein to recover for tomorrow.'])}
+  else if(r){title='Easy day';it.push(['During','Under an hour, so water only.'],['Meals','Balanced, with carbs at each one.'])}
+  else if(d.cross){title='Cross-training';it.push(['During','Water only.'],['Meals','Balanced. A good day to top up carbs before bigger runs.'])}
+  else it.push(['Meals','Normal meals. Still hit your protein and drink extra water.']);
+  if(d.lift)it.push(['After lift',`20–40 g protein within 2 hours${gr(.25,.45)}.`]);
+  if(nextBig&&next.run.miles>20)it.push(['Carb load',`About 8–10 g carbs per kg today${gr(8,10)}. Rice, pasta, bagels, juice. Go easy on fiber and fat.`]);
+  else if(nextBig)it.push(['Tonight',`Carb-focused dinner (pasta, rice, potatoes) for tomorrow's ${next.run.miles} mi.`]);
+  return{title,items:it}}
+const fuelHTML=(f,n)=>`<div class="fuel">${f.items.slice(0,n||99).map(([k,v])=>`<div><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')}</div>`;
+
+/* ---------- pieces ---------- */
+function weekBars(){
+  const w=O.current_week;if(!w)return'';
+  const days=w.days||O.days.filter(x=>x.date>=w.start&&x.date<=w.end);
+  const max=Math.max(8,...days.map(d=>(d.run&&d.run.miles)||0),...days.map(d=>(d.actual&&d.actual.run_miles)||0));
+  return`<div class="bars">${days.map(d=>{const p=(d.run&&d.run.miles)||0,a=(d.actual&&d.actual.run_miles)||0,v=Math.max(p,a);
+    const h=v?Math.round(10+v/max*44):4;
+    return`<a class="bar${d.date===O.today?' today':''}" href="#day/${d.date}" aria-label="${esc(dn(d.date))}: ${esc(dayTitle(d))}"><div class="col"><i class="${a>0?'on':''}" style="height:${h}px"></i></div><span>${dns(d.date)[0]}</span></a>`}).join('')}</div>`}
+function upNext(n){return nextDays(n).map(d=>`<a class="row" href="#day/${d.date}"><span class="k">${relDay(d.date)}</span><span class="v">${esc(dayTitle(d))}</span>${CHEV}</a>`).join('')}
+function projected(){
+  const p=O.prediction&&O.prediction.current;if(!p)return'';
+  const g=p.gap,ahead=g<=0,m=Math.floor(Math.abs(g)/60),s=String(Math.abs(g)%60).padStart(2,'0');
+  return`<div class="lbl">Projected marathon finish</div>
+    <div style="display:flex;align-items:baseline;gap:10px;margin-top:4px;flex-wrap:wrap"><span class="big" style="font-size:52px;letter-spacing:-.04em;line-height:1">${esc(p.time)}</span><span class="sub">${esc(p.pace)} /mi</span></div>
+    <div style="margin-top:10px"><span class="chip">${m}:${s} ${ahead?'ahead of':'behind'} your ${esc(O.goal.goal_time.replace(/:00$/,''))} goal</span></div>`}
+function road(){const r=O.road||{miles:0,total:1};const pct=Math.min(100,r.miles/r.total*100);
+  return`<div class="hd"><h2>Road to Miami</h2><span class="sub"><b style="color:var(--ink)">${Math.round(r.miles)}</b> of ${Math.round(r.total)} mi</span></div><div class="track"><i style="width:${pct}%"></i></div>`}
+function keyStats(){const c=O.compliance||{},t=O.totals||{};
+  return`<div class="stats"><div class="stat"><div class="s">Runs done</div><div class="n">${c.runs_done??'–'}/${c.runs_planned??'–'}</div></div>
+    <div class="stat"><div class="s">Longest run</div><div class="n">${num(t.longest)} mi</div></div>
+    <div class="stat"><div class="s">Streak</div><div class="n">${O.streak??0} days</div></div></div>`}
+function runsTable(n){
+  return`<table class="tbl"><thead><tr><th>Date</th><th>Workout</th><th>Distance</th><th>Pace</th><th>Avg HR</th><th>Time</th></tr></thead><tbody>${
+    (O.recent_runs||[]).slice(0,n).map(r=>{const d=dayByRunId(r.id);return`<tr><td class="muted">${md(r.date)}</td><td style="font-weight:600">${esc(runLabel(d&&d.run&&d.run.type,d&&d.run&&d.run.title))}</td><td style="font-weight:700">${mi1(r.miles)} mi</td><td>${esc(r.pace)} /mi</td><td>${r.hr?Math.round(r.hr)+' bpm':'–'}</td><td class="muted">${esc(r.time)}</td></tr>`}).join('')}</tbody></table>`}
+
+/* ---------- views ---------- */
+function vToday(){
+  const d=O.today_plan||{date:O.today},c=O.countdown,f=fuel(d);
+  const raceDate=D(O.goal.race_date).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  return`
+  <div class="hero"><img src="img/miami-900.jpg" srcset="img/miami-900.jpg 900w, img/miami.jpg 1800w" sizes="(min-width:900px) 1136px, 100vw" alt="Aerial view of Miami Beach">
+    <div class="cap"><div><div class="days">${c.race_days} days</div><div class="race">${esc(O.goal.race)} · ${raceDate}<span class="wide-i"> · Goal ${esc(O.goal.goal_time.replace(/:00$/,''))}</span></div></div>
+    ${c.half_days>0?`<div class="race wide">Gainesville Half in ${c.half_days} days</div>`:''}</div></div>
+  <div class="grid3">
+    <section class="sec card">
+      <div class="lbl">Today · ${dmd(d.date)}</div>
+      <h1 class="big" style="font-size:36px;margin-top:6px">${esc(dayTitle(d))}</h1>
+      <p class="sub" style="margin-top:6px">${esc(paceLine(d))}${d.run&&d.run.shoe?`<span class="wide-i"> · ${esc(d.run.shoe.name)}</span>`:''}</p>
+      <div style="margin-top:14px">${statusPill(d)}</div>
+      <div class="wide" style="margin-top:20px;padding-top:16px;border-top:1px solid var(--line)"><div class="lbl">Fuel · ${esc(f.title)}</div>${fuelHTML(f,3)}</div>
+      <div style="margin-top:12px"><a class="link" href="#day/${d.date}">Workout, fuel &amp; lift${CHEVB}</a></div>
+    </section>
+    <section class="sec narrow"><div class="lbl" style="margin-bottom:2px">Up next</div>${upNext(2)}</section>
+    <section class="soft card">
+      <div class="hd"><h2>This week</h2><span class="sub"><b style="color:var(--ink)">${num(O.current_week.actual_miles)}</b> of ${num(O.current_week.planned_miles)} mi</span></div>
+      ${weekBars()}
+      <div class="wide" style="margin-top:20px"><div class="lbl">Up next</div>${upNext(3)}</div>
+    </section>
+    <section class="card wide">${projected()}<div style="margin-top:22px">${road()}</div><div style="margin-top:22px">${keyStats()}</div></section>
+  </div>
+  <section class="card wide mt"><div class="hd"><h2 style="font-size:18px">Recent runs</h2><a class="link" href="#runs">See all</a></div><div style="overflow-x:auto;margin-top:6px">${runsTable(5)}</div></section>`}
+
+function vProgress(){
+  const W=O.weeks||[],max=Math.max(...W.map(w=>Math.max(w.planned_miles||0,w.actual_miles||0)),1);
+  const peak=W.slice(0,-1).reduce((a,w)=>(w.planned_miles>(a?a.planned_miles:0)?w:a),null);
+  const earned=(O.badges||[]).filter(b=>b.earned).length;
+  return`
+  <div class="sec" style="padding-top:8px"><h1 class="ptitle">Progress</h1></div>
+  <div class="grid2">
+    <section class="sec card">${projected()}</section>
+    <section class="sec card">${road()}<div style="margin-top:22px">${keyStats()}</div></section>
+  </div>
+  <section class="soft card mt">
+    <div class="hd"><h2>Weekly miles</h2>${peak?`<span class="lbl" style="font-weight:500">Peak ${num(peak.planned_miles)} mi · week ${peak.week}</span>`:''}</div>
+    <div class="wchart">${W.map(w=>`<div class="${w.is_current?'cur':''}"><div class="c" title="Week ${w.week}: ${num(w.actual_miles)} of ${num(w.planned_miles)} mi"><i style="height:${Math.round(w.planned_miles/max*120)}px"></i><i class="on" style="height:${Math.round(Math.min(w.actual_miles||0,max)/max*120)}px"></i></div><span>${w.week}</span></div>`).join('')}</div>
+    <div class="legend"><span><i style="background:var(--blue)"></i>Run</span><span><i style="background:var(--bar)"></i>Planned</span></div>
+  </section>
+  <section class="sec">
+    <details class="ms"><summary class="row"><span class="v">Milestones</span><span class="muted" style="font-size:14px">${earned} of ${(O.badges||[]).length} earned</span>${CHEV}</summary>
+      <div class="badges">${(O.badges||[]).map(b=>`<div class="badge${b.earned?'':' off'}"><b>${esc(b.name)}</b><span>${b.earned?md(b.earned):esc(b.desc)}</span></div>`).join('')}</div>
+    </details>
+  </section>`}
+
+function vRuns(){
+  const R=O.recovery||{},last=k=>{const a=R[k]||[];return a.length?a[a.length-1].v:null};
+  const flags=R.flags||[];
+  const ready=flags.length?esc(typeof flags[0]==='string'?flags[0]:(flags[0].text||flags[0].label||'Take it easy today')):'Ready to train';
+  return`
+  <div class="sec" style="padding-top:8px;display:flex;justify-content:space-between;align-items:baseline"><h1 class="ptitle">Runs</h1><span class="wk">${O.totals?O.totals.block_runs:''} this block</span></div>
+  <section class="soft card">
+    <div class="hd"><h2>Recovery</h2><span style="font-size:13px;font-weight:600;color:${flags.length?'var(--ink-2)':'var(--blue)'}">${ready}</span></div>
+    <div class="stats" style="margin-top:10px">
+      <div class="stat"><div class="s">Resting HR</div><div class="n">${last('resting_hr')??'–'} <small>bpm</small></div></div>
+      <div class="stat"><div class="s">HRV</div><div class="n">${last('hrv')??'–'} <small>ms</small></div></div>
+      <div class="stat"><div class="s">Sleep</div><div class="n">${last('sleep_hours')!=null?num(last('sleep_hours')):'–'} <small>hrs</small></div></div>
+    </div>
+  </section>
+  <section class="sec narrow"><div class="lbl" style="margin-bottom:2px">Recent</div>${
+    (O.recent_runs||[]).slice(0,12).map(r=>{const d=dayByRunId(r.id);return`<a class="run" href="${d?'#day/'+d.date:'#runs'}" style="text-decoration:none"><div class="dt"><span>${D(r.date).toLocaleDateString('en-US',{month:'short'})}</span><b>${D(r.date).getDate()}</b></div>
+      <div class="mid"><div class="t">${esc(runLabel(d&&d.run&&d.run.type,d&&d.run&&d.run.title))}</div><div class="m">${esc(r.pace)} /mi${r.hr?` · ${Math.round(r.hr)} bpm`:''} · ${esc(r.time)}</div></div>
+      <div class="mi">${mi1(r.miles)} <small>mi</small></div></a>`}).join('')}</section>
+  <section class="card wide mt"><div class="hd"><h2 style="font-size:18px">Recent runs</h2></div><div style="overflow-x:auto;margin-top:6px">${runsTable(15)}</div></section>`}
+
+function gTime(g){const d=new Date(g.date);return d.toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'})+' · '+d.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})}
+function vGators(){
+  if(!G||!G.team)return`<div class="sec"><h1 class="ptitle">Gators</h1><p class="sub" style="margin-top:8px">Scores are not available right now.</p></div>`;
+  const t=G.team,games=G.games||[],done=games.filter(g=>g.completed).reverse(),up=games.filter(g=>!g.completed);
+  const live=G.live_game,next=up[0],vs=g=>`${g.home||g.neutral?'vs':'at'} ${esc(g.opp_short||g.opponent)}`;
+  return`
+  <div class="sec" style="padding-top:8px"><h1 class="ptitle">Gators</h1><p class="sub" style="margin-top:4px">Men's basketball${t.rank?` · No. ${t.rank}`:''} · ${esc(t.record)}${t.standing?` · ${esc(t.standing)}`:''}</p></div>
+  <div class="grid2">
+  ${live?`<section class="soft card"><span class="live">Live</span><div class="big" style="font-size:24px;margin-top:6px">${vs(live)}</div><p class="sub" style="margin-top:4px">Florida ${live.fla_score??0} – ${live.opp_score??0} · ${esc(live.detail||'')}</p></section>`
+    :next?`<section class="soft card"><div class="lbl">Next game</div><div class="big" style="font-size:24px;margin-top:6px">${vs(next)}</div><p class="sub" style="margin-top:4px">${gTime(next)}${next.tv?` · ${esc(next.tv)}`:''}</p></section>`:''}
+  <section class="sec card"><div class="lbl" style="margin-bottom:2px">Recent results</div>${done.slice(0,5).map(g=>`<div class="res"><span class="wl ${g.result==='L'?'L':''}">${esc(g.result)}</span><span class="o">${esc(g.opp_short||g.opponent)}</span><span class="sc">${g.fla_score}–${g.opp_score}</span></div>`).join('')}</section>
+  </div>
+  ${up.length>1?`<section class="sec"><div class="lbl" style="margin-bottom:2px">Coming up</div>${up.slice(1,4).map(g=>`<div class="row"><span class="v">${vs(g)}</span><span class="muted">${new Date(g.date).toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'})}${g.tv?` · ${esc(g.tv.replace('SEC Network','SECN'))}`:''}</span></div>`).join('')}</section>`:''}`}
+
+function vDay(iso){
+  const d=O.days.find(x=>x.date===iso);
+  if(!d)return`<div class="sec"><a class="back" href="#day/${O.today}">${BACK}Back to today</a><p class="sub">No plan for that day.</p></div>`;
+  const r=d.run,f=fuel(d),lift=d.lift,core=d.core;
+  return`<div class="daywrap">
+  <div class="sec" style="padding-top:4px"><div class="hd" style="align-items:center"><a class="back" href="#day/${add(d.date,-1)}" aria-label="Previous day">${BACK}</a><span style="font-size:15px;font-weight:600;color:var(--ink-2)">${d.date===O.today?'Today · ':''}${dmd(d.date)}</span><a class="back" href="#day/${add(d.date,1)}" aria-label="Next day" style="transform:scaleX(-1)">${BACK}</a></div>
+    <h1 class="big" style="font-size:36px;margin-top:4px">${esc(dayTitle(d))}</h1>
+    ${d.note?`<p class="sub" style="margin-top:6px">${esc(d.note)}</p>`:''}
+    <div style="margin-top:14px">${statusPill(d)}</div></div>
+  ${r?`<section class="sec"><div class="lbl" style="margin-bottom:2px">Run</div>
+    ${(r.steps||[]).map(s=>`<div class="step"><div class="hd"><b style="font-weight:600">${esc(s.label)} · ${num(s.miles)} mi</b><span>${esc(s.pace)} /mi</span></div>${s.feel?`<p>${esc(s.feel)}</p>`:''}</div>`).join('')}
+    ${r.shoe?`<div class="row"><span class="muted">Shoe</span><span style="font-weight:600">${esc(r.shoe.name)}</span></div>`:''}</section>`:''}
+  ${d.cross?`<section class="sec"><div class="lbl">Cross-training</div><div class="row"><span class="v">${esc(d.cross.title)}</span></div><p class="sub" style="font-size:14px">${esc(d.cross.details||'')}</p></section>`:''}
+  <section class="soft"><div class="hd"><h2>Fuel</h2><span class="lbl" style="font-weight:500">${esc(f.title)}</span></div>${fuelHTML(f)}
+    <a class="row" href="#fuel" style="margin-top:12px;border-top:1px solid #e4e6ea;border-bottom:0;padding-bottom:0"><span class="v">Full fueling guide</span>${CHEV}</a></section>
+  ${lift?`<section class="sec"><div class="hd" style="margin-bottom:4px"><span class="lbl">Lift · ${esc(lift.focus)}${lift.home?' at home':''}</span>${d.actual&&d.actual.lift?'<span style="font-size:13px;font-weight:600;color:var(--blue)">Logged</span>':''}</div>
+    ${(lift.exercises||[]).map(x=>{const m=String(x).split(' — ');return`<div class="ex"><span>${esc(m[0].replace(/\s*\(.*?\)/g,''))}</span><span>${esc((m[1]||'').replace(/\s*\/\s*/g,' / '))}</span></div>`}).join('')}
+    ${lift.details?`<p class="muted" style="font-size:13px;margin-top:10px">${esc(lift.details.replace(/^At home · /,''))}</p>`:''}</section>`:''}
+  ${core?`<section class="sec"><div class="lbl" style="margin-bottom:4px">${esc(core.title)} · ${core.minutes} min</div>
+    ${(core.exercises||[]).map(x=>{const m=String(x).split(' — ');return`<div class="ex"><span>${esc(m[0].replace(/\s*\(.*?\)/g,'').replace(/ — or .*$/,''))}</span><span>${esc(m[1]||'')}</span></div>`}).join('')}</section>`:''}
+  </div>`}
+
+function vFuel(){
+  const w=store.get('wt_lb')||'';
+  return`<div class="sec" style="padding-top:4px"><a class="back" href="javascript:history.back()">${BACK}Back</a>
+    <h1 class="ptitle" style="margin-top:4px">Fueling guide</h1>
+    <label class="wt">Your weight in pounds, for exact grams: <input type="number" id="wt" inputmode="decimal" min="80" max="350" value="${esc(w)}" placeholder="e.g. 165"></label>
+    <div class="guide">
+      <section><h3>Daily carbs</h3><p>Easy and rest days about 3–5 g per kg${gr(3,5)}. Training days 5–7 g per kg${gr(5,7)}. Long-run and peak days 6–10 g per kg${gr(6,10)}.</p></section>
+      <section><h3>Long-run fuel</h3><p>First gel at 40–45 min, then every 40–45 min (30–60 g carbs per hour). Practice the exact gels you will use in Miami.</p></section>
+      <section><h3>Heat and hydration</h3><p>Drink to thirst. Add electrolytes on runs over 60–75 min. Weigh yourself before and after long runs to learn your sweat losses.</p></section>
+      <section><h3>Protein</h3><p>About 1.6–2.0 g per kg per day${gr(1.6,2)}, spread over 4–5 meals. 20–40 g after lifts and long runs.</p></section>
+      <section><h3>Carb load (Jan 29–30)</h3><p>About 8–10 g per kg per day${gr(8,10)} for the 2 days before the marathon. Low fiber, low fat, familiar foods.</p></section>
+      <section><h3>Race morning</h3><p>Breakfast 3 hours before (1–2 g carbs per kg), a small top-up 15 min before the start, then your gel plan.</p></section>
+    </div></div>`}
+
+/* ---------- router ---------- */
+function show(){
+  const h=(location.hash||'#today').slice(1),[v,arg]=h.split('/');
+  const tab={today:'today',progress:'progress',runs:'runs',gators:'gators',day:'day',fuel:'day'}[v]||'today';
+  document.querySelectorAll('.tab').forEach(t=>{if(t.dataset.v===tab)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+  const html=v==='progress'?vProgress():v==='runs'?vRuns():v==='gators'?vGators():v==='day'?vDay(arg||O.today):v==='fuel'?vFuel():vToday();
+  const upd=new Date(O.generated_at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  $('#app').innerHTML=html+`<footer class="foot">Updated ${esc(upd)} from Garmin Connect · Built by Daniel Karetsky · Photo: Antonio Cuellar on <a href="https://unsplash.com" rel="noopener">Unsplash</a></footer>`;
+  $('#wk').textContent=`Week ${O.countdown.week} of ${O.countdown.weeks_total}`;
+  const wt=$('#wt');if(wt)wt.addEventListener('change',()=>{store.set('wt_lb',wt.value);show()});
+  window.scrollTo({top:0});
+}
+
 async function main(){
   const [a,b]=await Promise.allSettled([fetch('dashboard.json',{cache:'no-store'}).then(r=>r.json()),fetch('gators.json',{cache:'no-store'}).then(r=>r.ok?r.json():null)]);
-  if(a.status!=='fulfilled')throw new Error('dashboard data missing');
+  if(a.status!=='fulfilled')throw new Error('training data is missing');
   O=roll(a.value);G=b.status==='fulfilled'?b.value:null;
-  $('#tabs').innerHTML=TABS.map(([id,ic,lab])=>`<button class="tab" role="tab" data-id="${id}">${ic} ${lab}</button>`).join('');
-  $$('.tab').forEach(t=>t.addEventListener('click',()=>{location.hash=t.dataset.id}));
-  if(O.demo)$('#hdr-sub').innerHTML+='<span class="demo">DEMO</span>';
-  $('#foot').innerHTML=`Updated ${new Date(O.generated_at).toLocaleString('en-US',{dateStyle:'medium',timeStyle:'short'})} · data from Garmin Connect`;
-  window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
-  show(location.hash.slice(1)||'home');setInterval(tick,1000);
-  // refresh data every 5 minutes if the app stays open
-  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=roll(n);show(location.hash.slice(1)||'home')}}catch(e){}},3e5);
-  // roll over at midnight / when the app is reopened the next day
-  const rolled=()=>{const t=etToday();if(O&&t>O.today){roll(O);show(location.hash.slice(1)||'home')}};setInterval(rolled,6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)rolled()});
+  window.addEventListener('hashchange',show);show();
+  setInterval(async()=>{try{const n=await (await fetch('dashboard.json',{cache:'no-store'})).json();if(n.generated_at!==O.generated_at){O=roll(n);show()}}catch(e){}},3e5);
+  const rolled=()=>{if(O&&etToday()>O.today){roll(O);show()}};setInterval(rolled,6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)rolled()});
 }
-main().catch(e=>{$('#app').innerHTML=`<div class="card">Couldn't load dashboard data: ${esc(e.message)}</div>`});
+main().catch(e=>{$('#app').innerHTML=`<p class="sec sub">Couldn't load the dashboard: ${esc(e.message)}</p>`});
 </script>
 </body>
 </html>
