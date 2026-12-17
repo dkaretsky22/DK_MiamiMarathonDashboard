@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T19:51-05:00",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T04:37-05:00",
+ "today": "2026-12-17",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,64 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 46,
-  "half_days": 31,
+  "race_days": 45,
+  "half_days": 30,
   "week": 5,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-16",
-  "week": 5,
-  "location": "Gainesville \u2192 New York",
-  "run": {
-   "type": "easy",
-   "miles": 4,
-   "title": "Easy 4 mi",
-   "details": "Conversational, 9:00\u20139:45/mi.",
-   "steps": [
-    {
-     "label": "Easy run",
-     "miles": 4,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    }
-   ],
-   "shoe": {
-    "key": "vomero",
-    "name": "Nike Vomero Plus",
-    "short": "Vomero+",
-    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-   }
-  },
-  "cross": null,
-  "lift": {
-   "focus": "Legs",
-   "home": true,
-   "exercises": [
-    "Bulgarian split squats (rear foot on couch) \u2014 3 \u00d7 10/leg",
-    "Single-leg Romanian deadlift (backpack) \u2014 3 \u00d7 10/leg",
-    "Step-ups onto a stair or chair \u2014 3 \u00d7 12/leg",
-    "Single-leg glute bridges \u2014 3 \u00d7 12/leg",
-    "Single-leg calf raises on a step \u2014 3 \u00d7 15\u201320",
-    "Wall sit \u2014 3 \u00d7 45 sec",
-    "Side plank \u2014 2 \u00d7 30 sec/side"
-   ],
-   "details": "At home \u00b7 Moved from Monday. 3 days before the long run \u2014 moderate, nothing to failure. Skip if still feeling off. \u00b7 ~40 min"
-  },
-  "core": null,
-  "note": "Run AM, lift PM.",
-  "actual": {
-   "run_miles": 4.0,
-   "runs": [
-    25416462407
-   ],
-   "lift": true,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-17",
   "week": 5,
   "location": "Gainesville \u2192 New York",
@@ -136,6 +84,40 @@
    ],
    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
   },
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-18",
+  "week": 5,
+  "location": "Gainesville \u2192 New York",
+  "run": null,
+  "cross": {
+   "type": "walk",
+   "minutes": 40,
+   "title": "Brisk walk 40 min",
+   "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
+  },
+  "lift": {
+   "focus": "Shoulders & Arms",
+   "home": true,
+   "exercises": [
+    "Pike push-ups \u2014 4 \u00d7 8\u201312",
+    "Backpack overhead press \u2014 3 \u00d7 12",
+    "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
+    "Backpack/band curls \u2014 4 \u00d7 12\u201315",
+    "Chair dips \u2014 3 \u00d7 12\u201315",
+    "Diamond push-ups \u2014 3 \u00d7 10\u201312"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": null,
   "note": "",
   "actual": {
    "run_miles": 0,
@@ -353,7 +335,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-18",
@@ -1953,7 +1935,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-18",
@@ -3986,11 +3968,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 19,
-  "runs_done": 19,
+  "runs_planned": 20,
+  "runs_done": 20,
   "pct": 100,
-  "miles_planned": 98,
-  "miles_done": 102.1
+  "miles_planned": 102,
+  "miles_done": 106.1
  },
  "totals": {
   "block_miles": 106.2,
@@ -4495,7 +4477,7 @@
     "fitness_seconds": 12864
    },
    {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "seconds": 13059,
     "fitness_seconds": 12839,
     "source": "Today"
@@ -4921,10 +4903,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-17",
-    "v": 45
-   },
-   {
     "date": "2026-11-18",
     "v": 48
    },
@@ -5039,13 +5017,13 @@
    {
     "date": "2026-12-16",
     "v": 39
+   },
+   {
+    "date": "2026-12-17",
+    "v": 48
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-17",
-    "v": 65
-   },
    {
     "date": "2026-11-18",
     "v": 47
@@ -5165,10 +5143,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-17",
-    "v": 6.47
-   },
-   {
     "date": "2026-11-18",
     "v": 7.77
    },
@@ -5286,10 +5260,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-17",
-    "v": 74
-   },
    {
     "date": "2026-11-18",
     "v": 42
@@ -6154,58 +6124,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-16",
-   "week": 5,
-   "location": "Gainesville \u2192 New York",
-   "run": {
-    "type": "easy",
-    "miles": 4,
-    "title": "Easy 4 mi",
-    "details": "Conversational, 9:00\u20139:45/mi.",
-    "steps": [
-     {
-      "label": "Easy run",
-      "miles": 4,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     }
-    ],
-    "shoe": {
-     "key": "vomero",
-     "name": "Nike Vomero Plus",
-     "short": "Vomero+",
-     "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-    }
-   },
-   "cross": null,
-   "lift": {
-    "focus": "Legs",
-    "home": true,
-    "exercises": [
-     "Bulgarian split squats (rear foot on couch) \u2014 3 \u00d7 10/leg",
-     "Single-leg Romanian deadlift (backpack) \u2014 3 \u00d7 10/leg",
-     "Step-ups onto a stair or chair \u2014 3 \u00d7 12/leg",
-     "Single-leg glute bridges \u2014 3 \u00d7 12/leg",
-     "Single-leg calf raises on a step \u2014 3 \u00d7 15\u201320",
-     "Wall sit \u2014 3 \u00d7 45 sec",
-     "Side plank \u2014 2 \u00d7 30 sec/side"
-    ],
-    "details": "At home \u00b7 Moved from Monday. 3 days before the long run \u2014 moderate, nothing to failure. Skip if still feeling off. \u00b7 ~40 min"
-   },
-   "core": null,
-   "note": "Run AM, lift PM.",
-   "actual": {
-    "run_miles": 4.0,
-    "runs": [
-     25416462407
-    ],
-    "lift": true,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-17",
    "week": 5,
    "location": "Gainesville \u2192 New York",
@@ -6265,7 +6183,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-18",
@@ -6516,6 +6434,52 @@
    },
    "core": null,
    "note": "If icy, run midday or swap with Thursday's easy run.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-23",
+   "week": 6,
+   "location": "New York",
+   "run": null,
+   "cross": {
+    "type": "walk",
+    "minutes": 40,
+    "title": "Brisk walk 40 min",
+    "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
+   },
+   "lift": {
+    "focus": "Shoulders & Arms",
+    "home": true,
+    "exercises": [
+     "Pike push-ups \u2014 4 \u00d7 8\u201312",
+     "Backpack overhead press \u2014 3 \u00d7 12",
+     "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
+     "Backpack/band curls \u2014 4 \u00d7 12\u201315",
+     "Chair dips \u2014 3 \u00d7 12\u201315",
+     "Diamond push-ups \u2014 3 \u00d7 10\u201312"
+    ],
+    "details": "At home \u00b7 ~40 min"
+   },
+   "core": {
+    "routine": "B",
+    "title": "Core B \u00b7 hips & lower abs",
+    "minutes": 12,
+    "home": true,
+    "exercises": [
+     "Lying reverse crunches \u2014 3 \u00d7 12",
+     "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+     "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+     "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+    ],
+    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+   },
+   "note": "",
    "actual": {
     "run_miles": 0,
     "runs": [],
