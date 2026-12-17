@@ -94,8 +94,11 @@ def main():
     ap.add_argument("--days", type=int, default=14)
     ap.add_argument("--only", help="send just this date (YYYY-MM-DD)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--check", help="show how intervals.icu parsed the workout on this date (YYYY-MM-DD)")
     a = ap.parse_args()
 
+    if a.check:
+        return check(a.check)
     plan = json.loads((ROOT / "plan" / "plan.json").read_text())
     today = datetime.now(ZoneInfo("America/New_York")).date()
     if a.only:
@@ -126,6 +129,27 @@ def main():
     if stale:
         r = s.put(f"{API}/events/bulk-delete", json=stale, timeout=60)
         print(f"cleared rest days: {r.status_code}")
+
+
+def check(day: str):
+    key = os.environ.get("INTERVALS_API_KEY")
+    if not key:
+        sys.exit("INTERVALS_API_KEY is not set")
+    import requests
+    r = requests.get(f"{API}/events", params={"oldest": day, "newest": day, "resolve": "true"}, auth=("API_KEY", key), timeout=60)
+    r.raise_for_status()
+    for e in r.json():
+        doc = e.get("workout_doc") or {}
+        print(f"{e.get('name')}  type={e.get('type')}  external_id={e.get('external_id')}")
+        for st in doc.get("steps", []):
+            pace = st.get("pace") or {}
+            print(f"  step: distance={st.get('distance')} m  duration={st.get('duration')} s  reps={st.get('reps')}  "
+                  f"pace={pace}  text={st.get('text')}")
+            for sub in st.get("steps", []) or []:
+                print(f"     sub: distance={sub.get('distance')}  duration={sub.get('duration')}  pace={sub.get('pace')}")
+        if not doc.get("steps"):
+            print("  no structured steps found")
+        print(f"  moving_time={e.get('moving_time')}  distance={e.get('distance')}")
 
 
 if __name__ == "__main__":

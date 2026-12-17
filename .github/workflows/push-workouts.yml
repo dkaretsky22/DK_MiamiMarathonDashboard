@@ -12,6 +12,10 @@ on:
         description: "Send just this date (YYYY-MM-DD). Leave blank for the next 14 days."
         required: false
         default: ""
+      check:
+        description: "Only show how intervals.icu parsed this date (YYYY-MM-DD). Sends nothing."
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -33,7 +37,9 @@ jobs:
         env:
           INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
         run: |
-          if [ -n "${{ github.event.inputs.only }}" ]; then
+          if [ -n "${{ github.event.inputs.check }}" ]; then
+            python sync/push_workouts.py --check "${{ github.event.inputs.check }}"
+          elif [ -n "${{ github.event.inputs.only }}" ]; then
             python sync/push_workouts.py --only "${{ github.event.inputs.only }}"
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -f .workouts-enabled ]; then
             python sync/push_workouts.py --days 14
