@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:54+00:00",
+ "updated": "2026-12-17T16:01+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "9-2",
@@ -1187,6 +1187,27 @@
  ],
  "news": [
   {
+   "headline": "Men's Power Rankings: Undefeated High Point joins the top 25",
+   "description": "Friday's tilt at LSU has real postseason implications for undefeated High Point.",
+   "published": "2026-12-17T14:42:15Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802179/mens-college-basketball-power-rankings-high-point",
+   "image": "https://a.espncdn.com/photo/2026/1217/r1761032_1296x729_16-9.jpg"
+  },
+  {
+   "headline": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
+   "description": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+   "published": "2026-12-17T10:32:53Z",
+   "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "image": "https://a.espncdn.com/photo/2026/1215/nba_draft_big_board_rankings_16x9_1296x729.png"
+  },
+  {
+   "headline": "No. 7 Florida Gators and the Grand Canyon Antelopes play in Jacksonville, Florida",
+   "description": "Grand Canyon Antelopes (10-1) vs. Florida Gators (9-2)",
+   "published": "2026-12-17T10:13:32Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401911353",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911353.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
    "description": "Illinois finally gets its due as the best team in America -- and in the bracket.",
    "published": "2026-12-15T14:42:52Z",
@@ -1248,27 +1269,6 @@
    "published": "2026-12-09T21:07:19Z",
    "url": "https://www.espn.com/espn/betting/story/_/id/50586090/ncaa-mens-college-basketball-odds-championship-conference",
    "image": "https://a.espncdn.com/photo/2026/1209/r1757813_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 5",
-   "description": "Houston, Illinois, Texas, Michigan State and Kansas lead the latest AP Top 25 men's basketball poll.",
-   "published": "2026-12-07T19:54:54Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50706341/ap-mens-top-25-poll-reaction-week-5",
-   "image": "https://a.espncdn.com/photo/2026/1207/r1756906_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Rueben Chinyelu notches another double-double as No. 3 Florida handles Vermont 87-47",
-   "description": "\u2014 Rueben Chinyelu notched his third consecutive double-double, scoring 14 points and grabbing 13 rebounds, and No. 3 Florida bounced back from a home loss to Duke with an 87-47 victory against overmatched Vermont on Sunday.",
-   "published": "2026-12-06T18:58:39Z",
-   "url": "http://www.espn.com/ncb/recap?gameId=401906776",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906776.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Vermont Catamounts vs. Florida Gators: Game Highlights",
-   "description": "Vermont Catamounts vs. Florida Gators: Game Highlights",
-   "published": "2026-12-06T18:58:21Z",
-   "url": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.jpg"
   }
  ],
  "boxscores": {
