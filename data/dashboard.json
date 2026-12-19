@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T21:44-05:00",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T03:41-05:00",
+ "today": "2026-12-19",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,46 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 44,
-  "half_days": 29,
+  "race_days": 43,
+  "half_days": 28,
   "week": 5,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-18",
-  "week": 5,
-  "location": "Gainesville \u2192 New York",
-  "run": null,
-  "cross": {
-   "type": "walk",
-   "minutes": 40,
-   "title": "Brisk walk 40 min",
-   "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
-  },
-  "lift": {
-   "focus": "Shoulders & Arms",
-   "home": true,
-   "exercises": [
-    "Pike push-ups \u2014 4 \u00d7 8\u201312",
-    "Backpack overhead press \u2014 3 \u00d7 12",
-    "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
-    "Backpack/band curls \u2014 4 \u00d7 12\u201315",
-    "Chair dips \u2014 3 \u00d7 12\u201315",
-    "Diamond push-ups \u2014 3 \u00d7 10\u201312"
-   ],
-   "details": "At home \u00b7 ~40 min"
-  },
-  "core": null,
-  "note": "",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
-   "cross": false
-  },
-  "status": "today"
- },
- "tomorrow_plan": {
   "date": "2026-12-19",
   "week": 5,
   "location": "Gainesville \u2192 New York",
@@ -100,6 +66,67 @@
    "lift": false,
    "cross": false
   },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-20",
+  "week": 5,
+  "location": "Gainesville \u2192 New York",
+  "run": {
+   "type": "recovery",
+   "miles": 3,
+   "title": "Recovery 3 mi",
+   "details": "Very easy, 9:45+/mi. Shake out the long run.",
+   "steps": [
+    {
+     "label": "Recovery run",
+     "miles": 3,
+     "pace": "9:45+",
+     "kind": "recovery",
+     "feel": "Very easy \u2014 slower than you think. RPE 2\u20133/10."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Chest, Tris & Shoulders",
+   "home": true,
+   "exercises": [
+    "Push-ups \u2014 4 \u00d7 max (stop 2 short)",
+    "Pike push-ups \u2014 3 \u00d7 10",
+    "Close-grip push-ups \u2014 3 \u00d7 12",
+    "Chair dips \u2014 3 \u00d7 15",
+    "Lateral raises (jugs or band) \u2014 3 \u00d7 15",
+    "Plank shoulder taps \u2014 3 \u00d7 20"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": {
+   "routine": "B",
+   "title": "Core B \u00b7 hips & lower abs",
+   "minutes": 12,
+   "home": true,
+   "exercises": [
+    "Lying reverse crunches \u2014 3 \u00d7 12",
+    "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+    "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+    "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+   ],
+   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+  },
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
   "status": "planned"
  },
  "current_week": {
@@ -112,7 +139,7 @@
   "actual_miles": 13.0,
   "long_planned": 11,
   "long_actual": 5.0,
-  "lifts": 2,
+  "lifts": 3,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -343,10 +370,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
-     "cross": false
+     "lift": true,
+     "cross": true
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-19",
@@ -383,7 +410,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-20",
@@ -515,7 +542,7 @@
    "actual_miles": 13.0,
    "long_planned": 11,
    "long_actual": 5.0,
-   "lifts": 2,
+   "lifts": 3,
    "is_current": true,
    "is_past": false
   },
@@ -1945,10 +1972,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-19",
@@ -1985,7 +2012,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-20",
@@ -4462,7 +4489,7 @@
     "fitness_seconds": 12864
    },
    {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "seconds": 13059,
     "fitness_seconds": 12839,
     "source": "Today"
@@ -4888,10 +4915,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-19",
-    "v": 46
-   },
-   {
     "date": "2026-11-20",
     "v": 54
    },
@@ -5006,13 +5029,13 @@
    {
     "date": "2026-12-18",
     "v": 45
+   },
+   {
+    "date": "2026-12-19",
+    "v": 48
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-19",
-    "v": 58
-   },
    {
     "date": "2026-11-20",
     "v": 43
@@ -5132,10 +5155,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-19",
-    "v": 8.85
-   },
-   {
     "date": "2026-11-20",
     "v": 4.87
    },
@@ -5253,10 +5272,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-19",
-    "v": 75
-   },
    {
     "date": "2026-11-20",
     "v": 36
@@ -6121,40 +6136,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-18",
-   "week": 5,
-   "location": "Gainesville \u2192 New York",
-   "run": null,
-   "cross": {
-    "type": "walk",
-    "minutes": 40,
-    "title": "Brisk walk 40 min",
-    "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
-   },
-   "lift": {
-    "focus": "Shoulders & Arms",
-    "home": true,
-    "exercises": [
-     "Pike push-ups \u2014 4 \u00d7 8\u201312",
-     "Backpack overhead press \u2014 3 \u00d7 12",
-     "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
-     "Backpack/band curls \u2014 4 \u00d7 12\u201315",
-     "Chair dips \u2014 3 \u00d7 12\u201315",
-     "Diamond push-ups \u2014 3 \u00d7 10\u201312"
-    ],
-    "details": "At home \u00b7 ~40 min"
-   },
-   "core": null,
-   "note": "",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
-    "cross": false
-   },
-   "status": "today"
-  },
-  {
    "date": "2026-12-19",
    "week": 5,
    "location": "Gainesville \u2192 New York",
@@ -6189,7 +6170,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-20",
@@ -6465,6 +6446,23 @@
    },
    "core": null,
    "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-25",
+   "week": 6,
+   "location": "New York",
+   "run": null,
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "Christmas \u2014 rest (optional easy bike).",
    "actual": {
     "run_miles": 0,
     "runs": [],

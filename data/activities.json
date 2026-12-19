@@ -5618,5 +5618,43 @@
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "running",
   "vO2MaxValue": 55.0
+ },
+ {
+  "activityId": 25439522596,
+  "activityName": "Strength",
+  "activityTrainingLoad": 3.7890777587890625,
+  "aerobicTrainingEffect": 0.30000001192092896,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 96.0,
+  "calories": 94.0,
+  "duration": 1237.4859619140625,
+  "elapsedDuration": 1237.4859619140625,
+  "lapCount": 1,
+  "maxHR": 124.0,
+  "movingDuration": 1224.822998046875,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-18 22:47:01",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
+ },
+ {
+  "activityId": 25439584463,
+  "activityName": "Cardio",
+  "activityTrainingLoad": 7.5034332275390625,
+  "aerobicTrainingEffect": 0.6000000238418579,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 111.0,
+  "averageSpeed": 0.0,
+  "calories": 129.0,
+  "distance": 0.0,
+  "duration": 1224.3699951171875,
+  "elapsedDuration": 1409.6590576171875,
+  "lapCount": 1,
+  "maxHR": 133.0,
+  "movingDuration": 0.0,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-18 23:08:49",
+  "trainingEffectLabel": "RECOVERY",
+  "type": "indoor_cardio"
  }
 ]
