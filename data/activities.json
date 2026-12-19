@@ -5656,5 +5656,30 @@
   "startTimeLocal": "2026-12-18 23:08:49",
   "trainingEffectLabel": "RECOVERY",
   "type": "indoor_cardio"
+ },
+ {
+  "activityId": 25446935003,
+  "activityName": "Rye Brook - Long run 11 mi",
+  "activityTrainingLoad": 175.1397705078125,
+  "aerobicTrainingEffect": 4.099999904632568,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 154.0,
+  "averageRunningCadenceInStepsPerMinute": 170.171875,
+  "averageSpeed": 2.947999954223633,
+  "avgStrideLength": 103.66999511718751,
+  "calories": 1258.0,
+  "distance": 17726.029296875,
+  "duration": 6012.02978515625,
+  "elapsedDuration": 6385.3232421875,
+  "elevationGain": 191.1162281036377,
+  "lapCount": 12,
+  "maxHR": 179.0,
+  "maxSpeed": 4.017000198364258,
+  "movingDuration": 6007.288970947266,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-19 12:42:53",
+  "trainingEffectLabel": "TEMPO",
+  "type": "running",
+  "vO2MaxValue": 56.0
  }
 ]

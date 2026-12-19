@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:55-05:00",
+ "generated_at": "2026-12-19T17:00-05:00",
  "today": "2026-12-19",
  "goal": {
   "race": "Miami Marathon",
@@ -61,12 +61,14 @@
   "core": null,
   "note": "Cutback week.",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
+   "run_miles": 11.01,
+   "runs": [
+    25446935003
+   ],
    "lift": false,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-20",
@@ -136,9 +138,9 @@
   "start": "2026-12-14",
   "end": "2026-12-20",
   "planned_miles": 27.0,
-  "actual_miles": 13.0,
+  "actual_miles": 24.0,
   "long_planned": 11,
-  "long_actual": 5.0,
+  "long_actual": 11.0,
   "lifts": 3,
   "is_current": true,
   "is_past": false,
@@ -405,12 +407,14 @@
     "core": null,
     "note": "Cutback week.",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
+     "run_miles": 11.01,
+     "runs": [
+      25446935003
+     ],
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-20",
@@ -539,9 +543,9 @@
    "start": "2026-12-14",
    "end": "2026-12-20",
    "planned_miles": 27.0,
-   "actual_miles": 13.0,
+   "actual_miles": 24.0,
    "long_planned": 11,
-   "long_actual": 5.0,
+   "long_actual": 11.0,
    "lifts": 3,
    "is_current": true,
    "is_past": false
@@ -2007,12 +2011,14 @@
    "core": null,
    "note": "Cutback week.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 11.01,
+    "runs": [
+     25446935003
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-20",
@@ -3981,8 +3987,8 @@
   "miles_done": 110.2
  },
  "totals": {
-  "block_miles": 110.2,
-  "block_runs": 23,
+  "block_miles": 121.2,
+  "block_runs": 24,
   "longest": 13.1
  },
  "prediction": {
@@ -4491,8 +4497,8 @@
    {
     "date": "2026-12-19",
     "seconds": 13059,
-    "fitness_seconds": 12839,
-    "source": "Today"
+    "source": "VO2max trend",
+    "fitness_seconds": 12839
    }
   ],
   "goal_seconds": 13500
@@ -4910,6 +4916,13 @@
    "pace": "9:13",
    "hr": 137.0,
    "ef_avg": 1.233
+  },
+  {
+   "date": "2026-12-19",
+   "ef": 1.149,
+   "pace": "9:06",
+   "hr": 154.0,
+   "ef_avg": 1.195
   }
  ],
  "recovery": {
@@ -5273,6 +5286,10 @@
    {
     "date": "2026-12-18",
     "v": 9.08
+   },
+   {
+    "date": "2026-12-19",
+    "v": 8.75
    }
   ],
   "sleep_score": [
@@ -5391,6 +5408,10 @@
    {
     "date": "2026-12-18",
     "v": 86
+   },
+   {
+    "date": "2026-12-19",
+    "v": 81
    }
   ],
   "flags": [
@@ -5398,6 +5419,22 @@
   ]
  },
  "recent_runs": [
+  {
+   "id": 25446935003,
+   "date": "2026-12-19",
+   "name": "Rye Brook - Long run 11 mi",
+   "type": "running",
+   "miles": 11.01,
+   "time": "1:40:12",
+   "pace": "9:06",
+   "pace_s": 546,
+   "hr": 154.0,
+   "max_hr": 179.0,
+   "elev_ft": 627,
+   "cadence": 170.171875,
+   "te": 4.099999904632568,
+   "label": "TEMPO"
+  },
   {
    "id": 25427364708,
    "date": "2026-12-17",
@@ -6021,27 +6058,11 @@
    "cadence": 169.875,
    "te": 4.5,
    "label": "LACTATE_THRESHOLD"
-  },
-  {
-   "id": 24724998968,
-   "date": "2026-10-14",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 3.03,
-   "time": "24:53",
-   "pace": "8:12",
-   "pace_s": 492,
-   "hr": 173.0,
-   "max_hr": 195.0,
-   "elev_ft": 5,
-   "cadence": 170.71875,
-   "te": 3.4000000953674316,
-   "label": "TEMPO"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 21,
+ "streak": 22,
  "prs": [
   {
    "label": "Longest run",
@@ -6171,12 +6192,14 @@
    "core": null,
    "note": "Cutback week.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 11.01,
+    "runs": [
+     25446935003
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-20",
@@ -6479,24 +6502,24 @@
   }
  ],
  "road": {
-  "miles": 110.2,
+  "miles": 121.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25427364708,
-  "date": "2026-12-17",
-  "name": "Rye Brook - Easy 4 mi",
+  "id": 25446935003,
+  "date": "2026-12-19",
+  "name": "Rye Brook - Long run 11 mi",
   "type": "running",
-  "miles": 4.01,
-  "time": "36:56",
-  "pace": "9:13",
-  "pace_s": 553,
-  "hr": 137.0,
-  "max_hr": 165.0,
-  "elev_ft": 225,
-  "cadence": 167.609375,
-  "te": 2.5999999046325684,
-  "label": "AEROBIC_BASE"
+  "miles": 11.01,
+  "time": "1:40:12",
+  "pace": "9:06",
+  "pace_s": 546,
+  "hr": 154.0,
+  "max_hr": 179.0,
+  "elev_ft": 627,
+  "cadence": 170.171875,
+  "te": 4.099999904632568,
+  "label": "TEMPO"
  },
  "sync_warnings": [],
  "demo": false
