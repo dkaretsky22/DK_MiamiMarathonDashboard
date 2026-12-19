@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:44-05:00",
+ "generated_at": "2026-12-19T13:55-05:00",
  "today": "2026-12-19",
  "goal": {
   "race": "Miami Marathon",
@@ -5151,6 +5151,10 @@
    {
     "date": "2026-12-18",
     "v": 57
+   },
+   {
+    "date": "2026-12-19",
+    "v": 45
    }
   ],
   "sleep_hours": [
@@ -5389,7 +5393,9 @@
     "v": 86
    }
   ],
-  "flags": []
+  "flags": [
+   "HRV is well below normal \u2014 prioritize sleep and keep runs easy."
+  ]
  },
  "recent_runs": [
   {
