@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:44+00:00",
+ "updated": "2026-12-20T16:13+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "10-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Condon leads No. 7 Florida against Florida A&M after 22-point performance",
+   "description": "Florida A&M Rattlers (0-12) at Florida Gators (10-2)",
+   "published": "2026-12-20T10:07:52Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401906777",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906777.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "Alex Condon makes SEC history as No. 7 Florida beats scrappy Grand Canyon 92-88",
    "description": "\u2014 Alex Condon made history with 22 points, 10 rebounds and four assists, Rueben Chinyelu notched another double-double and No. 7 Florida beat scrappy Grand Canyon 92-88 on Friday night.",
    "published": "2026-12-19T01:45:33Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-12T20:02:33Z",
    "url": "http://www.espn.com/ncb/recap?gameId=401920313",
    "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401920313.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "Ranking the AP top 12 by their likelihood to win the national championship",
-   "description": "Historically, the national champion is found among the sixth AP poll's top 12 teams. Who could it be this season?",
-   "published": "2026-12-11T13:34:30Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753651_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
