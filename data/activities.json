@@ -5724,5 +5724,30 @@
   "trainingEffectLabel": "RECOVERY",
   "type": "running",
   "vO2MaxValue": 56.0
+ },
+ {
+  "activityId": 25465270472,
+  "activityName": "Rye Brook - Easy 5 mi",
+  "activityTrainingLoad": 85.01556396484375,
+  "aerobicTrainingEffect": 3.0999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 150.0,
+  "averageRunningCadenceInStepsPerMinute": 168.203125,
+  "averageSpeed": 2.986999988555908,
+  "avgStrideLength": 106.05000000000001,
+  "calories": 560.0,
+  "distance": 8053.240234375,
+  "duration": 2696.35693359375,
+  "elapsedDuration": 3131.575927734375,
+  "elevationGain": 67.66148376464844,
+  "lapCount": 6,
+  "maxHR": 165.0,
+  "maxSpeed": 3.697999954223633,
+  "movingDuration": 2689.2859497070312,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-21 12:07:17",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "running",
+  "vO2MaxValue": 56.0
  }
 ]
