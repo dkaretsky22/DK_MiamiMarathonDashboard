@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T20:49-05:00",
- "today": "2026-12-21",
+ "generated_at": "2026-12-22T03:02-05:00",
+ "today": "2026-12-22",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,75 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 41,
-  "half_days": 26,
+  "race_days": 40,
+  "half_days": 25,
   "week": 6,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-21",
-  "week": 6,
-  "location": "New York",
-  "run": {
-   "type": "easy",
-   "miles": 5,
-   "title": "Easy 5 mi",
-   "details": "Conversational, 9:00\u20139:45/mi.",
-   "steps": [
-    {
-     "label": "Easy run",
-     "miles": 5,
-     "pace": "9:00\u20139:45",
-     "kind": "easy",
-     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-    }
-   ],
-   "shoe": {
-    "key": "vomero",
-    "name": "Nike Vomero Plus",
-    "short": "Vomero+",
-    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-   }
-  },
-  "cross": null,
-  "lift": {
-   "focus": "Chest & Back",
-   "home": true,
-   "exercises": [
-    "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
-    "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
-    "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
-    "Backpack bent-over rows \u2014 4 \u00d7 12",
-    "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
-    "Plank \u2014 3 \u00d7 45 sec"
-   ],
-   "details": "At home \u00b7 ~40 min"
-  },
-  "core": {
-   "routine": "A",
-   "title": "Core A \u00b7 anti-rotation",
-   "minutes": 12,
-   "home": true,
-   "exercises": [
-    "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
-    "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
-    "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
-    "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
-   ],
-   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-  },
-  "note": "",
-  "actual": {
-   "run_miles": 5.0,
-   "runs": [
-    25465270472
-   ],
-   "lift": true,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-22",
   "week": 6,
   "location": "New York",
@@ -150,6 +87,52 @@
   },
   "core": null,
   "note": "If icy, run midday or swap with Thursday's easy run.",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-23",
+  "week": 6,
+  "location": "New York",
+  "run": null,
+  "cross": {
+   "type": "walk",
+   "minutes": 40,
+   "title": "Brisk walk 40 min",
+   "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
+  },
+  "lift": {
+   "focus": "Shoulders & Arms",
+   "home": true,
+   "exercises": [
+    "Pike push-ups \u2014 4 \u00d7 8\u201312",
+    "Backpack overhead press \u2014 3 \u00d7 12",
+    "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
+    "Backpack/band curls \u2014 4 \u00d7 12\u201315",
+    "Chair dips \u2014 3 \u00d7 12\u201315",
+    "Diamond push-ups \u2014 3 \u00d7 10\u201312"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": {
+   "routine": "B",
+   "title": "Core B \u00b7 hips & lower abs",
+   "minutes": 12,
+   "home": true,
+   "exercises": [
+    "Lying reverse crunches \u2014 3 \u00d7 12",
+    "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+    "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+    "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+   ],
+   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+  },
+  "note": "",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -297,7 +280,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-23",
@@ -2241,7 +2224,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-23",
@@ -4017,11 +4000,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 23,
-  "runs_done": 23,
+  "runs_planned": 24,
+  "runs_done": 24,
   "pct": 100,
-  "miles_planned": 120,
-  "miles_done": 124.2
+  "miles_planned": 125,
+  "miles_done": 129.2
  },
  "totals": {
   "block_miles": 129.2,
@@ -4548,6 +4531,12 @@
     "seconds": 13059,
     "source": "VO2max trend",
     "fitness_seconds": 12839
+   },
+   {
+    "date": "2026-12-22",
+    "seconds": 13059,
+    "fitness_seconds": 12839,
+    "source": "Today"
    }
   ],
   "goal_seconds": 13500
@@ -4991,10 +4980,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-22",
-    "v": 45
-   },
-   {
     "date": "2026-11-23",
     "v": 44
    },
@@ -5109,13 +5094,13 @@
    {
     "date": "2026-12-21",
     "v": 43
+   },
+   {
+    "date": "2026-12-22",
+    "v": 48
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-22",
-    "v": 65
-   },
    {
     "date": "2026-11-23",
     "v": 60
@@ -5235,10 +5220,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-22",
-    "v": 5.28
-   },
-   {
     "date": "2026-11-23",
     "v": 9.02
    },
@@ -5356,10 +5337,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-22",
-    "v": 66
-   },
    {
     "date": "2026-11-23",
     "v": 77
@@ -6224,69 +6201,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-21",
-   "week": 6,
-   "location": "New York",
-   "run": {
-    "type": "easy",
-    "miles": 5,
-    "title": "Easy 5 mi",
-    "details": "Conversational, 9:00\u20139:45/mi.",
-    "steps": [
-     {
-      "label": "Easy run",
-      "miles": 5,
-      "pace": "9:00\u20139:45",
-      "kind": "easy",
-      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
-     }
-    ],
-    "shoe": {
-     "key": "vomero",
-     "name": "Nike Vomero Plus",
-     "short": "Vomero+",
-     "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
-    }
-   },
-   "cross": null,
-   "lift": {
-    "focus": "Chest & Back",
-    "home": true,
-    "exercises": [
-     "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
-     "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
-     "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
-     "Backpack bent-over rows \u2014 4 \u00d7 12",
-     "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
-     "Plank \u2014 3 \u00d7 45 sec"
-    ],
-    "details": "At home \u00b7 ~40 min"
-   },
-   "core": {
-    "routine": "A",
-    "title": "Core A \u00b7 anti-rotation",
-    "minutes": 12,
-    "home": true,
-    "exercises": [
-     "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
-     "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
-     "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
-     "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
-    ],
-    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-   },
-   "note": "",
-   "actual": {
-    "run_miles": 5.0,
-    "runs": [
-     25465270472
-    ],
-    "lift": true,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-22",
    "week": 6,
    "location": "New York",
@@ -6348,7 +6262,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-23",
@@ -6536,6 +6450,67 @@
      "Chair dips \u2014 3 \u00d7 15",
      "Lateral raises (jugs or band) \u2014 3 \u00d7 15",
      "Plank shoulder taps \u2014 3 \u00d7 20"
+    ],
+    "details": "At home \u00b7 ~40 min"
+   },
+   "core": {
+    "routine": "A",
+    "title": "Core A \u00b7 anti-rotation",
+    "minutes": 12,
+    "home": true,
+    "exercises": [
+     "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+     "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+     "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+     "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+    ],
+    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+   },
+   "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-28",
+   "week": 7,
+   "location": "New York",
+   "run": {
+    "type": "easy",
+    "miles": 4,
+    "title": "Easy 4 mi",
+    "details": "Conversational, 9:00\u20139:45/mi.",
+    "steps": [
+     {
+      "label": "Easy run",
+      "miles": 4,
+      "pace": "9:00\u20139:45",
+      "kind": "easy",
+      "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+     }
+    ],
+    "shoe": {
+     "key": "vomero",
+     "name": "Nike Vomero Plus",
+     "short": "Vomero+",
+     "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+    }
+   },
+   "cross": null,
+   "lift": {
+    "focus": "Chest & Back",
+    "home": true,
+    "exercises": [
+     "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
+     "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
+     "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
+     "Backpack bent-over rows \u2014 4 \u00d7 12",
+     "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
+     "Plank \u2014 3 \u00d7 45 sec"
     ],
     "details": "At home \u00b7 ~40 min"
    },
