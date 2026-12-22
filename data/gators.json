@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:02+00:00",
+ "updated": "2026-12-22T15:46+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "11-2",
@@ -1187,6 +1187,20 @@
  ],
  "news": [
   {
+   "headline": "Rueben Chinyelu keeps No. 8 Florida's repeat bid in perspective",
+   "description": "Chinyelu joins SEC Now to explain how Todd Golden's trust helps the Gators take charge on the court and why a repeat starts with treating every opponent the same.",
+   "published": "2026-12-22T09:24:23Z",
+   "url": "https://www.espn.com/video/clip/_/id/50856202/rueben-chinyelu-keeps-no-8-florida-repeat-bid-perspective",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_SEC_NCB_Interview_Chinleyu_Florida_261221/dm_261222_SEC_NCB_Interview_Chinleyu_Florida_261221.jpg"
+  },
+  {
+   "headline": "Todd Golden wants No. 8 Florida to define its own season",
+   "description": "Golden joins SEC Now to explain why the Gators need to sharpen their defense, build an identity of their own and set their sights beyond outside expectations as they chase a national title.",
+   "published": "2026-12-22T08:56:27Z",
+   "url": "https://www.espn.com/video/clip/_/id/50856086/todd-golden-wants-no-8-florida-define-own-season",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_SEC_NCB_Interview_Golden_Florida_261221/dm_261222_SEC_NCB_Interview_Golden_Florida_261221.jpg"
+  },
+  {
    "headline": "Florida A&M Rattlers vs. Florida Gators: Game Highlights",
    "description": "Florida A&M Rattlers vs. Florida Gators: Game Highlights",
    "published": "2026-12-22T01:59:41Z",
@@ -1255,20 +1269,6 @@
    "published": "2026-12-17T10:32:53Z",
    "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
    "image": "https://a.espncdn.com/photo/2026/1215/nba_draft_big_board_rankings_16x9_1296x729.png"
-  },
-  {
-   "headline": "No. 7 Florida Gators play the Grand Canyon Antelopes",
-   "description": "Grand Canyon Antelopes (10-1) vs. Florida Gators (9-2)",
-   "published": "2026-12-18T09:46:45Z",
-   "url": "http://www.espn.com/ncb/preview?gameId=401911353",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401911353.png?templateId=espn.applewatch.awayhome.1"
-  },
-  {
-   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
-   "description": "Illinois finally gets its due as the best team in America -- and in the bracket.",
-   "published": "2026-12-15T14:42:52Z",
-   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
-   "image": "https://a.espncdn.com/photo/2026/1215/r1760293_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
