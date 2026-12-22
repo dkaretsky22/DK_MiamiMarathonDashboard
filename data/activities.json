@@ -5749,5 +5749,23 @@
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "running",
   "vO2MaxValue": 56.0
+ },
+ {
+  "activityId": 25467601092,
+  "activityName": "Strength",
+  "activityTrainingLoad": 5.3763885498046875,
+  "aerobicTrainingEffect": 0.4000000059604645,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 90.0,
+  "calories": 300.0,
+  "duration": 4924.39208984375,
+  "elapsedDuration": 4924.39208984375,
+  "lapCount": 1,
+  "maxHR": 140.0,
+  "movingDuration": 4924.39208984375,
+  "parentType": 29,
+  "startTimeLocal": "2026-12-21 16:05:09",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "strength_training"
  }
 ]

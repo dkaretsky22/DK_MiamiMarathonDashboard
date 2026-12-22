@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:31-05:00",
+ "generated_at": "2026-12-21T20:49-05:00",
  "today": "2026-12-21",
  "goal": {
   "race": "Miami Marathon",
@@ -89,7 +89,7 @@
    "runs": [
     25465270472
    ],
-   "lift": false,
+   "lift": true,
    "cross": false
   },
   "status": "done"
@@ -168,7 +168,7 @@
   "actual_miles": 5.0,
   "long_planned": 16,
   "long_actual": 5.0,
-  "lifts": 0,
+  "lifts": 1,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -230,7 +230,7 @@
      "runs": [
       25465270472
      ],
-     "lift": false,
+     "lift": true,
      "cross": false
     },
     "status": "done"
@@ -593,7 +593,7 @@
    "actual_miles": 5.0,
    "long_planned": 16,
    "long_actual": 5.0,
-   "lifts": 0,
+   "lifts": 1,
    "is_current": true,
    "is_past": false
   },
@@ -2174,7 +2174,7 @@
     "runs": [
      25465270472
     ],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "done"
@@ -6281,7 +6281,7 @@
     "runs": [
      25465270472
     ],
-    "lift": false,
+    "lift": true,
     "cross": false
    },
    "status": "done"
