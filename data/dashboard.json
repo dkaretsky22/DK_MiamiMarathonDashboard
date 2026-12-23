@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:46-05:00",
+ "generated_at": "2026-12-22T23:47-05:00",
  "today": "2026-12-22",
  "goal": {
   "race": "Miami Marathon",
@@ -88,12 +88,14 @@
   "core": null,
   "note": "If icy, run midday or swap with Thursday's easy run.",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
+   "run_miles": 7.0,
+   "runs": [
+    25479433665
+   ],
    "lift": false,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-23",
@@ -148,9 +150,9 @@
   "start": "2026-12-21",
   "end": "2026-12-27",
   "planned_miles": 36.0,
-  "actual_miles": 5.0,
+  "actual_miles": 12.0,
   "long_planned": 16,
-  "long_actual": 5.0,
+  "long_actual": 7.0,
   "lifts": 1,
   "is_current": true,
   "is_past": false,
@@ -275,12 +277,14 @@
     "core": null,
     "note": "If icy, run midday or swap with Thursday's easy run.",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
+     "run_miles": 7.0,
+     "runs": [
+      25479433665
+     ],
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-23",
@@ -573,9 +577,9 @@
    "start": "2026-12-21",
    "end": "2026-12-27",
    "planned_miles": 36.0,
-   "actual_miles": 5.0,
+   "actual_miles": 12.0,
    "long_planned": 16,
-   "long_actual": 5.0,
+   "long_actual": 7.0,
    "lifts": 1,
    "is_current": true,
    "is_past": false
@@ -2219,12 +2223,14 @@
    "core": null,
    "note": "If icy, run midday or swap with Thursday's easy run.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 7.0,
+    "runs": [
+     25479433665
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-23",
@@ -4007,8 +4013,8 @@
   "miles_done": 129.2
  },
  "totals": {
-  "block_miles": 129.2,
-  "block_runs": 26,
+  "block_miles": 136.2,
+  "block_runs": 27,
   "longest": 13.1
  },
  "prediction": {
@@ -5216,6 +5222,10 @@
    {
     "date": "2026-12-21",
     "v": 56
+   },
+   {
+    "date": "2026-12-22",
+    "v": 53
    }
   ],
   "sleep_hours": [
@@ -5334,6 +5344,10 @@
    {
     "date": "2026-12-21",
     "v": 7.31
+   },
+   {
+    "date": "2026-12-22",
+    "v": 7.18
    }
   ],
   "sleep_score": [
@@ -5452,11 +5466,31 @@
    {
     "date": "2026-12-21",
     "v": 77
+   },
+   {
+    "date": "2026-12-22",
+    "v": 85
    }
   ],
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25479433665,
+   "date": "2026-12-22",
+   "name": "Treadmill Running",
+   "type": "treadmill_running",
+   "miles": 7.0,
+   "time": "1:01:27",
+   "pace": "8:47",
+   "pace_s": 527,
+   "hr": 148.0,
+   "max_hr": 162.0,
+   "elev_ft": 0,
+   "cadence": 164.953125,
+   "te": 3.0999999046325684,
+   "label": "AEROBIC_BASE"
+  },
   {
    "id": 25465270472,
    "date": "2026-12-21",
@@ -6080,27 +6114,11 @@
    "cadence": 170.390625,
    "te": 2.200000047683716,
    "label": "RECOVERY"
-  },
-  {
-   "id": 24772782002,
-   "date": "2026-10-18",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 3.1,
-   "time": "26:38",
-   "pace": "8:35",
-   "pace_s": 515,
-   "hr": 146.0,
-   "max_hr": 187.0,
-   "elev_ft": 75,
-   "cadence": 168.3125,
-   "te": 3.0,
-   "label": "TEMPO"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 24,
+ "streak": 25,
  "prs": [
   {
    "label": "Longest run",
@@ -6257,12 +6275,14 @@
    "core": null,
    "note": "If icy, run midday or swap with Thursday's easy run.",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
+    "run_miles": 7.0,
+    "runs": [
+     25479433665
+    ],
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-23",
@@ -6538,22 +6558,22 @@
   }
  ],
  "road": {
-  "miles": 129.2,
+  "miles": 136.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25465270472,
-  "date": "2026-12-21",
-  "name": "Rye Brook - Easy 5 mi",
-  "type": "running",
-  "miles": 5.0,
-  "time": "44:56",
-  "pace": "8:59",
-  "pace_s": 539,
-  "hr": 150.0,
-  "max_hr": 165.0,
-  "elev_ft": 222,
-  "cadence": 168.203125,
+  "id": 25479433665,
+  "date": "2026-12-22",
+  "name": "Treadmill Running",
+  "type": "treadmill_running",
+  "miles": 7.0,
+  "time": "1:01:27",
+  "pace": "8:47",
+  "pace_s": 527,
+  "hr": 148.0,
+  "max_hr": 162.0,
+  "elev_ft": 0,
+  "cadence": 164.953125,
   "te": 3.0999999046325684,
   "label": "AEROBIC_BASE"
  },

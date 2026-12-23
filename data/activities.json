@@ -5767,5 +5767,28 @@
   "startTimeLocal": "2026-12-21 16:05:09",
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "strength_training"
+ },
+ {
+  "activityId": 25479433665,
+  "activityName": "Treadmill Running",
+  "activityTrainingLoad": 89.94087219238281,
+  "aerobicTrainingEffect": 3.0999999046325684,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 148.0,
+  "averageRunningCadenceInStepsPerMinute": 164.953125,
+  "averageSpeed": 3.055999994277954,
+  "avgStrideLength": 108.60000000000001,
+  "calories": 698.0,
+  "distance": 11265.41015625,
+  "duration": 3686.919921875,
+  "elapsedDuration": 3686.919921875,
+  "lapCount": 7,
+  "maxHR": 162.0,
+  "maxSpeed": 4.999000072479248,
+  "movingDuration": 3674.8999633789062,
+  "parentType": 1,
+  "startTimeLocal": "2026-12-22 21:07:47",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "treadmill_running"
  }
 ]
