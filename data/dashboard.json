@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T19:56-05:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T02:18-05:00",
+ "today": "2026-12-24",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,58 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 39,
-  "half_days": 24,
+  "race_days": 38,
+  "half_days": 23,
   "week": 6,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-23",
-  "week": 6,
-  "location": "New York",
-  "run": null,
-  "cross": {
-   "type": "walk",
-   "minutes": 40,
-   "title": "Brisk walk 40 min",
-   "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
-  },
-  "lift": {
-   "focus": "Shoulders & Arms",
-   "home": true,
-   "exercises": [
-    "Pike push-ups \u2014 4 \u00d7 8\u201312",
-    "Backpack overhead press \u2014 3 \u00d7 12",
-    "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
-    "Backpack/band curls \u2014 4 \u00d7 12\u201315",
-    "Chair dips \u2014 3 \u00d7 12\u201315",
-    "Diamond push-ups \u2014 3 \u00d7 10\u201312"
-   ],
-   "details": "At home \u00b7 ~40 min"
-  },
-  "core": {
-   "routine": "B",
-   "title": "Core B \u00b7 hips & lower abs",
-   "minutes": 12,
-   "home": true,
-   "exercises": [
-    "Lying reverse crunches \u2014 3 \u00d7 12",
-    "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
-    "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
-    "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
-   ],
-   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-  },
-  "note": "",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": true,
-   "cross": true
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-24",
   "week": 6,
   "location": "New York",
@@ -119,6 +73,23 @@
   },
   "core": null,
   "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-25",
+  "week": 6,
+  "location": "New York",
+  "run": null,
+  "cross": null,
+  "lift": null,
+  "core": null,
+  "note": "Christmas \u2014 rest (optional easy bike).",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -364,7 +335,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-25",
@@ -2310,7 +2281,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-25",
@@ -4523,7 +4494,7 @@
     "fitness_seconds": 12839
    },
    {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "seconds": 13059,
     "fitness_seconds": 12839,
     "source": "Today"
@@ -4970,10 +4941,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-24",
-    "v": 44
-   },
-   {
     "date": "2026-11-25",
     "v": 47
    },
@@ -5091,10 +5058,6 @@
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-24",
-    "v": 61
-   },
    {
     "date": "2026-11-25",
     "v": 45
@@ -5214,10 +5177,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-24",
-    "v": 9.08
-   },
-   {
     "date": "2026-11-25",
     "v": 6.35
    },
@@ -5335,10 +5294,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-24",
-    "v": 76
-   },
    {
     "date": "2026-11-25",
     "v": 73
@@ -6203,52 +6158,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-23",
-   "week": 6,
-   "location": "New York",
-   "run": null,
-   "cross": {
-    "type": "walk",
-    "minutes": 40,
-    "title": "Brisk walk 40 min",
-    "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
-   },
-   "lift": {
-    "focus": "Shoulders & Arms",
-    "home": true,
-    "exercises": [
-     "Pike push-ups \u2014 4 \u00d7 8\u201312",
-     "Backpack overhead press \u2014 3 \u00d7 12",
-     "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
-     "Backpack/band curls \u2014 4 \u00d7 12\u201315",
-     "Chair dips \u2014 3 \u00d7 12\u201315",
-     "Diamond push-ups \u2014 3 \u00d7 10\u201312"
-    ],
-    "details": "At home \u00b7 ~40 min"
-   },
-   "core": {
-    "routine": "B",
-    "title": "Core B \u00b7 hips & lower abs",
-    "minutes": 12,
-    "home": true,
-    "exercises": [
-     "Lying reverse crunches \u2014 3 \u00d7 12",
-     "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
-     "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
-     "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
-    ],
-    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
-   },
-   "note": "",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": true,
-    "cross": true
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-24",
    "week": 6,
    "location": "New York",
@@ -6296,7 +6205,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-25",
@@ -6532,6 +6441,52 @@
     "details": "At home \u00b7 Last heavy leg day \u2014 maintenance from here \u00b7 ~40 min"
    },
    "core": null,
+   "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2026-12-30",
+   "week": 7,
+   "location": "New York",
+   "run": null,
+   "cross": {
+    "type": "walk",
+    "minutes": 40,
+    "title": "Brisk walk 40 min",
+    "details": "Outdoor brisk walk (hills if you have them). Too icy? Stair climbing or an easy home cardio circuit."
+   },
+   "lift": {
+    "focus": "Shoulders & Arms",
+    "home": true,
+    "exercises": [
+     "Pike push-ups \u2014 4 \u00d7 8\u201312",
+     "Backpack overhead press \u2014 3 \u00d7 12",
+     "Lateral raises (water jugs or band) \u2014 3 \u00d7 15",
+     "Backpack/band curls \u2014 4 \u00d7 12\u201315",
+     "Chair dips \u2014 3 \u00d7 12\u201315",
+     "Diamond push-ups \u2014 3 \u00d7 10\u201312"
+    ],
+    "details": "At home \u00b7 ~40 min"
+   },
+   "core": {
+    "routine": "B",
+    "title": "Core B \u00b7 hips & lower abs",
+    "minutes": 12,
+    "home": true,
+    "exercises": [
+     "Lying reverse crunches \u2014 3 \u00d7 12",
+     "Copenhagen plank on the couch (knee on seat) \u2014 3 \u00d7 20 sec/side",
+     "Plank shoulder taps, hips still \u2014 3 \u00d7 20 total",
+     "Loaded-backpack suitcase carry (one hand) \u2014 3 \u00d7 40 sec/side"
+    ],
+    "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+   },
    "note": "",
    "actual": {
     "run_miles": 0,
