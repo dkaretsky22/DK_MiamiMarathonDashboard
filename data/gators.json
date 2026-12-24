@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:46+00:00",
+ "updated": "2026-12-24T14:56+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "11-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Men's Power Rankings: Kentucky returns, Illinois remains at the top",
+   "description": "The Wildcats are back in the Power Rankings after a pre-holiday break hot streak.",
+   "published": "2026-12-24T12:36:30Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky",
+   "image": "https://a.espncdn.com/photo/2026/1223/r1763662_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Rueben Chinyelu keeps No. 8 Florida's repeat bid in perspective",
    "description": "Chinyelu joins SEC Now to explain how Todd Golden's trust helps the Gators take charge on the court and why a repeat starts with treating every opponent the same.",
    "published": "2026-12-22T09:24:23Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-17T14:42:15Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802179/mens-college-basketball-power-rankings-high-point",
    "image": "https://a.espncdn.com/photo/2026/1217/r1761032_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
-   "description": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-   "published": "2026-12-17T10:32:53Z",
-   "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
-   "image": "https://a.espncdn.com/photo/2026/1215/nba_draft_big_board_rankings_16x9_1296x729.png"
   }
  ],
  "boxscores": {
@@ -3721,9 +3721,11 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
+       "type": "str",
        "name": "str",
-       "caption": "str",
-       "alt": "str",
+       "credit": "str",
        "height": "int",
        "width": "int",
        "url": "str"
@@ -3737,34 +3739,32 @@
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "teamId": "int",
-       "team": {
+       "leagueId": "int",
+       "league": {
         "id": "...",
         "description": "...",
         "abbreviation": "...",
-        "shortDisplayName": "...",
         "links": "..."
        }
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
-       "artwork": {
-        "href": "..."
-       },
        "self": {
         "href": "..."
        }
       },
-      "sportscenter": {
+      "app": {
+       "sportscenter": {
+        "href": "..."
+       }
+      },
+      "mobile": {
        "href": "str"
       },
       "web": {
-       "href": "str",
-       "self": {
-        "href": "...",
-        "dsi": "..."
-       }
+       "href": "str"
       }
      },
      "premium": "bool"
