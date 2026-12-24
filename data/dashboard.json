@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:46-05:00",
+ "generated_at": "2026-12-23T19:56-05:00",
  "today": "2026-12-23",
  "goal": {
   "race": "Miami Marathon",
@@ -72,10 +72,10 @@
   "actual": {
    "run_miles": 0,
    "runs": [],
-   "lift": false,
-   "cross": false
+   "lift": true,
+   "cross": true
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-24",
@@ -137,7 +137,7 @@
   "actual_miles": 12.0,
   "long_planned": 16,
   "long_actual": 7.0,
-  "lifts": 1,
+  "lifts": 2,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -311,10 +311,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
-     "cross": false
+     "lift": true,
+     "cross": true
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-24",
@@ -564,7 +564,7 @@
    "actual_miles": 12.0,
    "long_planned": 16,
    "long_actual": 7.0,
-   "lifts": 1,
+   "lifts": 2,
    "is_current": true,
    "is_past": false
   },
@@ -2257,10 +2257,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-24",
@@ -6243,10 +6243,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-24",

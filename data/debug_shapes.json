@@ -11,8 +11,8 @@
     "calendarDate": "str",
     "createTimeStamp": "str",
     "feedbackPhrase": "str",
-    "lastNight5MinHigh": "NoneType",
-    "lastNightAvg": "NoneType",
+    "lastNight5MinHigh": "int",
+    "lastNightAvg": "int",
     "status": "str",
     "weeklyAvg": "int"
    }
@@ -125,30 +125,21 @@
  },
  "sleep_hours": [
   {
+   "ageGroup": "str",
    "autoSleepEndTimestampGMT": "NoneType",
    "autoSleepStartTimestampGMT": "NoneType",
-   "awakeSleepSeconds": "NoneType",
-   "calendarDate": "NoneType",
-   "dailyNapDTOS": [
-    {
-     "calendarDate": "str",
-     "createTimestampGMT": "NoneType",
-     "deviceId": "int",
-     "napEndTimeOffset": "int",
-     "napEndTimestampGMT": "str",
-     "napFeedback": "str",
-     "napSource": "int",
-     "napStartTimeOffset": "int",
-     "napStartTimestampGMT": "str",
-     "napTimeSec": "int",
-     "updateTimestampGMT": "NoneType",
-     "userProfilePK": "int"
-    }
-   ],
-   "deepSleepSeconds": "NoneType",
+   "averageRespirationValue": "float",
+   "avgHeartRate": "float",
+   "avgSleepStress": "float",
+   "awakeCount": "int",
+   "awakeSleepSeconds": "int",
+   "calendarDate": "str",
+   "deepSleepSeconds": "int",
    "deviceRemCapable": "bool",
-   "id": "NoneType",
-   "lightSleepSeconds": "NoneType",
+   "highestRespirationValue": "float",
+   "id": "int",
+   "lightSleepSeconds": "int",
+   "lowestRespirationValue": "float",
    "napTimeSeconds": "int",
    "nextSleepNeed": {
     "actual": "int",
@@ -167,10 +158,11 @@
     "trainingFeedback": "str",
     "userProfilePk": "int"
    },
-   "remSleepSeconds": "NoneType",
+   "remSleepSeconds": "int",
    "retro": "bool",
-   "sleepEndTimestampGMT": "NoneType",
-   "sleepEndTimestampLocal": "NoneType",
+   "sleepEndTimestampGMT": "int",
+   "sleepEndTimestampLocal": "int",
+   "sleepFromDevice": "bool",
    "sleepNeed": {
     "actual": "int",
     "baseline": "int",
@@ -190,41 +182,86 @@
    },
    "sleepQualityTypePK": "NoneType",
    "sleepResultTypePK": "NoneType",
-   "sleepStartTimestampGMT": "NoneType",
-   "sleepStartTimestampLocal": "NoneType",
-   "sleepTimeSeconds": "NoneType",
-   "sleepWindowConfirmationType": "NoneType",
-   "sleepWindowConfirmed": "NoneType",
-   "unmeasurableSleepSeconds": "NoneType",
-   "userProfilePK": "NoneType"
+   "sleepScoreFeedback": "str",
+   "sleepScoreInsight": "str",
+   "sleepScorePersonalizedInsight": "str",
+   "sleepScores": {
+    "awakeCount": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "deepPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "lightPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "overall": {
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "remPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "restlessness": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "stress": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "totalDuration": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    }
+   },
+   "sleepStartTimestampGMT": "int",
+   "sleepStartTimestampLocal": "int",
+   "sleepTimeSeconds": "int",
+   "sleepVersion": "int",
+   "sleepWindowConfirmationType": "str",
+   "sleepWindowConfirmed": "bool",
+   "unmeasurableSleepSeconds": "int",
+   "userProfilePK": "int"
   }
  ],
  "sleep_score": [
   {
+   "ageGroup": "str",
    "autoSleepEndTimestampGMT": "NoneType",
    "autoSleepStartTimestampGMT": "NoneType",
-   "awakeSleepSeconds": "NoneType",
-   "calendarDate": "NoneType",
-   "dailyNapDTOS": [
-    {
-     "calendarDate": "str",
-     "createTimestampGMT": "NoneType",
-     "deviceId": "int",
-     "napEndTimeOffset": "int",
-     "napEndTimestampGMT": "str",
-     "napFeedback": "str",
-     "napSource": "int",
-     "napStartTimeOffset": "int",
-     "napStartTimestampGMT": "str",
-     "napTimeSec": "int",
-     "updateTimestampGMT": "NoneType",
-     "userProfilePK": "int"
-    }
-   ],
-   "deepSleepSeconds": "NoneType",
+   "averageRespirationValue": "float",
+   "avgHeartRate": "float",
+   "avgSleepStress": "float",
+   "awakeCount": "int",
+   "awakeSleepSeconds": "int",
+   "calendarDate": "str",
+   "deepSleepSeconds": "int",
    "deviceRemCapable": "bool",
-   "id": "NoneType",
-   "lightSleepSeconds": "NoneType",
+   "highestRespirationValue": "float",
+   "id": "int",
+   "lightSleepSeconds": "int",
+   "lowestRespirationValue": "float",
    "napTimeSeconds": "int",
    "nextSleepNeed": {
     "actual": "int",
@@ -243,10 +280,11 @@
     "trainingFeedback": "str",
     "userProfilePk": "int"
    },
-   "remSleepSeconds": "NoneType",
+   "remSleepSeconds": "int",
    "retro": "bool",
-   "sleepEndTimestampGMT": "NoneType",
-   "sleepEndTimestampLocal": "NoneType",
+   "sleepEndTimestampGMT": "int",
+   "sleepEndTimestampLocal": "int",
+   "sleepFromDevice": "bool",
    "sleepNeed": {
     "actual": "int",
     "baseline": "int",
@@ -266,13 +304,67 @@
    },
    "sleepQualityTypePK": "NoneType",
    "sleepResultTypePK": "NoneType",
-   "sleepStartTimestampGMT": "NoneType",
-   "sleepStartTimestampLocal": "NoneType",
-   "sleepTimeSeconds": "NoneType",
-   "sleepWindowConfirmationType": "NoneType",
-   "sleepWindowConfirmed": "NoneType",
-   "unmeasurableSleepSeconds": "NoneType",
-   "userProfilePK": "NoneType"
+   "sleepScoreFeedback": "str",
+   "sleepScoreInsight": "str",
+   "sleepScorePersonalizedInsight": "str",
+   "sleepScores": {
+    "awakeCount": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "deepPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "lightPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "overall": {
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "remPercentage": {
+     "idealEndInSeconds": "float",
+     "idealStartInSeconds": "float",
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str",
+     "value": "int"
+    },
+    "restlessness": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "stress": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    },
+    "totalDuration": {
+     "optimalEnd": "float",
+     "optimalStart": "float",
+     "qualifierKey": "str"
+    }
+   },
+   "sleepStartTimestampGMT": "int",
+   "sleepStartTimestampLocal": "int",
+   "sleepTimeSeconds": "int",
+   "sleepVersion": "int",
+   "sleepWindowConfirmationType": "str",
+   "sleepWindowConfirmed": "bool",
+   "unmeasurableSleepSeconds": "int",
+   "userProfilePK": "int"
   }
  ],
  "vo2max": [
