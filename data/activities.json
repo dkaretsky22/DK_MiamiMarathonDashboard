@@ -5896,5 +5896,30 @@
   "trainingEffectLabel": "AEROBIC_BASE",
   "type": "running",
   "vO2MaxValue": 56.0
+ },
+ {
+  "activityId": 25515173474,
+  "activityName": "Rye Brook - Long run 16 mi",
+  "activityTrainingLoad": 209.18365478515625,
+  "aerobicTrainingEffect": 4.400000095367432,
+  "anaerobicTrainingEffect": 0.0,
+  "averageHR": 150.0,
+  "averageRunningCadenceInStepsPerMinute": 172.28125,
+  "averageSpeed": 2.9590001106262207,
+  "avgStrideLength": 102.80999755859375,
+  "calories": 1787.0,
+  "distance": 25761.76953125,
+  "duration": 8707.6630859375,
+  "elapsedDuration": 8789.9609375,
+  "elevationGain": 303.1522407531738,
+  "lapCount": 17,
+  "maxHR": 172.0,
+  "maxSpeed": 3.621000051498413,
+  "movingDuration": 8701.610046386719,
+  "parentType": 17,
+  "startTimeLocal": "2026-12-26 13:31:46",
+  "trainingEffectLabel": "AEROBIC_BASE",
+  "type": "running",
+  "vO2MaxValue": 56.0
  }
 ]
