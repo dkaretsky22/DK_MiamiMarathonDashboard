@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T15:16-05:00",
- "today": "2026-12-25",
+ "generated_at": "2026-12-26T01:12-05:00",
+ "today": "2026-12-26",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,29 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 37,
-  "half_days": 22,
+  "race_days": 36,
+  "half_days": 21,
   "week": 6,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-25",
-  "week": 6,
-  "location": "New York",
-  "run": null,
-  "cross": null,
-  "lift": null,
-  "core": null,
-  "note": "Christmas \u2014 rest (optional easy bike).",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
-   "cross": false
-  },
-  "status": "today"
- },
- "tomorrow_plan": {
   "date": "2026-12-26",
   "week": 6,
   "location": "New York",
@@ -76,6 +59,67 @@
   "cross": null,
   "lift": null,
   "core": null,
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-27",
+  "week": 6,
+  "location": "New York",
+  "run": {
+   "type": "recovery",
+   "miles": 3,
+   "title": "Recovery 3 mi",
+   "details": "Very easy, 9:45+/mi. Shake out the long run.",
+   "steps": [
+    {
+     "label": "Recovery run",
+     "miles": 3,
+     "pace": "9:45+",
+     "kind": "recovery",
+     "feel": "Very easy \u2014 slower than you think. RPE 2\u20133/10."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Chest, Tris & Shoulders",
+   "home": true,
+   "exercises": [
+    "Push-ups \u2014 4 \u00d7 max (stop 2 short)",
+    "Pike push-ups \u2014 3 \u00d7 10",
+    "Close-grip push-ups \u2014 3 \u00d7 12",
+    "Chair dips \u2014 3 \u00d7 15",
+    "Lateral raises (jugs or band) \u2014 3 \u00d7 15",
+    "Plank shoulder taps \u2014 3 \u00d7 20"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": {
+   "routine": "A",
+   "title": "Core A \u00b7 anti-rotation",
+   "minutes": 12,
+   "home": true,
+   "exercises": [
+    "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+    "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+    "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+    "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+   ],
+   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+  },
   "note": "",
   "actual": {
    "run_miles": 0,
@@ -341,7 +385,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "today"
+    "status": "rest"
    },
    {
     "date": "2026-12-26",
@@ -378,7 +422,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2026-12-27",
@@ -2289,7 +2333,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "today"
+   "status": "rest"
   },
   {
    "date": "2026-12-26",
@@ -2326,7 +2370,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-27",
@@ -4491,7 +4535,7 @@
     "fitness_seconds": 12815
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "seconds": 13059,
     "fitness_seconds": 12839,
     "source": "Today"
@@ -4945,10 +4989,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-26",
-    "v": 49
-   },
-   {
     "date": "2026-11-27",
     "v": 45
    },
@@ -5066,10 +5106,6 @@
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-26",
-    "v": 56
-   },
    {
     "date": "2026-11-27",
     "v": 69
@@ -5189,10 +5225,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-26",
-    "v": 6.6
-   },
-   {
     "date": "2026-11-27",
     "v": 10.28
    },
@@ -5310,10 +5342,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-26",
-    "v": 45
-   },
    {
     "date": "2026-11-27",
     "v": 83
@@ -6178,23 +6206,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-25",
-   "week": 6,
-   "location": "New York",
-   "run": null,
-   "cross": null,
-   "lift": null,
-   "core": null,
-   "note": "Christmas \u2014 rest (optional easy bike).",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
-    "cross": false
-   },
-   "status": "today"
-  },
-  {
    "date": "2026-12-26",
    "week": 6,
    "location": "New York",
@@ -6229,7 +6240,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-27",
@@ -6508,6 +6519,23 @@
    },
    "core": null,
    "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2027-01-01",
+   "week": 7,
+   "location": "New York",
+   "run": null,
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "New Year's Day \u2014 rest before the long run.",
    "actual": {
     "run_miles": 0,
     "runs": [],

@@ -31,8 +31,7 @@
      "dynamicFeedbackEvent": {
       "bodyBatteryLevel": "...",
       "eventTimestampGmt": "...",
-      "feedbackLongType": "...",
-      "feedbackShortType": "..."
+      "feedbackLongType": "..."
      },
      "endOfDayDynamicFeedbackEvent": {
       "bodyBatteryLevel": "...",
