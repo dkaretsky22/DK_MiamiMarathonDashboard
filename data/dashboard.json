@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:04-05:00",
- "today": "2026-12-26",
+ "generated_at": "2026-12-27T02:43-05:00",
+ "today": "2026-12-27",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,51 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 36,
-  "half_days": 21,
+  "race_days": 35,
+  "half_days": 20,
   "week": 6,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2026-12-26",
-  "week": 6,
-  "location": "New York",
-  "run": {
-   "type": "long",
-   "miles": 16,
-   "title": "Long run 16 mi",
-   "details": "Easy, steady effort (9:00\u20139:30/mi). Practice fueling (gel every ~45 min once over 10 mi).",
-   "steps": [
-    {
-     "label": "Long run",
-     "miles": 16,
-     "pace": "9:00\u20139:30",
-     "kind": "long",
-     "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
-    }
-   ],
-   "shoe": {
-    "key": "vomero",
-    "name": "Nike Vomero Plus",
-    "short": "Vomero+",
-    "why": "Easy long run. Max cushion keeps your legs fresh and saves Megablast miles."
-   }
-  },
-  "cross": null,
-  "lift": null,
-  "core": null,
-  "note": "",
-  "actual": {
-   "run_miles": 16.01,
-   "runs": [
-    25515173474
-   ],
-   "lift": false,
-   "cross": false
-  },
-  "status": "done"
- },
- "tomorrow_plan": {
   "date": "2026-12-27",
   "week": 6,
   "location": "New York",
@@ -106,6 +67,67 @@
     "Chair dips \u2014 3 \u00d7 15",
     "Lateral raises (jugs or band) \u2014 3 \u00d7 15",
     "Plank shoulder taps \u2014 3 \u00d7 20"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": {
+   "routine": "A",
+   "title": "Core A \u00b7 anti-rotation",
+   "minutes": 12,
+   "home": true,
+   "exercises": [
+    "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+    "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+    "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+    "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+   ],
+   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+  },
+  "note": "",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2026-12-28",
+  "week": 7,
+  "location": "New York",
+  "run": {
+   "type": "easy",
+   "miles": 4,
+   "title": "Easy 4 mi",
+   "details": "Conversational, 9:00\u20139:45/mi.",
+   "steps": [
+    {
+     "label": "Easy run",
+     "miles": 4,
+     "pace": "9:00\u20139:45",
+     "kind": "easy",
+     "feel": "Conversational \u2014 you can speak in full sentences. RPE 3\u20134/10. Slow down for heat and hills."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Chest & Back",
+   "home": true,
+   "exercises": [
+    "Push-ups \u2014 4 \u00d7 max (stop 2 short of failure)",
+    "Feet-elevated push-ups \u2014 3 \u00d7 10\u201315",
+    "Table/inverted rows (under a sturdy table) \u2014 4 \u00d7 8\u201312",
+    "Backpack bent-over rows \u2014 4 \u00d7 12",
+    "Y-T-W raises lying face-down \u2014 3 \u00d7 8 each",
+    "Plank \u2014 3 \u00d7 45 sec"
    ],
    "details": "At home \u00b7 ~40 min"
   },
@@ -487,7 +509,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    }
   ]
  },
@@ -2437,7 +2459,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-28",
@@ -4002,11 +4024,11 @@
   }
  ],
  "compliance": {
-  "runs_planned": 26,
-  "runs_done": 26,
+  "runs_planned": 27,
+  "runs_done": 27,
   "pct": 100,
-  "miles_planned": 137,
-  "miles_done": 141.2
+  "miles_planned": 153,
+  "miles_done": 157.2
  },
  "totals": {
   "block_miles": 157.2,
@@ -4545,45 +4567,44 @@
     "seconds": 12905,
     "source": "VO2max trend",
     "fitness_seconds": 12815
+   },
+   {
+    "date": "2026-12-27",
+    "seconds": 12929,
+    "fitness_seconds": 12839,
+    "source": "Today"
    }
   ],
   "goal_seconds": 13500
  },
  "efficiency": [
   {
-   "date": "2026-07-29",
-   "ef": 1.142,
-   "pace": "9:43",
-   "hr": 145.0,
-   "ef_avg": 1.142
-  },
-  {
    "date": "2026-07-31",
    "ef": 1.094,
    "pace": "9:29",
    "hr": 155.0,
-   "ef_avg": 1.118
+   "ef_avg": 1.094
   },
   {
    "date": "2026-08-03",
    "ef": 1.093,
    "pace": "9:53",
    "hr": 149.0,
-   "ef_avg": 1.11
+   "ef_avg": 1.094
   },
   {
    "date": "2026-08-04",
    "ef": 1.114,
    "pace": "8:55",
    "hr": 162.0,
-   "ef_avg": 1.111
+   "ef_avg": 1.1
   },
   {
    "date": "2026-08-06",
    "ef": 1.039,
    "pace": "9:27",
    "hr": 164.0,
-   "ef_avg": 1.096
+   "ef_avg": 1.085
   },
   {
    "date": "2026-08-11",
@@ -5002,10 +5023,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-11-27",
-    "v": 45
-   },
-   {
     "date": "2026-11-28",
     "v": 44
    },
@@ -5120,13 +5137,13 @@
    {
     "date": "2026-12-26",
     "v": 45
+   },
+   {
+    "date": "2026-12-27",
+    "v": 49
    }
   ],
   "hrv": [
-   {
-    "date": "2026-11-27",
-    "v": 69
-   },
    {
     "date": "2026-11-28",
     "v": 70
@@ -5246,10 +5263,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-11-27",
-    "v": 10.28
-   },
-   {
     "date": "2026-11-28",
     "v": 9.27
    },
@@ -5367,10 +5380,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-11-27",
-    "v": 83
-   },
    {
     "date": "2026-11-28",
     "v": 86
@@ -6235,45 +6244,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2026-12-26",
-   "week": 6,
-   "location": "New York",
-   "run": {
-    "type": "long",
-    "miles": 16,
-    "title": "Long run 16 mi",
-    "details": "Easy, steady effort (9:00\u20139:30/mi). Practice fueling (gel every ~45 min once over 10 mi).",
-    "steps": [
-     {
-      "label": "Long run",
-      "miles": 16,
-      "pace": "9:00\u20139:30",
-      "kind": "long",
-      "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
-     }
-    ],
-    "shoe": {
-     "key": "vomero",
-     "name": "Nike Vomero Plus",
-     "short": "Vomero+",
-     "why": "Easy long run. Max cushion keeps your legs fresh and saves Megablast miles."
-    }
-   },
-   "cross": null,
-   "lift": null,
-   "core": null,
-   "note": "",
-   "actual": {
-    "run_miles": 16.01,
-    "runs": [
-     25515173474
-    ],
-    "lift": false,
-    "cross": false
-   },
-   "status": "done"
-  },
-  {
    "date": "2026-12-27",
    "week": 6,
    "location": "New York",
@@ -6332,7 +6302,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2026-12-28",
@@ -6567,6 +6537,50 @@
    "lift": null,
    "core": null,
    "note": "New Year's Day \u2014 rest before the long run.",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2027-01-02",
+   "week": 7,
+   "location": "New York",
+   "run": {
+    "type": "long",
+    "miles": 20,
+    "title": "Long run 20 mi",
+    "details": "Peak long run. Easy (9:00\u20139:30/mi); gel every 45 min; last 2 mi can drift toward 8:35.",
+    "steps": [
+     {
+      "label": "Easy miles",
+      "miles": 18,
+      "pace": "9:00\u20139:30",
+      "kind": "long",
+      "feel": "Relaxed and steady. Should feel like you could keep going at the end. RPE 4/10."
+     },
+     {
+      "label": "Strong finish",
+      "miles": 2,
+      "pace": "8:35\u20139:00",
+      "kind": "mp",
+      "feel": "Goal marathon pace: controlled, rhythmic, short phrases only. RPE 5\u20136/10."
+     }
+    ],
+    "shoe": {
+     "key": "megablast",
+     "name": "ASICS Megablast",
+     "short": "Megablast",
+     "why": "Race-shoe test: 20 mi in the shoe you'll race in, to make sure it feels good past mile 18."
+    }
+   },
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "Biggest run of the block.",
    "actual": {
     "run_miles": 0,
     "runs": [],

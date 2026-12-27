@@ -31,7 +31,8 @@
      "dynamicFeedbackEvent": {
       "bodyBatteryLevel": "...",
       "eventTimestampGmt": "...",
-      "feedbackLongType": "..."
+      "feedbackLongType": "...",
+      "feedbackShortType": "..."
      },
      "endOfDayDynamicFeedbackEvent": {
       "bodyBatteryLevel": "...",
@@ -55,7 +56,11 @@
      "minValue": "int",
      "restingValue": "int"
     },
-    "hydration": {},
+    "hydration": {
+     "consumedInFractionalMl": "float",
+     "goalInFractionalMl": "float",
+     "goalInMl": "int"
+    },
     "includesActivityData": "bool",
     "includesWellnessData": "bool",
     "intensityMinutes": {
