@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:56+00:00",
+ "updated": "2026-12-28T10:27+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "11-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Chinyelu and No. 8 Florida host LIU",
+   "description": "Long Island Sharks (2-12) at Florida Gators (11-2)",
+   "published": "2026-12-28T09:43:48Z",
+   "url": "http://www.espn.com/ncb/preview?gameId=401906778",
+   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906778.png?templateId=espn.applewatch.awayhome.1"
+  },
+  {
    "headline": "Men's Power Rankings: Kentucky returns, Illinois remains at the top",
    "description": "The Wildcats are back in the Power Rankings after a pre-holiday break hot streak.",
    "published": "2026-12-24T12:36:30Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-17T17:57:07Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
    "image": "https://a.espncdn.com/photo/2026/1216/r1760917_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Men's Power Rankings: Undefeated High Point joins the top 25",
-   "description": "Friday's tilt at LSU has real postseason implications for undefeated High Point.",
-   "published": "2026-12-17T14:42:15Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802179/mens-college-basketball-power-rankings-high-point",
-   "image": "https://a.espncdn.com/photo/2026/1217/r1761032_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
@@ -3721,13 +3721,8 @@
      "published": "str",
      "images": [
       {
-       "dataSourceIdentifier": "str",
-       "id": "int",
        "type": "str",
        "name": "str",
-       "credit": "str",
-       "height": "int",
-       "width": "int",
        "url": "str"
       }
      ],
@@ -3748,7 +3743,6 @@
        }
       }
      ],
-     "byline": "str",
      "links": {
       "api": {
        "self": {
