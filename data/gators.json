@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:44+00:00",
+ "updated": "2026-12-29T19:14+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "11-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "NCAA Bracketology: Predicting the 2027 men's March Madness field",
+   "description": "The Longhorns remain overlooked -- but could finally change that by handling the gauntlet that is the SEC.",
+   "published": "2026-12-29T13:12:31Z",
+   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1765025_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Chinyelu leads No. 8 Florida against LIU after 23-point showing",
    "description": "Long Island Sharks (2-12) at Florida Gators (11-2)",
    "published": "2026-12-29T09:46:37Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-19T01:42:31Z",
    "url": "https://www.espn.com/video/clip/_/id/50822498/game-highlights",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/d1d00f6c-692b-47e8-95c9-c34cc81c3710/d1d00f6c-692b-47e8-95c9-c34cc81c3710.jpg"
-  },
-  {
-   "headline": "What's at stake for teams and players in eligibility limbo?",
-   "description": "A new ruling in favor of the NCAA places teams with fifth-year players in the spotlight again.",
-   "published": "2026-12-17T17:57:07Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50802467/teams-most-stake-eligibility-limbo",
-   "image": "https://a.espncdn.com/photo/2026/1216/r1760917_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
@@ -3721,8 +3721,13 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
        "type": "str",
        "name": "str",
+       "credit": "str",
+       "height": "int",
+       "width": "int",
        "url": "str"
       }
      ],
@@ -3743,6 +3748,7 @@
        }
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
        "self": {
