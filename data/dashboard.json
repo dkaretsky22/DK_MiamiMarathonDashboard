@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:04-05:00",
+ "generated_at": "2026-12-28T22:37-05:00",
  "today": "2026-12-28",
  "goal": {
   "race": "Miami Marathon",
@@ -85,12 +85,14 @@
   },
   "note": "",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
+   "run_miles": 4.0,
+   "runs": [
+    25538544175
+   ],
+   "lift": true,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-29",
@@ -166,10 +168,10 @@
   "start": "2026-12-28",
   "end": "2027-01-03",
   "planned_miles": 40.0,
-  "actual_miles": 0,
+  "actual_miles": 4.0,
   "long_planned": 20,
-  "long_actual": 0,
-  "lifts": 0,
+  "long_actual": 4.0,
+  "lifts": 1,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -227,12 +229,14 @@
     },
     "note": "",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
-     "lift": false,
+     "run_miles": 4.0,
+     "runs": [
+      25538544175
+     ],
+     "lift": true,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-29",
@@ -613,10 +617,10 @@
    "start": "2026-12-28",
    "end": "2027-01-03",
    "planned_miles": 40.0,
-   "actual_miles": 0,
+   "actual_miles": 4.0,
    "long_planned": 20,
-   "long_actual": 0,
-   "lifts": 0,
+   "long_actual": 4.0,
+   "lifts": 1,
    "is_current": true,
    "is_past": false
   },
@@ -2525,12 +2529,14 @@
    },
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 4.0,
+    "runs": [
+     25538544175
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-29",
@@ -4041,8 +4047,8 @@
   "miles_done": 160.2
  },
  "totals": {
-  "block_miles": 160.2,
-  "block_runs": 30,
+  "block_miles": 164.2,
+  "block_runs": 31,
   "longest": 16.0
  },
  "prediction": {
@@ -5041,6 +5047,13 @@
    "pace": "10:13",
    "hr": 147.0,
    "ef_avg": 1.152
+  },
+  {
+   "date": "2026-12-28",
+   "ef": 1.218,
+   "pace": "9:15",
+   "hr": 143.0,
+   "ef_avg": 1.172
   }
  ],
  "recovery": {
@@ -5535,6 +5548,22 @@
   "flags": []
  },
  "recent_runs": [
+  {
+   "id": 25538544175,
+   "date": "2026-12-28",
+   "name": "Easy 4 mi",
+   "type": "treadmill_running",
+   "miles": 4.0,
+   "time": "36:58",
+   "pace": "9:15",
+   "pace_s": 555,
+   "hr": 143.0,
+   "max_hr": 159.0,
+   "elev_ft": 0,
+   "cadence": 162.734375,
+   "te": 2.5,
+   "label": "AEROBIC_BASE"
+  },
   {
    "id": 25528102890,
    "date": "2026-12-27",
@@ -6158,27 +6187,11 @@
    "cadence": 161.84375,
    "te": 2.5,
    "label": "TEMPO"
-  },
-  {
-   "id": 24815057158,
-   "date": "2026-10-22",
-   "name": "Gainesville Running",
-   "type": "running",
-   "miles": 15.01,
-   "time": "2:16:17",
-   "pace": "9:05",
-   "pace_s": 545,
-   "hr": 142.0,
-   "max_hr": 169.0,
-   "elev_ft": 409,
-   "cadence": 169.578125,
-   "te": 4.0,
-   "label": "AEROBIC_BASE"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 28,
+ "streak": 29,
  "prs": [
   {
    "label": "Longest run",
@@ -6332,12 +6345,14 @@
    },
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 4.0,
+    "runs": [
+     25538544175
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-29",
@@ -6626,22 +6641,22 @@
   }
  ],
  "road": {
-  "miles": 160.2,
+  "miles": 164.2,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25528102890,
-  "date": "2026-12-27",
-  "name": "Rye Brook Running",
-  "type": "running",
-  "miles": 3.01,
-  "time": "30:42",
-  "pace": "10:13",
-  "pace_s": 613,
-  "hr": 147.0,
-  "max_hr": 173.0,
-  "elev_ft": 193,
-  "cadence": 164.71875,
+  "id": 25538544175,
+  "date": "2026-12-28",
+  "name": "Easy 4 mi",
+  "type": "treadmill_running",
+  "miles": 4.0,
+  "time": "36:58",
+  "pace": "9:15",
+  "pace_s": 555,
+  "hr": 143.0,
+  "max_hr": 159.0,
+  "elev_ft": 0,
+  "cadence": 162.734375,
   "te": 2.5,
   "label": "AEROBIC_BASE"
  },
