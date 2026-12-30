@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:30-05:00",
+ "generated_at": "2026-12-30T16:37-05:00",
  "today": "2026-12-30",
  "goal": {
   "race": "Miami Marathon",
@@ -72,10 +72,10 @@
   "actual": {
    "run_miles": 0,
    "runs": [],
-   "lift": false,
-   "cross": false
+   "lift": true,
+   "cross": true
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-31",
@@ -137,7 +137,7 @@
   "actual_miles": 12.6,
   "long_planned": 20,
   "long_actual": 8.6,
-  "lifts": 2,
+  "lifts": 3,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -314,10 +314,10 @@
     "actual": {
      "run_miles": 0,
      "runs": [],
-     "lift": false,
-     "cross": false
+     "lift": true,
+     "cross": true
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-31",
@@ -588,7 +588,7 @@
    "actual_miles": 12.6,
    "long_planned": 20,
    "long_actual": 8.6,
-   "lifts": 2,
+   "lifts": 3,
    "is_current": true,
    "is_past": false
   },
@@ -2616,10 +2616,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-31",
@@ -5264,6 +5264,10 @@
    {
     "date": "2026-12-29",
     "v": 57
+   },
+   {
+    "date": "2026-12-30",
+    "v": 50
    }
   ],
   "sleep_hours": [
@@ -5382,6 +5386,10 @@
    {
     "date": "2026-12-29",
     "v": 8.1
+   },
+   {
+    "date": "2026-12-30",
+    "v": 7.67
    }
   ],
   "sleep_score": [
@@ -5500,6 +5508,10 @@
    {
     "date": "2026-12-29",
     "v": 76
+   },
+   {
+    "date": "2026-12-30",
+    "v": 83
    }
   ],
   "flags": []
@@ -6289,10 +6301,10 @@
    "actual": {
     "run_miles": 0,
     "runs": [],
-    "lift": false,
-    "cross": false
+    "lift": true,
+    "cross": true
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-31",
