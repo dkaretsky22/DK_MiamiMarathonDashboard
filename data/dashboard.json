@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:14-05:00",
+ "generated_at": "2026-12-29T19:49-05:00",
  "today": "2026-12-29",
  "goal": {
   "race": "Miami Marathon",
@@ -91,12 +91,14 @@
   "core": null,
   "note": "",
   "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
+   "run_miles": 8.63,
+   "runs": [
+    25549266359
+   ],
+   "lift": true,
    "cross": false
   },
-  "status": "today"
+  "status": "done"
  },
  "tomorrow_plan": {
   "date": "2026-12-30",
@@ -151,10 +153,10 @@
   "start": "2026-12-28",
   "end": "2027-01-03",
   "planned_miles": 40.0,
-  "actual_miles": 4.0,
+  "actual_miles": 12.6,
   "long_planned": 20,
-  "long_actual": 4.0,
-  "lifts": 1,
+  "long_actual": 8.6,
+  "lifts": 2,
   "is_current": true,
   "is_past": false,
   "days": [
@@ -281,12 +283,14 @@
     "core": null,
     "note": "",
     "actual": {
-     "run_miles": 0,
-     "runs": [],
-     "lift": false,
+     "run_miles": 8.63,
+     "runs": [
+      25549266359
+     ],
+     "lift": true,
      "cross": false
     },
-    "status": "today"
+    "status": "done"
    },
    {
     "date": "2026-12-30",
@@ -600,10 +604,10 @@
    "start": "2026-12-28",
    "end": "2027-01-03",
    "planned_miles": 40.0,
-   "actual_miles": 4.0,
+   "actual_miles": 12.6,
    "long_planned": 20,
-   "long_actual": 4.0,
-   "lifts": 1,
+   "long_actual": 8.6,
+   "lifts": 2,
    "is_current": true,
    "is_past": false
   },
@@ -2581,12 +2585,14 @@
    "core": null,
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 8.63,
+    "runs": [
+     25549266359
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-30",
@@ -4030,19 +4036,19 @@
   "miles_done": 164.2
  },
  "totals": {
-  "block_miles": 164.2,
-  "block_runs": 31,
+  "block_miles": 172.9,
+  "block_runs": 32,
   "longest": 16.0
  },
  "prediction": {
   "current": {
-   "seconds": 12929,
+   "seconds": 12905,
    "method": "July half, adjusted by Garmin VO2max trend (56 \u2192 56)",
-   "fitness_seconds": 12839,
+   "fitness_seconds": 12815,
    "endurance_penalty": 90,
-   "time": "3:35:29",
-   "pace": "8:13",
-   "gap": -571
+   "time": "3:35:05",
+   "pace": "8:12",
+   "gap": -595
   },
   "history": [
    {
@@ -4575,9 +4581,9 @@
    },
    {
     "date": "2026-12-29",
-    "seconds": 12929,
-    "fitness_seconds": 12839,
-    "source": "Today"
+    "seconds": 12880,
+    "source": "VO2max trend",
+    "fitness_seconds": 12790
    }
   ],
   "goal_seconds": 13500
@@ -5525,6 +5531,22 @@
  },
  "recent_runs": [
   {
+   "id": 25549266359,
+   "date": "2026-12-29",
+   "name": "Greenwich - Tempo: 3 \u00d7 1.5 mi",
+   "type": "running",
+   "miles": 8.63,
+   "time": "1:10:21",
+   "pace": "8:09",
+   "pace_s": 489,
+   "hr": 158.0,
+   "max_hr": 192.0,
+   "elev_ft": 803,
+   "cadence": 170.21875,
+   "te": 4.400000095367432,
+   "label": "LACTATE_THRESHOLD"
+  },
+  {
    "id": 25538544175,
    "date": "2026-12-28",
    "name": "Easy 4 mi",
@@ -6147,27 +6169,11 @@
    "cadence": 169.78125,
    "te": 3.299999952316284,
    "label": "TEMPO"
-  },
-  {
-   "id": 24840604867,
-   "date": "2026-10-24",
-   "name": "Nashville Running",
-   "type": "running",
-   "miles": 2.01,
-   "time": "18:42",
-   "pace": "9:17",
-   "pace_s": 557,
-   "hr": 150.0,
-   "max_hr": 175.0,
-   "elev_ft": 170,
-   "cadence": 161.84375,
-   "te": 2.5,
-   "label": "TEMPO"
   }
  ],
  "peak_long": 20,
  "plan_total": 330.2,
- "streak": 29,
+ "streak": 30,
  "prs": [
   {
    "label": "Longest run",
@@ -6233,7 +6239,7 @@
    "icon": "\ud83c\udf34",
    "name": "Halfway to Miami",
    "desc": "165 block miles",
-   "earned": null
+   "earned": "2026-12-29"
   },
   {
    "icon": "\u2705",
@@ -6327,12 +6333,14 @@
    "core": null,
    "note": "",
    "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
+    "run_miles": 8.63,
+    "runs": [
+     25549266359
+    ],
+    "lift": true,
     "cross": false
    },
-   "status": "today"
+   "status": "done"
   },
   {
    "date": "2026-12-30",
@@ -6615,24 +6623,24 @@
   }
  ],
  "road": {
-  "miles": 164.2,
+  "miles": 172.9,
   "total": 330.2
  },
  "last_activity": {
-  "id": 25538544175,
-  "date": "2026-12-28",
-  "name": "Easy 4 mi",
-  "type": "treadmill_running",
-  "miles": 4.0,
-  "time": "36:58",
-  "pace": "9:15",
-  "pace_s": 555,
-  "hr": 143.0,
-  "max_hr": 159.0,
-  "elev_ft": 0,
-  "cadence": 162.734375,
-  "te": 2.5,
-  "label": "AEROBIC_BASE"
+  "id": 25549266359,
+  "date": "2026-12-29",
+  "name": "Greenwich - Tempo: 3 \u00d7 1.5 mi",
+  "type": "running",
+  "miles": 8.63,
+  "time": "1:10:21",
+  "pace": "8:09",
+  "pace_s": 489,
+  "hr": 158.0,
+  "max_hr": 192.0,
+  "elev_ft": 803,
+  "cadence": 170.21875,
+  "te": 4.400000095367432,
+  "label": "LACTATE_THRESHOLD"
  },
  "sync_warnings": [],
  "demo": false
