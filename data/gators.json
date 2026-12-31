@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:24+00:00",
+ "updated": "2026-12-31T22:43+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "12-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Which SEC teams could make the NCAA tournament?",
+   "description": "No one can match the SEC's record 14 bids from 2025. But if anyone can get close, it's the SEC.",
+   "published": "2026-12-31T17:41:39Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50929564/sec-preview-march-madness-prediction-tiers",
+   "image": "https://a.espncdn.com/photo/2026/1231/r1766028_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Long Island University Sharks vs. Florida Gators: Game Highlights",
    "description": "Long Island University Sharks vs. Florida Gators: Game Highlights",
    "published": "2026-12-30T01:12:18Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-28T17:32:16Z",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
    "image": "https://a.espncdn.com/photo/2026/1220/r1762165_1296x729_16-9.jpg"
-  },
-  {
-   "headline": "Kentucky becomes the 1st program ranked 1,000 weeks in AP men's basketball poll",
-   "description": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25.",
-   "published": "2026-12-21T19:19:22Z",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
-   "image": "https://a.espncdn.com/photo/2026/1221/r1762900_1296x729_16-9.jpg"
   }
  ],
  "boxscores": {
@@ -3948,9 +3948,11 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
+       "type": "str",
        "name": "str",
-       "caption": "str",
-       "alt": "str",
+       "credit": "str",
        "height": "int",
        "width": "int",
        "url": "str"
@@ -3964,34 +3966,32 @@
        "guid": "str",
        "description": "str",
        "sportId": "int",
-       "teamId": "int",
-       "team": {
+       "leagueId": "int",
+       "league": {
         "id": "...",
         "description": "...",
         "abbreviation": "...",
-        "shortDisplayName": "...",
         "links": "..."
        }
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
-       "artwork": {
-        "href": "..."
-       },
        "self": {
         "href": "..."
        }
       },
-      "sportscenter": {
+      "app": {
+       "sportscenter": {
+        "href": "..."
+       }
+      },
+      "mobile": {
        "href": "str"
       },
       "web": {
-       "href": "str",
-       "self": {
-        "href": "...",
-        "dsi": "..."
-       }
+       "href": "str"
       }
      },
      "premium": "bool"
