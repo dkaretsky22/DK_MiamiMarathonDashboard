@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:28+00:00",
+ "updated": "2027-01-02T00:35+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "12-2",
@@ -335,7 +335,7 @@
    "state": "pre",
    "detail": "1/2 - 6:00 PM EST",
    "result": null,
-   "tv": "ESPN, Disney+",
+   "tv": "ESPN2, Disney+",
    "venue": "Moody Center",
    "city": "Austin, TX",
    "conference": false
@@ -733,7 +733,7 @@
   "state": "pre",
   "detail": "1/2 - 6:00 PM EST",
   "result": null,
-  "tv": "ESPN, Disney+",
+  "tv": "ESPN2, Disney+",
   "venue": "Moody Center",
   "city": "Austin, TX",
   "conference": false,

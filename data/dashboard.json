@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:59-05:00",
+ "generated_at": "2027-01-01T19:35-05:00",
  "today": "2027-01-01",
  "goal": {
   "race": "Miami Marathon",
@@ -44,7 +44,7 @@
    "run_miles": 0,
    "runs": [],
    "lift": false,
-   "cross": false
+   "cross": true
   },
   "status": "today"
  },
@@ -349,7 +349,7 @@
      "run_miles": 0,
      "runs": [],
      "lift": false,
-     "cross": false
+     "cross": true
     },
     "status": "today"
    },
@@ -2653,7 +2653,7 @@
     "run_miles": 0,
     "runs": [],
     "lift": false,
-    "cross": false
+    "cross": true
    },
    "status": "today"
   },
@@ -6248,7 +6248,7 @@
     "run_miles": 0,
     "runs": [],
     "lift": false,
-    "cross": false
+    "cross": true
    },
    "status": "today"
   },

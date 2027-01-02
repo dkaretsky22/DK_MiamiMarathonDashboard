@@ -23,12 +23,21 @@
   "data": [
    {
     "bodyBattery": {
+     "activityEvents": [
+      "..."
+     ],
+     "chargedValue": "int",
+     "drainedValue": "int",
      "dynamicFeedbackEvent": {
       "bodyBatteryLevel": "...",
       "eventTimestampGmt": "...",
       "feedbackLongType": "...",
       "feedbackShortType": "..."
-     }
+     },
+     "featureVersion": "str",
+     "latestValue": "int",
+     "maxValue": "int",
+     "minValue": "int"
     },
     "calendarDate": "str",
     "calories": {
@@ -36,7 +45,11 @@
      "burnedResting": "int",
      "burnedTotal": "int"
     },
-    "heartRate": {},
+    "heartRate": {
+     "maxValue": "int",
+     "minValue": "int",
+     "restingValue": "int"
+    },
     "hydration": {},
     "includesActivityData": "bool",
     "includesWellnessData": "bool",
@@ -53,21 +66,36 @@
      "floorsDescended": {},
      "pushes": {},
      "steps": {
-      "goal": "..."
+      "distanceInMeters": "...",
+      "goal": "...",
+      "value": "..."
      }
     },
     "pulseOx": {
      "avgAltitudeInMeters": "float"
     },
-    "respiration": {},
+    "respiration": {
+     "algorithmVersion": "int",
+     "avgValue": "int",
+     "latestTimestampGmt": "str",
+     "latestValue": "int",
+     "maxValue": "int",
+     "minValue": "int"
+    },
     "source": "str",
     "stress": {
+     "activityDurationInMillis": "int",
      "activityProportion": "float",
      "avgLevel": "int",
+     "highStressDurationInMillis": "int",
      "highStressProportion": "float",
+     "lowStressDurationInMillis": "int",
      "lowStressProportion": "float",
+     "maxLevel": "int",
+     "mediumStressDurationInMillis": "int",
      "mediumStressProportion": "float",
      "qualifier": "str",
+     "restDurationInMillis": "int",
      "restProportion": "float",
      "totalDurationInMillis": "int",
      "uncategorizedDurationInMillis": "int",
