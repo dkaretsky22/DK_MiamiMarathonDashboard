@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:23+00:00",
+ "updated": "2027-01-02T19:37+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "12-2",
@@ -1187,6 +1187,13 @@
  ],
  "news": [
   {
+   "headline": "Joe Lunardi's men's Bracketology March Madness watch guide",
+   "description": "The first Saturday of January is packed with blockbuster matchups. These games could alter the 76-team field.",
+   "published": "2027-01-02T17:08:10Z",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50945041/bracketology-march-madness-watch-guide-2027",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766481_1296x729_16-9.jpg"
+  },
+  {
    "headline": "Vokietaitis and No. 2 Texas host No. 8 Florida",
    "description": "Florida Gators (12-2) at Texas Longhorns (14-0)",
    "published": "2027-01-02T09:47:54Z",
@@ -1262,13 +1269,6 @@
    "published": "2026-12-22T01:59:41Z",
    "url": "https://www.espn.com/video/clip/_/id/50853603/game-highlights",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/24688fdf-95c8-407a-ba79-c294205a27ae/24688fdf-95c8-407a-ba79-c294205a27ae.jpg"
-  },
-  {
-   "headline": "Rueben Chinyelu notches another double-double as No. 8 Florida tops winless Florida A&M 109-48",
-   "description": "\u2014 Rueben Chinyelu had 23 points and 10 rebounds, his fifth double-double in six games, and No. 8 Florida overwhelmed Florida A&M from the opening tip in a 109-48 victory on Monday night.",
-   "published": "2026-12-22T02:28:55Z",
-   "url": "http://www.espn.com/ncb/recap?gameId=401906777",
-   "image": "https://s.espncdn.com/stitcher/sports/basketball/mens-college-basketball/events/401906777.png?templateId=espn.applewatch.awayhome.1"
   }
  ],
  "boxscores": {
@@ -3948,8 +3948,13 @@
      "published": "str",
      "images": [
       {
+       "dataSourceIdentifier": "str",
+       "id": "int",
        "type": "str",
        "name": "str",
+       "credit": "str",
+       "height": "int",
+       "width": "int",
        "url": "str"
       }
      ],
@@ -3970,6 +3975,7 @@
        }
       }
      ],
+     "byline": "str",
      "links": {
       "api": {
        "self": {
