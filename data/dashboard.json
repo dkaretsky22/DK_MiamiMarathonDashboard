@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T19:35-05:00",
- "today": "2027-01-01",
+ "generated_at": "2027-01-02T02:03-05:00",
+ "today": "2027-01-02",
  "goal": {
   "race": "Miami Marathon",
   "race_date": "2027-01-31",
@@ -26,29 +26,12 @@
   "interval": "7:15\u20137:25"
  },
  "countdown": {
-  "race_days": 30,
-  "half_days": 15,
+  "race_days": 29,
+  "half_days": 14,
   "week": 7,
   "weeks_total": 11
  },
  "today_plan": {
-  "date": "2027-01-01",
-  "week": 7,
-  "location": "New York",
-  "run": null,
-  "cross": null,
-  "lift": null,
-  "core": null,
-  "note": "New Year's Day \u2014 rest before the long run.",
-  "actual": {
-   "run_miles": 0,
-   "runs": [],
-   "lift": false,
-   "cross": true
-  },
-  "status": "today"
- },
- "tomorrow_plan": {
   "date": "2027-01-02",
   "week": 7,
   "location": "New York",
@@ -84,6 +67,67 @@
   "lift": null,
   "core": null,
   "note": "Biggest run of the block.",
+  "actual": {
+   "run_miles": 0,
+   "runs": [],
+   "lift": false,
+   "cross": false
+  },
+  "status": "today"
+ },
+ "tomorrow_plan": {
+  "date": "2027-01-03",
+  "week": 7,
+  "location": "New York",
+  "run": {
+   "type": "recovery",
+   "miles": 3,
+   "title": "Recovery 3 mi",
+   "details": "Very easy, 9:45+/mi. Shake out the long run.",
+   "steps": [
+    {
+     "label": "Recovery run",
+     "miles": 3,
+     "pace": "9:45+",
+     "kind": "recovery",
+     "feel": "Very easy \u2014 slower than you think. RPE 2\u20133/10."
+    }
+   ],
+   "shoe": {
+    "key": "vomero",
+    "name": "Nike Vomero Plus",
+    "short": "Vomero+",
+    "why": "Easy day. Cushioned daily trainer. Keep the Megablast for faster days."
+   }
+  },
+  "cross": null,
+  "lift": {
+   "focus": "Chest, Tris & Shoulders",
+   "home": true,
+   "exercises": [
+    "Push-ups \u2014 4 \u00d7 max (stop 2 short)",
+    "Pike push-ups \u2014 3 \u00d7 10",
+    "Close-grip push-ups \u2014 3 \u00d7 12",
+    "Chair dips \u2014 3 \u00d7 15",
+    "Lateral raises (jugs or band) \u2014 3 \u00d7 15",
+    "Plank shoulder taps \u2014 3 \u00d7 20"
+   ],
+   "details": "At home \u00b7 ~40 min"
+  },
+  "core": {
+   "routine": "A",
+   "title": "Core A \u00b7 anti-rotation",
+   "minutes": 12,
+   "home": true,
+   "exercises": [
+    "Dead bugs (hold a backpack overhead to make it harder) \u2014 3 \u00d7 10/side",
+    "Band Pallof press \u2014 or plank with alternating arm reach if no band \u2014 3 \u00d7 10/side",
+    "Side plank with top-leg raise \u2014 3 \u00d7 30 sec/side",
+    "Bird dogs \u2014 3 \u00d7 8/side, 3-sec hold"
+   ],
+   "details": "Do it right after your lift. Slow, controlled reps; stop when form slips. Breathe out fully on each rep and keep your lower back still."
+  },
+  "note": "",
   "actual": {
    "run_miles": 0,
    "runs": [],
@@ -351,7 +395,7 @@
      "lift": false,
      "cross": true
     },
-    "status": "today"
+    "status": "rest"
    },
    {
     "date": "2027-01-02",
@@ -395,7 +439,7 @@
      "lift": false,
      "cross": false
     },
-    "status": "planned"
+    "status": "today"
    },
    {
     "date": "2027-01-03",
@@ -2655,7 +2699,7 @@
     "lift": false,
     "cross": true
    },
-   "status": "today"
+   "status": "rest"
   },
   {
    "date": "2027-01-02",
@@ -2699,7 +2743,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2027-01-03",
@@ -4542,7 +4586,7 @@
     "fitness_seconds": 12766
    },
    {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "seconds": 12905,
     "fitness_seconds": 12815,
     "source": "Today"
@@ -4552,32 +4596,25 @@
  },
  "efficiency": [
   {
-   "date": "2026-08-04",
-   "ef": 1.114,
-   "pace": "8:55",
-   "hr": 162.0,
-   "ef_avg": 1.114
-  },
-  {
    "date": "2026-08-06",
    "ef": 1.039,
    "pace": "9:27",
    "hr": 164.0,
-   "ef_avg": 1.077
+   "ef_avg": 1.039
   },
   {
    "date": "2026-08-11",
    "ef": 1.117,
    "pace": "8:54",
    "hr": 162.0,
-   "ef_avg": 1.09
+   "ef_avg": 1.078
   },
   {
    "date": "2026-08-13",
    "ef": 1.167,
    "pace": "8:50",
    "hr": 156.0,
-   "ef_avg": 1.109
+   "ef_avg": 1.108
   },
   {
    "date": "2026-08-17",
@@ -5003,10 +5040,6 @@
  "recovery": {
   "resting_hr": [
    {
-    "date": "2026-12-03",
-    "v": 45
-   },
-   {
     "date": "2026-12-04",
     "v": 54
    },
@@ -5124,10 +5157,6 @@
    }
   ],
   "hrv": [
-   {
-    "date": "2026-12-03",
-    "v": 57
-   },
    {
     "date": "2026-12-04",
     "v": 49
@@ -5247,10 +5276,6 @@
   ],
   "sleep_hours": [
    {
-    "date": "2026-12-03",
-    "v": 6.53
-   },
-   {
     "date": "2026-12-04",
     "v": 3.97
    },
@@ -5368,10 +5393,6 @@
    }
   ],
   "sleep_score": [
-   {
-    "date": "2026-12-03",
-    "v": 75
-   },
    {
     "date": "2026-12-04",
     "v": 43
@@ -6236,23 +6257,6 @@
  ],
  "week_ahead": [
   {
-   "date": "2027-01-01",
-   "week": 7,
-   "location": "New York",
-   "run": null,
-   "cross": null,
-   "lift": null,
-   "core": null,
-   "note": "New Year's Day \u2014 rest before the long run.",
-   "actual": {
-    "run_miles": 0,
-    "runs": [],
-    "lift": false,
-    "cross": true
-   },
-   "status": "today"
-  },
-  {
    "date": "2027-01-02",
    "week": 7,
    "location": "New York",
@@ -6294,7 +6298,7 @@
     "lift": false,
     "cross": false
    },
-   "status": "planned"
+   "status": "today"
   },
   {
    "date": "2027-01-03",
@@ -6588,6 +6592,23 @@
    },
    "core": null,
    "note": "",
+   "actual": {
+    "run_miles": 0,
+    "runs": [],
+    "lift": false,
+    "cross": false
+   },
+   "status": "planned"
+  },
+  {
+   "date": "2027-01-08",
+   "week": 8,
+   "location": "New York \u2192 Gainesville",
+   "run": null,
+   "cross": null,
+   "lift": null,
+   "core": null,
+   "note": "Travel back to Gainesville \u2014 rest.",
    "actual": {
     "run_miles": 0,
     "runs": [],

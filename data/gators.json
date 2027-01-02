@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:35+00:00",
+ "updated": "2027-01-02T07:03+00:00",
  "team": {
   "name": "Florida Gators",
   "record": "12-2",
@@ -496,7 +496,7 @@
   },
   {
    "id": "401902377",
-   "date": "2027-02-02T05:00Z",
+   "date": "2027-02-03T00:00Z",
    "opponent": "South Carolina Gamecocks",
    "opp_short": "South Carolina",
    "opp_abbr": "SC",
@@ -509,7 +509,7 @@
    "opp_rank": null,
    "completed": false,
    "state": "pre",
-   "detail": "TBD",
+   "detail": "2/2 - 7:00 PM EST",
    "result": null,
    "tv": "SEC Network",
    "venue": "Tower Hill Arena",
